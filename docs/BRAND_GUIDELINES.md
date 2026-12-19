@@ -1,0 +1,2 @@
+# Brand guidelines
+Use existing RestGro theme tokens, fonts, logo and official branding PDF as authority. Visual references use cyan blue, orange CTA accents, white surfaces, dark text and rounded cards. Preserve existing typography and spacing; do not introduce a competing theme. Showroom imagery should depict commercial equipment and services, not dining customers. Preserve Matt and Coolio appearance and existing assets. Verify exact color values from the repository or official guide.

@@ -2,5 +2,7 @@
 .section h2 { margin: 0 0 28px; }
 .section h2 span { color: #00a9d6; }
 .intro { max-width: 580px; margin: 0 auto; font-size: 18px; line-height: 1.65; color: #465563; }
-.map { display: block; width: min(100%, 1216px); height: auto; margin: 74px auto 0; }
-@media (max-width: 768px) { .section { padding: 56px 20px; } .intro { font-size: 16px; } .map { margin-top: 36px; } }
+@media (max-width: 768px) { .section { padding: 56px 20px; } .intro { font-size: 16px; } }
+
+:global(.dark) .section { background: var(--background, #111827); color: #fff; }
+:global(.dark) .intro { color: #c7d8e4; }

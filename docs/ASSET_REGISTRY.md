@@ -1,0 +1,2 @@
+# Asset registry baseline
+Reuse public/assets and public/restgro assets; inspect existing asset helper and asset-replacements.json if present. Original logistics fallback: public/assets/41e596efb36eb1-MAP-NEW-1024x576.webp (verify existence). Preserve showroom images, videos and GLBs. Inventory actual paths, sizes, usage, licensing and duplicates during audit. For logistics, reuse optimized vehicle models, flag textures and landmark geometry; avoid adding assets already present. Do not assume proposed assets exist.

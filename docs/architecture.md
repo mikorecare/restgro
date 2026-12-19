@@ -1,5 +1,6 @@
-# Architecture
+# Architecture baseline
+Next.js App Router / TypeScript. Shared layout owns header, footer and floating controls. Shared Marketing and WhyChooseRestGro components should not be duplicated.
 
-The optional catch-all App Router route enumerates published slugs at build time. LocalJsonContentProvider validates source files with Zod. Server Components map approved section kinds to React elements. Text is escaped by React. JSON-LD is serialized with less-than escaping. Only themes, carousel and contact state need client code. Navigation and FAQ disclosures use native details. No application server is required.
+Home is composed of Hero, Divisions, HomeServices, Partners, FeaturedInventory, Shipping, LogisticsCoverage, Testimonials, WhyChooseRestGro, FAQ and MarketingSections. Keep logistics immediately after Shipping. Showroom components live under src/components/showroom; preserve scene assets, transitions, pins and modal behavior. Keep page-specific styles scoped and reuse existing content JSON where applicable.
 
-The migration used public HTML and sitemap snapshots. Raw captures remain untracked in .crawl. The source of truth for subsequent edits is the validated JSON in Git.
+3D logistics: proposed/patch-stage isolated canvas, fixed map-like camera, seven state flags and landmarks, Moultrie hub, animated trucks and aircraft. Keep static map fallback; routes are illustrative, not live tracking. Verify actual implementation before editing.

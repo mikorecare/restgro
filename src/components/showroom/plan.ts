@@ -84,6 +84,13 @@ export const services = [
 ].map((s, id) => ({
   ...s,
   id,
+  description: [
+    "Speak with a RestGro specialist about your food service project and equipment needs.",
+    "Explore commercial kitchen layouts, AutoCAD drawings and construction documentation for your project.",
+    "Learn how RestGro prepares equipment estimates and quotations tailored to your kitchen needs.",
+    "Discover how an on-site survey helps assess your space and equipment requirements.",
+    "Explore delivery options for commercial equipment and learn how RestGro coordinates transport."
+  ][id],
   zone: id === 4 ? 5 : 4,
   href: servicePath + s.slug + "/",
 }));

@@ -1,6 +1,18 @@
-# Repository conventions
+# RestGro — standing agent instructions
 
-Preserve live RestGro layouts, copy, paths and approved artwork. Keep the six brand values in globals.css unchanged. Use local assets with appropriate alt text. Keep business data in validated JSON and read it via src/lib/content.ts. Add section types to both the schema and the component registry. Prefer Server Components. Keep output export-compatible and all commerce external. Never embed WordPress scripts, credentials, tracking or admin features. Respect robots rules and do not send real form submissions. Run lint, typecheck, build and Playwright on out/ before committing. Record gaps and compare against docs/visual. Production deployment requires approval.
+Treat the current Git working tree as the source of truth. External patches may have changed it since your last session. Before editing, inspect git status, recent commits, relevant files and docs. Never discard user changes or restore older files over newer work. Read docs/ARCHITECTURE.md, ROUTES.md and BRAND_GUIDELINES.md as relevant.
+
+- Preserve existing working pages, showroom, navigation, animations and shared components. Make targeted changes; avoid wholesale rewrites.
+- Use Next.js App Router, TypeScript and existing conventions. Preserve static export compatibility where configured.
+- Reuse assets and content sources; do not duplicate JSON, images or GLBs. Use structured data for genuinely editable collections.
+- Keep Services a dropdown, not an immediate navigation link; ensure header and footer menus remain clickable.
+- Keep showroom labels visible without hover; destination pins open preview modals before navigation.
+- Scope new styles; support mobile, keyboard access and reduced motion. Lazy-load expensive 3D scenes and pause offscreen rendering.
+- Never claim a form, commerce integration or logistics tracking works without verification.
+- Run available type checks, lint and build; report failures and untested behavior. Update relevant docs and changelog after changes. Do not commit unless requested.
+
+## Synchronization
+At the start of each session reconcile these documents against the actual repository. Record missing or conflicting patches rather than assuming they are installed. Preserve unrelated changes. Treat the accompanying docs as a baseline, not a verified inventory of the current checkout.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

@@ -162,12 +162,9 @@
 .walk-pin span {
   position: absolute;
   bottom: 102%;
-  display: none;
+  display: block;
   width: max-content;
   max-width: 170px;
-}
-.walk-pin:is(:hover, :focus-visible) span {
-  display: block;
 }
 .walk-pin:is(:hover, :focus-visible):before {
   background: var(--brand-blue);
@@ -350,7 +347,10 @@
     min-height: 56px;
   }
   .walk-pin span {
-    visibility: hidden;
+    visibility: visible;
+    font-size: 10px;
+    padding: 4px 6px;
+    max-width: 92px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -358,3 +358,11 @@
     transition: none !important;
   }
 }
+
+.walk-pin:not(.walk-tag) { border: 0; background: transparent; padding: 0; }
+.walk-pin span { pointer-events: auto; }
+.walk-destination h3 { padding-right: 34px; }
+.walk-product p { margin: 0 0 20px; line-height: 1.6; }
+.walk-product .walk-primary { background: #f68b20; color: #181b1f; border: 0; font-weight: 800; }
+.walk-pin[aria-label="Meat slicer"] span, .walk-pin[aria-label="Walk-in cooler"] span { right: 0; }
+.walk-pin[aria-label="Soda dispenser"] span { left: 0; }

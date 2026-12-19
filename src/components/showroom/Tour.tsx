@@ -6,7 +6,7 @@ import {
   type MouseEvent,
 } from "react";
 import Image from "next/image";
-import { Directory, Product } from "./Directory";
+import { Directory, Product, Destination, type DestinationInfo } from "./Directory";
 import { stops, photo, products, services, shopPath } from "./plan";
 
 type Props = {
@@ -134,6 +134,7 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
   const [clip, play] = useState<Journey | null>(null);
   const [failed, setFailed] = useState(false);
   const [selected, choose] = useState<number | null>(null);
+  const [destination, setDestination] = useState<DestinationInfo | null>(null);
   const touch = useRef([0, 0]);
   const current = stops[zone],
     next = (zone + 1) % stops.length;
@@ -161,14 +162,14 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
     function escape(e: KeyboardEvent) {
       if (
         e.key === "Escape" &&
-        selected === null &&
+        selected === null && destination === null &&
         (e.target === document.body || ref.current?.contains(e.target as Node))
       )
         visit(-1);
     }
     document.addEventListener("keydown", escape);
     return () => document.removeEventListener("keydown", escape);
-  }, [selected, visit]);
+  }, [selected, destination, visit]);
 
   useEffect(() => {
     if (!clip || !landing) return;
@@ -186,7 +187,7 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
   }, [clip, landing, visit]);
 
   function jump(dest: number) {
-    if (clip || dest === zone || selected !== null) return;
+    if (clip || dest === zone || selected !== null || destination !== null) return;
     setFailed(false);
     play(journey(zone, dest));
   }
@@ -208,7 +209,7 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
       aria-label="RestGro showroom"
       onKeyDown={(e) => {
         if (
-          selected !== null ||
+          selected !== null || destination !== null ||
           e.target instanceof HTMLSelectElement ||
           e.ctrlKey ||
           e.metaKey ||
@@ -325,20 +326,20 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
               {services
                 .filter((s) => s.zone === zone)
                 .map((s) => (
-                  <a
+                  <button
                     className="walk-pin"
                     key={s.slug}
-                    href={s.href}
+                    onClick={() => setDestination(s)}
                     aria-label={s.text}
                     style={{ left: s.x + "%", top: s.y + "%" }}
                   >
                     <span>{s.text}</span>
-                  </a>
+                  </button>
                 ))}
               {zone === 6 && (
-                <a className="walk-pin walk-tag" href={shopPath}>
+                <button className="walk-pin walk-tag" onClick={() => setDestination({text: "Shop Equipment", href: shopPath, description: "Browse new and reconditioned commercial kitchen equipment, furniture and accessories."})}>
                   Shop Equipment
-                </a>
+                </button>
               )}
             </>
           )}
@@ -410,8 +411,9 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
         {failed && (
           <p role="alert">This view could not load. Please try again.</p>
         )}
-        <Directory key={zone} zone={zone} choose={choose} />
+        <Directory key={zone} zone={zone} choose={choose} navigate={setDestination} />
       </div>
+      {destination && <Destination info={destination} close={() => setDestination(null)} />}
       {selected !== null && (
         <Product id={selected} close={() => choose(null)} />
       )}
