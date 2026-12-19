@@ -1,0 +1,21 @@
+.rg-vendor-page { --vendor-blue:#00addb; }
+.rg-vendor-page .rg-vendor-hero { min-height: 335px; padding: 70px 24px 85px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:white; background:linear-gradient(rgba(20,25,29,.55),rgba(20,25,29,.55)),url('/assets/085b6b4574a31a-The-Benefits-of-Buying-Used-Reconditioned-Restaurant-Eq.webp') center 48%/cover no-repeat; }
+.rg-vendor-page h1,.rg-vendor-page h2 { font-family:var(--font-comfortaa),sans-serif; font-weight:500; line-height:1.25; }
+.rg-vendor-page .rg-vendor-hero h1 { font-size:clamp(36px,4vw,56px); margin:0 0 34px; animation:rg-vendor-rise .6s ease both; }
+.rg-vendor-page .rg-vendor-hero p,.rg-vendor-page .rg-vendor-partners>p { font-family:var(--font-open-sans),sans-serif; font-size:17px; line-height:1.65; max-width:620px; margin:0 auto; }
+.rg-vendor-page .rg-vendor-partners { padding:85px 24px 88px; text-align:center; }
+.rg-vendor-page .rg-vendor-partners h2 { font-size:clamp(28px,3vw,36px); margin:0 0 30px; }
+.rg-vendor-page .rg-vendor-partners h2 span { color:var(--vendor-blue); }
+.rg-vendor-page .rg-vendor-partners>p { max-width:550px; color:#485767; }
+.rg-vendor-page .rg-vendor-grid { list-style:none; padding:0; margin:70px auto 0; max-width:1056px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:38px 24px; }
+.rg-vendor-page .rg-vendor-grid li { aspect-ratio:1; border:1px solid #e5e5e5; border-radius:10px; background:#fff; box-shadow:0 1px 7px #0002; transition:transform .22s ease,box-shadow .22s ease; }
+.rg-vendor-page .rg-vendor-grid li.rg-vendor-visible { animation:rg-vendor-rise .5s ease both; animation-delay:var(--vendor-delay); }
+.rg-vendor-page .rg-vendor-grid li:has(a):hover { transform:translateY(-4px); box-shadow:0 6px 18px #0002; }
+.rg-vendor-page .rg-vendor-logo { display:block; position:relative; width:100%; height:100%; border-radius:inherit; }
+.rg-vendor-page .rg-vendor-logo img { object-fit:contain; padding:18px; }
+.rg-vendor-page .rg-vendor-logo:focus-visible { outline:3px solid var(--vendor-blue); outline-offset:3px; }
+.rg-vendor-page .rg-dream { text-align:center; }
+@keyframes rg-vendor-rise { from { opacity:.35; translate:0 15px; } to { opacity:1; translate:0 0; } }
+@media(max-width:900px) { .rg-vendor-page .rg-vendor-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; } }
+@media(max-width:600px) { .rg-vendor-page .rg-vendor-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-top:40px; } .rg-vendor-page .rg-vendor-partners { padding:55px 18px; } .rg-vendor-page .rg-vendor-hero { min-height:290px; padding:45px 20px; } .rg-vendor-page .rg-vendor-logo img { padding:12px; } }
+@media(prefers-reduced-motion:reduce) { .rg-vendor-page * { animation:none!important; transition:none!important; } }

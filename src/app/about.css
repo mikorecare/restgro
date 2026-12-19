@@ -1,0 +1,446 @@
+/* About Us: dedicated components, shared site typography and colors. */
+.rg-site .rg-about {
+  --about-gray: #f7f8fa;
+  --about-panel: #e4e5e7;
+  --team-panel: #ebebeb;
+  --team-copy: #777;
+}
+.rg-site .rg-about h2 {
+  font-size: clamp(29px, 2.6vw, 40px);
+  font-weight: 700;
+}
+.rg-site .rg-about-hero {
+  min-height: 414px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 44px;
+  padding: 70px 20px 93px;
+  /* The exact WP hero was not included. Use the original RestGro hospitality photo until supplied. */
+  background:
+    linear-gradient(#111820b8, #111820b8),
+    url("/assets/0236fe5a067b40-engroupcafe0020.webp") center 48% / cover
+      no-repeat;
+  color: white;
+}
+.rg-about-hero h1 {
+  font: 700 clamp(40px, 4vw, 69px)/1.25 var(--title);
+  letter-spacing: -1px;
+}
+.rg-about-hero h1 span {
+  color: var(--blue);
+}
+.rg-about-hero p {
+  font-size: 22px;
+  line-height: 1.55;
+}
+.rg-site .rg-about-stats {
+  background: var(--blue);
+  padding: 43px 20px;
+  min-height: 180px;
+  color: white;
+}
+.rg-about-stats dl {
+  width: min(100%, 1030px);
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.rg-about-stats dl > div {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border-right: 1px solid #ffffffa6;
+  min-height: 92px;
+}
+.rg-about-stats dt {
+  font:
+    400 14px/1.3 var(--font-open-sans),
+    Arial,
+    sans-serif;
+  text-transform: uppercase;
+}
+.rg-about-stats dd {
+  font:
+    700 52px/1.12 var(--font-open-sans),
+    Arial,
+    sans-serif;
+  color: #000;
+  margin: 0;
+}
+.rg-site .rg-about-who {
+  background: var(--about-gray);
+  padding: 126px 0 160px;
+  text-align: left;
+}
+.rg-about-who > .rg-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+  min-height: 485px;
+}
+.rg-who-photo {
+  display: grid;
+  place-items: center;
+}
+.rg-site .rg-who-photo img {
+  width: min(100%, 402px);
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+.rg-site .rg-who-copy h2 {
+  color: var(--blue);
+  padding: 0;
+  margin-bottom: 37px;
+}
+.rg-who-copy p,
+.rg-about-purpose p {
+  font-size: 20px;
+  line-height: 1.64;
+}
+.rg-who-copy p + p {
+  margin-top: 34px;
+}
+.rg-site .rg-about-purpose {
+  background: var(--about-panel);
+  padding: 90px 0 115px;
+  text-align: left;
+}
+.rg-about-purpose .rg-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 34px;
+}
+.rg-about-purpose article {
+  background: var(--surface);
+  border-radius: 18px;
+  border-top: 8px solid var(--blue);
+  box-shadow: 0 2px 8px #0002;
+  padding: 34px 22px 50px;
+  min-height: 368px;
+}
+.rg-about-purpose article:nth-child(2) {
+  border-color: var(--orange);
+}
+.rg-about-purpose article > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 3px 42px 0 12px;
+  margin-bottom: 49px;
+}
+.rg-site .rg-about-purpose h2 {
+  padding: 0;
+  color: var(--blue);
+  font-size: clamp(24px, 1.7vw, 30px);
+}
+.rg-site .rg-about-purpose article:nth-child(2) h2 {
+  color: var(--orange);
+}
+.rg-site .rg-about-purpose img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+}
+.rg-site .rg-about-team {
+  padding: 102px 0 112px;
+}
+.rg-site .rg-about-team .rg-intro {
+  font-size: 22px;
+  max-width: 700px;
+  margin-top: 36px;
+}
+.rg-team-carousel {
+  margin-top: 74px;
+}
+.rg-team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+.rg-team-card {
+  min-width: 0;
+  background: var(--team-panel);
+  border-radius: 13px;
+  padding: 22px 22px 24px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+.rg-site .rg-team-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 1px 10px #0005;
+  background: white;
+}
+.rg-site .rg-team-card h3 {
+  font: 700 clamp(19px, 1.7vw, 27px)/1.35 var(--title);
+  color: var(--blue);
+  margin: 5px 0;
+}
+.rg-team-card strong {
+  display: block;
+  color: var(--team-copy);
+  font-size: 16px;
+  line-height: 1.4;
+}
+.rg-team-card p {
+  margin-top: 32px;
+  font-size: 18px;
+  line-height: 1.62;
+  color: var(--team-copy);
+}
+.rg-team-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 7px;
+}
+.rg-site .rg-team-dot {
+  background: transparent;
+  display: grid;
+  place-items: center;
+  width: 14px;
+  height: 28px;
+}
+.rg-team-dot::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ccc;
+}
+.rg-team-dot[aria-pressed="true"]::after {
+  background: var(--foreground);
+}
+.rg-site .rg-team-arrow {
+  font-size: 25px;
+  line-height: 1;
+  color: var(--blue);
+  padding: 0 8px;
+  min-width: 30px;
+  min-height: 34px;
+}
+.rg-site .rg-about-values {
+  padding: 102px 0 125px;
+}
+.rg-site .rg-about-values h2 {
+  color: var(--blue);
+}
+.rg-about-values .rg-wrap {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 78px;
+}
+.rg-value-letter {
+  aspect-ratio: 1;
+  width: min(100%, 165px);
+  margin: auto;
+  display: grid;
+  place-items: center;
+  color: #181818;
+  background: var(--blue);
+  font:
+    800 clamp(48px, 7.2vw, 140px)/1 Arial,
+    sans-serif;
+}
+.rg-site .rg-about-values h3 {
+  color: var(--orange);
+  font: 700 clamp(15px, 1.28vw, 22px)/1.3 var(--title);
+  margin: 35px 0 20px;
+  overflow-wrap: anywhere;
+}
+.rg-about-values article p {
+  font:
+    400 17px/1.55 var(--font-open-sans),
+    Arial,
+    sans-serif;
+  color: var(--body);
+}
+.rg-site .rg-about .rg-news {
+  margin-top: 100px;
+}
+.rg-site .rg-dream h2 {
+  font-size: clamp(30px, 3.2vw, 54px);
+}
+.rg-site .rg-about .rg-dream {
+  padding: 92px 16px 108px;
+}
+.rg-site .rg-about .rg-dream h2 {
+  font-size: clamp(30px, 3.2vw, 54px);
+}
+.rg-site .rg-about .rg-dream .rg-intro {
+  margin-top: 45px;
+}
+.rg-site .rg-about .rg-dream .rg-btn {
+  margin-top: 74px;
+  min-height: 72px;
+  padding-inline: 34px;
+}
+.dark .rg-site .rg-about {
+  --about-gray: var(--surface-secondary);
+  --about-panel: var(--surface-tertiary);
+  --team-panel: var(--surface-secondary);
+  --team-copy: var(--muted);
+}
+.dark .rg-site .rg-about-purpose img {
+  background: white;
+  border-radius: 8px;
+  padding: 4px;
+}
+@media (max-width: 1250px) {
+  .rg-site .rg-about-who {
+    padding: 90px 0 100px;
+  }
+  .rg-about-who > .rg-wrap {
+    gap: 36px;
+  }
+  .rg-about-purpose article > div {
+    padding-right: 12px;
+  }
+  .rg-team-card {
+    padding: 15px;
+  }
+  .rg-team-card p {
+    font-size: 16px;
+  }
+  .rg-about-values .rg-wrap {
+    gap: 14px;
+  }
+  .rg-about-values article p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 950px) {
+  .rg-about-who > .rg-wrap {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+  .rg-site .rg-about-who {
+    padding: 70px 0;
+  }
+  .rg-who-copy {
+    max-width: 720px;
+    margin: auto;
+  }
+  .rg-about-purpose .rg-wrap {
+    gap: 18px;
+  }
+  .rg-about-purpose article {
+    padding: 28px 20px;
+    min-height: 0;
+  }
+  .rg-about-purpose article > div {
+    margin-bottom: 28px;
+    padding: 0;
+  }
+  .rg-who-copy p,
+  .rg-about-purpose p {
+    font-size: 18px;
+  }
+  .rg-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .rg-team-card:nth-child(n + 3) {
+    display: none;
+  }
+  .rg-team-card img {
+    max-width: 360px;
+    margin: auto;
+  }
+  .rg-about-values .rg-wrap {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 36px 18px;
+  }
+  .rg-value-letter {
+    font-size: 90px;
+  }
+}
+@media (max-width: 600px) {
+  .rg-site .rg-about-hero {
+    min-height: 340px;
+    gap: 24px;
+    padding: 50px 18px;
+  }
+  .rg-about-hero p {
+    font-size: 18px;
+  }
+  .rg-site .rg-about-stats {
+    padding: 26px 10px;
+  }
+  .rg-about-stats dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 0;
+  }
+  .rg-about-stats dl > div:nth-child(even) {
+    border-right: 0;
+  }
+  .rg-about-stats dd {
+    font-size: 36px;
+  }
+  .rg-about-stats dt {
+    font-size: 11px;
+  }
+  .rg-about-purpose .rg-wrap {
+    grid-template-columns: 1fr;
+  }
+  .rg-site :is(.rg-about-purpose, .rg-about-team, .rg-about-values) {
+    padding: 55px 0;
+  }
+  .rg-team-carousel {
+    margin-top: 36px;
+  }
+  .rg-team-grid {
+    grid-template-columns: 1fr;
+  }
+  .rg-team-card:nth-child(n + 2) {
+    display: none;
+  }
+  .rg-team-card {
+    max-width: 430px;
+    width: 100%;
+    margin: auto;
+  }
+  .rg-team-card p {
+    font-size: 16px;
+    margin-top: 24px;
+  }
+  .rg-about-values .rg-wrap {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 35px;
+  }
+  .rg-value-letter {
+    width: min(100%, 110px);
+    font-size: 76px;
+  }
+  .rg-site .rg-about-values h3 {
+    font-size: 17px;
+    margin: 20px 0 12px;
+  }
+  .rg-site .rg-about .rg-news {
+    margin-top: 36px;
+  }
+  .rg-site .rg-about .rg-dream {
+    padding: 62px 14px;
+  }
+  .rg-site .rg-about .rg-dream .rg-intro {
+    margin-top: 24px;
+    font-size: 18px;
+  }
+  .rg-site .rg-about .rg-dream .rg-btn {
+    margin-top: 32px;
+    min-height: 48px;
+  }
+}
+.rg-site .rg-who-photo img {
+  border-radius: 43% 0 43% 0;
+}

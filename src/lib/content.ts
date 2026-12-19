@@ -57,6 +57,17 @@ const page = z.object({
   }),
   sections: section.array().min(1),
 });
+export const dedicatedPaths = [
+  "/",
+  "/about-us/",
+  "/shop/",
+  "/services/",
+  "/services/phone-consultation/",
+  "/services/service-plans-autocad-drawings/",
+  "/services/equipment-estimate-quotation/",
+  "/services/on-site-survey-services/",
+  "/services/delivery-service/",
+] as const;
 export type Page = z.infer<typeof page>;
 export type Site = z.infer<typeof site>;
 export type Section = z.infer<typeof section>;
@@ -69,37 +80,67 @@ class LocalJsonContentProvider implements ContentProvider {
   async getSiteSettings() {
     return site.parse(settings);
   }
+
   async getPages() {
     const ids = new Set<string>();
+
     const pages = fs
       .readdirSync(dir)
-      .filter((f) => f.endsWith(".json"))
+      .filter(
+        (f) =>
+          f.endsWith(".json") &&
+          !["home.json", "about-us.json"].includes(f),
+      )
       .map((f) => {
-        const p = page.parse(JSON.parse(fs.readFileSync(dir + f, "utf8")));
-        for (const id of [p.id, p.slug, ...p.sections.map((s) => s.id)]) {
+        const p = page.parse(
+          JSON.parse(fs.readFileSync(dir + f, "utf8")),
+        );
+
+        for (const id of [
+          p.id,
+          p.slug,
+          ...p.sections.map((s) => s.id),
+        ]) {
           if (ids.has(id)) throw Error("Duplicate " + id);
           ids.add(id);
         }
+
         p.sections = p.sections
           .filter((s) => s.isVisible)
           .sort((a, b) => a.sortOrder - b.sortOrder);
+
         return p;
       })
       .filter((p) => p.status === "published");
-    const paths = new Set(pages.map((p) => p.slug));
+
+    const paths = new Set<string>([
+      ...dedicatedPaths,
+      ...pages.map((p) => p.slug),
+    ]);
+
     const site = await this.getSiteSettings();
+
     for (const l of [
       ...site.nav,
       ...site.services,
       ...site.footer,
-      ...pages.flatMap((p) => p.sections.flatMap((s) => s.items)),
+      ...pages.flatMap((p) =>
+        p.sections.flatMap((s) => s.items),
+      ),
     ]) {
-      if ("href" in l && l.href?.startsWith("/") && !paths.has(l.href))
+      if (
+        "href" in l &&
+        l.href?.startsWith("/") &&
+        !paths.has(l.href)
+      ) {
         throw Error("Unknown " + l.href);
+      }
     }
+
     return pages;
   }
 }
+
 const provider: ContentProvider = new LocalJsonContentProvider();
 export const getPages = () => provider.getPages();
 export const getSiteSettings = () => provider.getSiteSettings();
@@ -124,10 +165,8 @@ export const getServiceBySlug = async (slug: string) =>
   (await getServices()).find((p) => p.slug === slug);
 export const getArticleBySlug = async (slug: string) =>
   (await getArticles()).find((p) => p.slug === slug);
-const shared = async (type: Section["type"]) =>
-  (await getPage("/"))?.sections.find((s) => s.type === type)?.items;
-export const getTestimonials = () => shared("testimonials");
-export const getBrandPartners = () => shared("partners");
+export const getTestimonials = async () => (await import("@/components/home/testimonials.json")).default;
+export const getBrandPartners = async () => (await import("@/components/home/brands.json")).default;
 export const getEquipmentCategories = async () =>
   (await getPage("/restaurant/"))?.sections.flatMap((s) =>
     s.items.filter((i) => i.type === "link"),

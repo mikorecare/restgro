@@ -31,7 +31,7 @@
         {
           "type": "link",
           "text": "See Our Inventory",
-          "href": "commerce:/shop/"
+          "href": "/shop/"
         },
         {
           "type": "link",

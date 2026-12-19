@@ -1,18 +1,18 @@
+import { dedicatedRoutePaths } from "@/lib/page-route";
 import { getPages, getPage, getSiteSettings } from "@/lib/content";
 import { Sections } from "@/components/site";
 import { notFound } from "next/navigation";
-type Props = { params: Promise<{ path?: string[] }> };
+type Props = { params: Promise<{ path: string[] }> };
 export async function generateStaticParams() {
-  return (await getPages()).map((p) => ({
-    path: p.slug.split("/").filter(Boolean),
-  }));
+  return (await getPages())
+    .filter((p) => !dedicatedRoutePaths.has(p.slug))
+    .map((p) => ({
+      path: p.slug.split("/").filter(Boolean),
+    }));
 }
 async function current({ params }: Props) {
   const path = (await params).path;
-  return (
-    (await getPage(path?.length ? "/" + path.join("/") + "/" : "/")) ??
-    notFound()
-  );
+  return (await getPage("/" + path.join("/") + "/")) ?? notFound();
 }
 export async function generateMetadata(props: Props) {
   const { seo } = await current(props);
@@ -30,6 +30,8 @@ export async function generateMetadata(props: Props) {
 }
 export default async function Page(props: Props) {
   const p = await current(props);
+
+  const site = await getSiteSettings();
   return (
     <>
       <script
@@ -45,7 +47,7 @@ export default async function Page(props: Props) {
       />
       <Sections
         sections={p.sections}
-        site={await getSiteSettings()}
+        site={site}
         contact={[
           "contact-us",
           "apply-influencer-program",

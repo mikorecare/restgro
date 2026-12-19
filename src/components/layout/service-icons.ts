@@ -1,0 +1,1 @@
+export const serviceIcons = ["21ddc818d99e6a-Phone-Consultation", "aaeb7a175f2213-Service-Plans-AutoCAD-Drawings", "a7b5161220928c-Equipment-Estimate-Quotation", "a42bd4bf5fa065-On-Site-Survey-Services", "a0b181f90cbe0c-Delivery-Service"] as const;

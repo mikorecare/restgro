@@ -1,0 +1,39 @@
+/* Temporary visual styling for routes that still use extracted page records.
+   This scope cannot affect the shared header/footer or designed pages. */
+.rg-site .rg-legacy-content {font:400 16px/1.65 var(--font-quicksand),sans-serif;overflow-wrap:anywhere}
+.rg-site .rg-legacy-content section {width:min(92%,1280px);margin:auto;padding:var(--spacing-section) 0;text-align:left}
+.rg-site .rg-legacy-content > div:nth-child(even) {background:var(--surface-secondary)}
+.rg-site .rg-legacy-content :is(h1,h2,h3,h4,h5,h6) {font-weight:700;line-height:1.25;margin-bottom:1rem;padding:0;text-wrap:balance}
+.rg-site .rg-legacy-content h1 {font-size:clamp(2rem,5vw,72px)}
+.rg-site .rg-legacy-content h2 {font:700 clamp(1.65rem,3vw,42px)/1.25 var(--font-comfortaa),sans-serif}
+.rg-site .rg-legacy-content :is(h3,h4) {font-size:1.35rem}
+.rg-site .rg-legacy-content p {margin-bottom:1.25em}
+.rg-site .rg-legacy-content a {display:inline-block;margin:6px 16px 6px 0}
+.rg-site .rg-legacy-content a:hover {text-decoration:underline}
+.rg-site .rg-legacy-content img {max-height:440px;margin:12px auto}
+.rg-site .rg-legacy-content details {padding:16px;border-bottom:1px solid var(--border)}
+.rg-site .rg-legacy-content summary {font-weight:bold;list-style:revert}
+.rg-site .rg-legacy-content details p {margin-top:1em}
+.rg-site .rg-legacy-content .hero {padding-block:100px}
+.rg-site .rg-legacy-content .hero h1 {font-family:system-ui,sans-serif;white-space:pre-line}
+.rg-site .rg-legacy-content .hero p {max-width:720px;color:var(--muted);font-size:19px}
+.rg-site .rg-legacy-content :is(.cta,button) {display:inline-block;padding:12px 24px;background:var(--accent);color:var(--accent-foreground);font-weight:bold;border-radius:var(--radius-sm)}
+.rg-site .rg-legacy-content .gridCards {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:24px}
+.rg-site .rg-legacy-content .gridCards article {padding:16px;background:var(--surface);border-radius:var(--radius-md);box-shadow:var(--shadow-panel);min-width:0}
+.rg-site .rg-legacy-content .gridCards img {max-height:235px}
+.rg-site .rg-legacy-content .gridCards a {display:block}
+.rg-site .rg-legacy-content .gridCards p {font-size:15px}
+.rg-site .rg-legacy-content form {max-width:650px}
+.rg-site .rg-legacy-content :is(input,textarea) {display:block;width:100%;border:1px solid var(--muted);padding:10px;margin:5px 0 16px;background:var(--surface)}
+.rg-site .rg-legacy-content textarea {min-height:120px}
+.rg-site .rg-legacy-content .partners > div {display:inline-block;width:130px;padding:10px}
+.rg-site .rg-legacy-content .partners img {max-height:100px}
+.rg-site .rg-legacy-content .reviews img {max-height:110px}
+.rg-site .rg-legacy-content .reviews article {max-width:680px;margin:auto}
+.rg-site .rg-legacy-content .reviews h2 {text-align:center}
+.dark .rg-site .rg-legacy-content img {background:white;border-radius:4px}
+@media(max-width:767px) {
+  .rg-site .rg-legacy-content .hero {padding:65px 0 20px}
+  .rg-site .rg-legacy-content .hero h1 {text-align:center}
+  .rg-site .rg-legacy-content .hero p {font-size:16px}
+}

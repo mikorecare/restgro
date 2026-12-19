@@ -1,76 +1,7 @@
-import { homePath } from "@/config/site";
 import Image from "next/image";
 import type { Site, Section } from "@/lib/content";
 import { destination } from "@/config/site";
 import { ContactForm, Carousel } from "./client";
-function Links({ links }: { links: Site["nav"] }) {
-  return links.map((l) => (
-    <a key={l.text + l.href} href={destination(l.href)}>
-      {l.text}
-    </a>
-  ));
-}
-function Navigation({ site }: { site: Site }) {
-  return (
-    <nav>
-      <Links links={site.nav.slice(0, 2)} />
-      <details>
-        <summary>{site.nav[2].text}</summary>
-        <div className="bg-surface shadow-lg">
-          <Links links={[site.nav[2], ...site.services]} />
-        </div>
-      </details>
-      <Links links={site.nav.slice(3)} />
-    </nav>
-  );
-}
-export function Header({ site }: { site: Site }) {
-  return (
-    <header>
-      <div className="top">
-        <Links links={site.social} />
-        <span className="grow" />
-        <Links links={site.account} />
-      </div>
-      <div className="bar">
-        <details className="mobile">
-          <summary aria-label="Menu">☰</summary>
-          <Navigation site={site} />
-        </details>
-        <a href={homePath}>
-          <Image
-            {...site.logo}
-            width={230}
-            height={70}
-            loading="eager"
-            alt={site.logo.alt}
-          />
-        </a>
-        <Navigation site={site} />
-        <a className="cta" href={site.phone.href} aria-label={site.phone.text}>
-          ☎ <span>{site.phone.text}</span>
-        </a>
-      </div>
-    </header>
-  );
-}
-export function Footer({ site }: { site: Site }) {
-  return (
-    <footer className="bg-surface-secondary">
-      <section>
-        <Image {...site.logo} width={240} height={70} alt={site.logo.alt} />
-        <div className="grid gap-4 sm:grid-cols-3">
-          <Links links={site.footer} />
-        </div>
-        {site.copyright}
-      </section>
-      <a className="call" href={site.phone.href}>
-        <strong className="cta">{site.call}</strong>
-        <Image {...site.mascot} width={48} height={60} alt={site.mascot.alt} />
-      </a>
-    </footer>
-  );
-}
 function Blocks({ section }: { section: Section }) {
   return section.items.map((item, i) => {
     const key = section.id + i;
@@ -205,7 +136,7 @@ export function Sections({
   contact: boolean;
 }) {
   return (
-    <main>
+    <main className="rg-legacy-content">
       {sections.map((section, i) => {
         const Component = registry[section.type];
         return (

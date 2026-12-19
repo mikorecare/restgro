@@ -9,6 +9,7 @@ export const commerce = {
   checkout: "/checkout/",
 };
 export function destination(path: string) {
+  if (path === "/shop/") return "/shop/";
   if (!path.startsWith("commerce:")) return path;
   return base && /^https?:\/\//.test(base)
     ? base + path.slice(9)

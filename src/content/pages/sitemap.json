@@ -260,7 +260,7 @@
         {
           "type": "link",
           "text": "Shop",
-          "href": "commerce:/shop/"
+          "href": "/shop/"
         }
       ]
     }

@@ -1,0 +1,13 @@
+.rg-site .rg-influencer { --influencer-blue: var(--blue, #00a9d6); display:grid; grid-template-columns: 1fr 1fr; min-height: 720px; background:var(--surface,#fff); }
+.rg-site .rg-influencer-visual { background: linear-gradient(145deg, #102b3a22, #102b3a66), url('/assets/e59c31a38f3556-restaurant-equipment-1.webp') center / cover no-repeat; }
+.rg-site .rg-influencer-content { width:100%; max-width:760px; margin:auto; padding:clamp(28px,5vw,80px); text-align:center; animation:rg-influencer-enter .55s ease-out both; }
+.rg-site .rg-influencer-logo { display:inline-block; margin-bottom:24px; }
+.rg-site .rg-influencer-logo img { width: min(220px,60vw); height:auto; }
+.rg-site .rg-influencer h1 { font-family:var(--font-comfortaa),sans-serif; font-size:clamp(28px,3vw,46px); line-height:1.2; margin:0 0 20px; }
+.rg-site .rg-influencer h1 span { color:var(--influencer-blue); }
+.rg-site .rg-influencer-content > p { font-size:18px; line-height:1.65; margin:0 0 30px; }
+.rg-site .rg-influencer-form iframe { display:block; width:100%; height:532px; border:0; border-radius:3px; background:#fff; }
+.rg-site .rg-influencer-fallback { display:inline-block; margin-top:16px; color:var(--influencer-blue); font-size:14px; text-decoration:underline; }
+@keyframes rg-influencer-enter { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:767px) { .rg-site .rg-influencer { grid-template-columns:1fr; min-height:0; } .rg-site .rg-influencer-visual { display:none; } .rg-site .rg-influencer-content { padding:40px 20px; } }
+@media(prefers-reduced-motion:reduce) { .rg-site .rg-influencer-content { animation:none; } }

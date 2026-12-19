@@ -1,0 +1,55 @@
+{
+  "hero": "/assets/f691cb1ee6ba1f-Cooking-Equipment-The-Heart-of-Every-Kitchen.webp",
+  "categories": [
+    {
+      "name": "Commercial Cooking Equipment",
+      "image": "/assets/bd924c9b8ab5a3-Imperial-IR-4-24-Gas-Restaurant-Range-4-Open-Burners-wi.webp"
+    },
+    {
+      "name": "Commercial Refrigeration",
+      "image": "/assets/1ce8aee0de312e-Atosa-MSF8302GR-48-2-Door-Sandwich-Salad-Prep-Table-1.webp"
+    },
+    {
+      "name": "Furniture",
+      "image": "/assets/f79cfd8e295425-Industrial-Metal-Ladder-Back-Bar-Stool-with-Wood-Seat-1.webp"
+    },
+    {
+      "name": "Stainless Steel Tables & Workstations",
+      "image": "/assets/a0b49bf93a0564-48-Stainless-Steel-Work-Table-with-Two-Adjustable-Under.webp"
+    },
+    {
+      "name": "Tables & Workstations",
+      "image": "/assets/8f4b7f57735f44-60x30-Mobile-Stainless-Work-Table-1.webp"
+    }
+  ],
+  "brands": [
+    {
+      "name": "Vulcan",
+      "image": "/assets/84277ee1cd1df5-vulcan.webp"
+    },
+    {
+      "name": "Vollrath",
+      "image": "/assets/be693488ed1eb8-vollrath.webp"
+    },
+    {
+      "name": "Vitamix",
+      "image": "/assets/b0958f4b7dcc18-vitamix.webp"
+    },
+    {
+      "name": "True",
+      "image": "/assets/a082d1c2d000c1-true.webp"
+    },
+    {
+      "name": "Pitco",
+      "image": "/assets/b0bb7157e83cea-pitco.webp"
+    },
+    {
+      "name": "Perlick",
+      "image": "/assets/a7a2fb63660c91-perlick.webp"
+    },
+    {
+      "name": "Manitowoc",
+      "image": "/assets/38c30b78c8381f-manitowoc.webp"
+    }
+  ]
+}

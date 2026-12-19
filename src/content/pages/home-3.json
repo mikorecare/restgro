@@ -27,7 +27,7 @@
         {
           "type": "link",
           "text": "Explore Products",
-          "href": "commerce:/shop/"
+          "href": "/shop/"
         },
         {
           "type": "link",
@@ -476,7 +476,7 @@
         {
           "type": "link",
           "text": "View All Products",
-          "href": "commerce:/shop/"
+          "href": "/shop/"
         },
         {
           "type": "p",

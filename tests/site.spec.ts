@@ -18,7 +18,7 @@ test("exported pages and links", async ({ page }) => {
     await expect(page.locator("main")).toBeVisible();
     const $ = load(fs.readFileSync("out" + path + "index.html"));
     $("img,a").each((_, e) => {
-      const target = $(e).attr("src") || $(e).attr("href");
+      const target = ($(e).attr("src") || $(e).attr("href"))?.split(/[?#]/)[0];
       if (target?.startsWith("/"))
         expect(
           fs.existsSync(
@@ -43,14 +43,38 @@ test("responsive controls", async ({ page }) => {
       String(width),
     ).toBeLessThanOrEqual(width);
     await page.screenshot({ path: "test-results/" + width + ".jpg" });
-    if (width < 1024) await page.locator(".mobile > summary").click();
-    await page.locator("nav:visible summary").press("Enter");
-    await expect(page.locator("nav:visible details a").first()).toBeVisible();
+    if (await page.getByLabel("Navigation menu").isVisible()) {
+      await page.getByLabel("Navigation menu").click();
+      await page.locator(".rg-mobile-services:visible summary").press("Enter");
+      await expect(
+        page.locator(".rg-mobile-services:visible a").first(),
+      ).toBeVisible();
+    } else {
+      await page.locator("header .rg-mega-trigger").first().press("Enter");
+      await expect(
+        page.locator("header .rg-mega-panel a").first(),
+      ).toBeVisible();
+    }
   }
-  await page.locator(".reviews button").last().click();
-  await expect(page.locator(".reviews")).toContainText("2 / 3");
-  await page.locator("main details summary").first().click();
-  await expect(page.locator("main details[open] p").first()).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(page.locator("header .rg-mega-panel").first()).toBeHidden();
+  await page
+    .getByLabel("Next testimonial")
+    .evaluate((e) =>
+      e.scrollIntoView({ block: "center", behavior: "instant" }),
+    );
+  await page.getByLabel("Next testimonial").click();
+  await expect(page.locator(".rg-reviews figure").nth(1)).toBeVisible();
+  await page
+    .locator(".rg-faq details summary")
+    .nth(1)
+    .evaluate((e) =>
+      e.scrollIntoView({ block: "center", behavior: "instant" }),
+    );
+  await page.locator(".rg-faq details summary").nth(1).click();
+  await expect(
+    page.locator(".rg-faq details").nth(1).locator("p"),
+  ).toBeVisible();
   await page.evaluate(() => localStorage.setItem("theme", "dark"));
   await page.reload();
   await expect(page.locator("html")).toHaveClass(/dark/);

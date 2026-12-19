@@ -1,0 +1,360 @@
+.rg-site .walk,
+.walk-product {
+  --navy: #071b2a;
+  --paper: #f8fafb;
+  --ink: #0a2538;
+  color: var(--ink);
+  background: var(--paper);
+  font:
+    600 15px/1.4 var(--font-quicksand),
+    sans-serif;
+  border: 0;
+  padding: 0;
+  text-align: left;
+}
+.rg-site:has(.walk:not([hidden])) .rg-call span {
+  font-size: 0;
+  gap: 0;
+  padding: 0;
+  width: 52px;
+  min-height: 52px;
+  border-radius: 50%;
+  justify-content: center;
+}
+.rg-site:has(.walk:not([hidden])) .rg-call img {
+  display: none;
+}
+.rg-site:has(.walk:not([hidden])) .rg-call {
+  right: 12px;
+  bottom: 10px;
+}
+.rg-site .walk:focus {
+  outline: none;
+}
+.rg-site .rg-btn.rg-more {
+  margin-top: 30px;
+}
+.walk button,
+.walk select,
+.walk a {
+  cursor: pointer;
+  font-weight: 700;
+}
+.walk :focus-visible {
+  outline: 3px solid var(--brand-orange);
+  outline-offset: 3px;
+}
+.walk-toolbar,
+.walk-route,
+.walk-controls,
+.walk-explore,
+.walk-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.walk-stage {
+  position: relative;
+  background: #071b2a;
+  height: clamp(36vw, calc(100svh - 272px), 56.25vw);
+  overflow: hidden;
+  isolation: isolate;
+}
+.walk-toolbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 16px 4vw;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.walk-toolbar :is(select, button) {
+  pointer-events: auto;
+  color: white;
+  border: 1px solid #fffb;
+  background: #071b2aee;
+  padding: 10px 16px;
+  border-radius: 30px;
+  box-shadow: 0 3px 12px #0004;
+  min-height: 44px;
+}
+.walk-toolbar button span {
+  font-size: 18px;
+  line-height: 1;
+  margin-left: 5px;
+}
+.walk-toolbar :is(select, button):hover {
+  background: #0b3d55;
+}
+.walk-frame {
+  position: absolute;
+  width: 100%;
+  aspect-ratio: 16/9;
+  left: 50%;
+  top: 30%;
+  transform: translate(-50%, -30%);
+  touch-action: pan-y;
+}
+.walk-frame picture,
+.walk-frame video,
+.rg-site .walk-frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.walk-frame video,
+.walk-frame .incoming {
+  opacity: 0;
+  transition: opacity 170ms linear;
+  pointer-events: none;
+}
+.walk-frame .incoming {
+  z-index: 1;
+}
+.walk-frame video.playing,
+.walk-frame .landed {
+  opacity: 1;
+}
+.walk-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  filter: drop-shadow(0 2px 7px #0007);
+}
+.walk-pin:before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  border: 3px solid white;
+  background: var(--brand-orange);
+  border-radius: 50%;
+  box-shadow: 0 0 0 7px #00182996;
+  flex: none;
+}
+.walk-pin span,
+.walk-tag {
+  padding: 10px 16px;
+  background: var(--navy);
+  color: white;
+  border: 1px solid #ffffffad;
+  border-radius: 50px;
+  font-size: 14px;
+  line-height: 1.3;
+  text-align: center;
+}
+.walk-tag {
+  left: 50%;
+  top: min(80%, calc(30% + 18vw));
+  gap: 12px;
+  white-space: nowrap;
+}
+.walk .walk-tag:hover {
+  color: white;
+  background: #0b3d55;
+}
+.walk-pin span {
+  position: absolute;
+  bottom: 102%;
+  display: none;
+  width: max-content;
+  max-width: 170px;
+}
+.walk-pin:is(:hover, :focus-visible) span {
+  display: block;
+}
+.walk-pin:is(:hover, :focus-visible):before {
+  background: var(--brand-blue);
+}
+.walk-dock {
+  padding: 18px 4vw 24px;
+  border-bottom: 1px solid #b6c9d4;
+}
+.walk-route {
+  flex-wrap: wrap;
+  gap: 16px 28px;
+}
+.walk-route small,
+.walk-product small {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: #006b93;
+}
+.rg-site .walk-route h2,
+.rg-site .walk-product h3 {
+  font:
+    700 clamp(22px, 2vw, 32px)/1.25 var(--font-comfortaa),
+    sans-serif;
+  padding: 0;
+  margin: 4px 0;
+}
+.walk-controls button,
+.walk-explore a,
+.walk-links > *,
+.walk-product a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  gap: 9px;
+  min-height: 44px;
+  text-decoration: none;
+  border: 1px solid #b6c9d4;
+  border-radius: 10px;
+  background: white;
+}
+.walk-explore {
+  margin-left: auto;
+}
+.walk .walk-primary {
+  background: var(--brand-orange);
+  border-color: transparent;
+  color: #181b1f;
+  font-weight: 800;
+}
+.walk .walk-primary:hover {
+  background: #ffa842;
+  color: #181b1f;
+}
+.walk-links,
+.rg-site .walk-welcome {
+  margin-top: 14px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.walk-links > * {
+  max-width: 320px;
+  min-height: 46px;
+  text-align: left;
+}
+.rg-site .walk-links img {
+  object-fit: contain;
+  max-height: 35px;
+  flex: none;
+}
+.walk-links > *:hover,
+.walk-explore a:hover {
+  background: #e0f5ff;
+  color: #063d52;
+}
+.rg-site .walk-welcome {
+  font-size: 17px;
+}
+.walk-product {
+  margin: auto;
+  width: min(420px, 93vw);
+  border-radius: 18px;
+  max-height: 91dvh;
+  padding: 25px;
+  box-shadow: 0 20px 60px #0005;
+}
+.walk-product::backdrop {
+  background: #061420b5;
+}
+.walk-product button {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: #eaf0f3;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  font-size: 24px;
+}
+.rg-site .walk-product img {
+  height: 30dvh;
+  object-fit: contain;
+  margin: 15px auto;
+}
+.rg-site .walk-product h3 {
+  font-size: 20px;
+  margin: 10px 0 22px;
+}
+@media (max-width: 980px) {
+  .walk-route {
+    justify-content: space-between;
+  }
+  .walk-explore {
+    margin: 0;
+  }
+}
+@media (max-width: 760px) {
+  .rg-site:has(.walk:not([hidden])) .rg-cart {
+    top: auto;
+    bottom: 90px;
+  }
+  .walk-stage {
+    height: calc(64vw + 56px);
+  }
+  .walk-frame {
+    width: 113.78%;
+    top: 56px;
+    transform: translateX(-50%);
+    overflow: hidden;
+  }
+  .walk-toolbar {
+    top: 0;
+    height: 56px;
+    padding: 6px 3vw;
+    background: var(--navy);
+    font-size: 13px;
+  }
+  .walk-toolbar :is(button, select) {
+    padding: 8px;
+    max-width: 49vw;
+  }
+  .walk-toolbar button span {
+    margin-left: 0;
+  }
+  .walk-tag {
+    top: 81%;
+    font-size: 13px;
+    min-height: 40px;
+    padding: 8px 14px;
+  }
+  .walk-dock {
+    padding: 18px 5vw;
+  }
+  .walk-route {
+    gap: 12px;
+  }
+  .walk-controls,
+  .walk-explore {
+    width: 100%;
+    gap: 8px;
+  }
+  .walk-explore a {
+    padding: 8px;
+    font-size: 13px;
+    flex: auto;
+  }
+  .walk-controls .walk-primary {
+    flex: 1;
+  }
+  .walk-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 8px;
+  }
+  .walk-links > * {
+    justify-content: flex-start;
+    padding: 8px;
+    font-size: 13px;
+    min-height: 56px;
+  }
+  .walk-pin span {
+    visibility: hidden;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .walk * {
+    transition: none !important;
+  }
+}
