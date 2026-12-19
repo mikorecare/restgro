@@ -1,0 +1,304 @@
+{
+  "id": "international-shipping-policy",
+  "slug": "/international-shipping-policy/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "International Shipping Policy - RestGro",
+    "description": "",
+    "image": "/assets/d082d9cc232e28-Official-Logo.webp",
+    "canonical": "https://restgro.com/international-shipping-policy/"
+  },
+  "sections": [
+    {
+      "id": "international-shipping-policy-5ffd0141",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "International Shipping Policy"
+        },
+        {
+          "type": "p",
+          "text": "Last updated: December 30, 2025"
+        },
+        {
+          "type": "p",
+          "text": "📦 Scope of International Shipping"
+        },
+        {
+          "type": "p",
+          "text": "RestGro offers international shipping for outfitting supplies and equipment to select destinations outside the continental United States. This policy applies to purchases made through:"
+        },
+        {
+          "type": "p",
+          "text": "Our website ("
+        },
+        {
+          "type": "link",
+          "text": "restgro.com",
+          "href": "/"
+        },
+        {
+          "type": "p",
+          "text": ", powered by WooCommerce)"
+        },
+        {
+          "type": "p",
+          "text": "Our eBay store (subject to eBay’s international shipping terms)"
+        },
+        {
+          "type": "p",
+          "text": "Other approved platforms where RestGro conducts business"
+        },
+        {
+          "type": "p",
+          "text": "🚛 Shipping Methods and Carriers"
+        },
+        {
+          "type": "p",
+          "text": "We partner with trusted carriers to ensure safe and timely delivery worldwide:"
+        },
+        {
+          "type": "p",
+          "text": "Small Items and Smallwares"
+        },
+        {
+          "type": "p",
+          "text": "— Shipped via USPS International, UPS Worldwide, or FedEx International Economy/Express."
+        },
+        {
+          "type": "p",
+          "text": "Large or Heavy Equipment"
+        },
+        {
+          "type": "p",
+          "text": "(e.g., refrigeration units, shelving, ovens) — Shipped via international freight carriers on pallets."
+        },
+        {
+          "type": "p",
+          "text": "Delivery Options:"
+        },
+        {
+          "type": "p",
+          "text": "Standard International Shipping:"
+        },
+        {
+          "type": "p",
+          "text": "Cost-effective, longer transit times."
+        },
+        {
+          "type": "p",
+          "text": "Expedited International Shipping:"
+        },
+        {
+          "type": "p",
+          "text": "Faster delivery, higher fees."
+        },
+        {
+          "type": "p",
+          "text": "Freight with Lift Gate Service:"
+        },
+        {
+          "type": "p",
+          "text": "Recommended for heavy items delivered to locations without a loading dock."
+        },
+        {
+          "type": "p",
+          "text": "Inside Delivery / White Glove Service:"
+        },
+        {
+          "type": "p",
+          "text": "Available in select countries upon request (additional fees apply)."
+        },
+        {
+          "type": "p",
+          "text": "💲 Shipping Rates, Duties, and Taxes"
+        },
+        {
+          "type": "p",
+          "text": "Rates:"
+        },
+        {
+          "type": "p",
+          "text": "Calculated in real-time at checkout based on weight, dimensions, destination, and selected service."
+        },
+        {
+          "type": "p",
+          "text": "Customs Duties & Taxes:"
+        },
+        {
+          "type": "p",
+          "text": "Customers are responsible for all import duties, VAT, tariffs, brokerage fees, and local taxes. These are not included in RestGro’s shipping charges."
+        },
+        {
+          "type": "p",
+          "text": "Free Shipping:"
+        },
+        {
+          "type": "p",
+          "text": "U.S. domestic free shipping offers do not apply to international orders."
+        },
+        {
+          "type": "p",
+          "text": "Non-Refundable Fees:"
+        },
+        {
+          "type": "p",
+          "text": "Original shipping charges, duties, and taxes are non-refundable unless due to RestGro error."
+        },
+        {
+          "type": "p",
+          "text": "⏱️ Estimated Delivery Times"
+        },
+        {
+          "type": "p",
+          "text": "Delivery times vary by destination and customs clearance:"
+        },
+        {
+          "type": "p",
+          "text": "Standard International:"
+        },
+        {
+          "type": "p",
+          "text": "7–21 business days."
+        },
+        {
+          "type": "p",
+          "text": "Expedited International:"
+        },
+        {
+          "type": "p",
+          "text": "5–10 business days."
+        },
+        {
+          "type": "p",
+          "text": "Freight Shipments:"
+        },
+        {
+          "type": "p",
+          "text": "14–30 business days depending on carrier scheduling and customs processing."
+        },
+        {
+          "type": "p",
+          "text": "👉 Note: Delays may occur due to customs inspections, weather, or carrier issues."
+        },
+        {
+          "type": "p",
+          "text": "🚫 Restrictions"
+        },
+        {
+          "type": "p",
+          "text": "Geographic Restrictions:"
+        },
+        {
+          "type": "p",
+          "text": "We cannot ship to embargoed countries or regions restricted by U.S. law."
+        },
+        {
+          "type": "p",
+          "text": "Item Restrictions:"
+        },
+        {
+          "type": "p",
+          "text": "Certain products may not be eligible for international shipping, including:"
+        },
+        {
+          "type": "p",
+          "text": "Oversized or extremely heavy equipment"
+        },
+        {
+          "type": "p",
+          "text": "Hazardous materials (e.g., chemicals, flammable goods)"
+        },
+        {
+          "type": "p",
+          "text": "Perishable or consumable items"
+        },
+        {
+          "type": "p",
+          "text": "P.O. Boxes:"
+        },
+        {
+          "type": "p",
+          "text": "Freight shipments require a physical address. Small items may ship to P.O. Boxes via USPS International."
+        },
+        {
+          "type": "p",
+          "text": "🛡️ Damage or Issues During Shipping"
+        },
+        {
+          "type": "p",
+          "text": "Inspect shipments upon delivery and note any visible damage on the delivery receipt before signing."
+        },
+        {
+          "type": "p",
+          "text": "Report visible damage within"
+        },
+        {
+          "type": "p",
+          "text": "48 hours"
+        },
+        {
+          "type": "p",
+          "text": "and concealed damage within"
+        },
+        {
+          "type": "p",
+          "text": "5 days"
+        },
+        {
+          "type": "p",
+          "text": "with photos and details."
+        },
+        {
+          "type": "p",
+          "text": "RestGro will assist with claims and replacements, but customs inspections may affect resolution timelines."
+        },
+        {
+          "type": "p",
+          "text": "📍 Local Pickup"
+        },
+        {
+          "type": "p",
+          "text": "International customers visiting Georgia may arrange local pickup at our facilities to avoid shipping fees. Contact us to schedule."
+        },
+        {
+          "type": "p",
+          "text": "🔄 Policy Updates"
+        },
+        {
+          "type": "p",
+          "text": "RestGro may update this International Shipping Policy periodically. The latest version will always be posted on our website with an updated “Last updated” date."
+        },
+        {
+          "type": "p",
+          "text": "📞 Contact Us"
+        },
+        {
+          "type": "p",
+          "text": "If you have questions about shipping, rates, or your order:"
+        },
+        {
+          "type": "p",
+          "text": "Email:"
+        },
+        {
+          "type": "p",
+          "text": "Phone: [(229) 222-8997, 1-833-RESTGRO]"
+        },
+        {
+          "type": "p",
+          "text": "Website:"
+        },
+        {
+          "type": "link",
+          "text": "https://www.restgro.com/contact",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

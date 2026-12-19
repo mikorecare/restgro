@@ -1,0 +1,399 @@
+{
+  "id": "about-us",
+  "slug": "/about-us/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "RestGro Moultrie | Restaurant Kitchen Design & Equipment Experts",
+    "description": "RestGro provides commercial kitchen design and equipment in the Moultrie, Georgia—CAD layouts, planning support, and complete setup solutions.",
+    "image": "/assets/3ec8436f56a010-about-us-1st-section-image.webp",
+    "canonical": "https://restgro.com/about-us/"
+  },
+  "sections": [
+    {
+      "id": "about-us-66ee0af",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "About RestGro"
+        },
+        {
+          "type": "p",
+          "text": "Pioneering Excellence in Commercial Kitchen Solutions since 1991."
+        }
+      ]
+    },
+    {
+      "id": "about-us-b73346e",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "p",
+          "text": "Years of Experience"
+        },
+        {
+          "type": "p",
+          "text": "0"
+        },
+        {
+          "type": "p",
+          "text": "+"
+        },
+        {
+          "type": "p",
+          "text": "Projects Completed"
+        },
+        {
+          "type": "p",
+          "text": "Products Sold"
+        },
+        {
+          "type": "p",
+          "text": "Happy Clients"
+        },
+        {
+          "type": "p",
+          "text": "%"
+        }
+      ]
+    },
+    {
+      "id": "about-us-fff4864",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/3ec8436f56a010-about-us-1st-section-image.webp",
+            "alt": "Who We Are"
+          }
+        },
+        {
+          "type": "h2",
+          "text": "Who We Are"
+        },
+        {
+          "type": "p",
+          "text": "RestGro is a leading Restaurant, Grocery, and Convenience Equipment Company headquartered in Moultrie, Georgia, serving clients nationwide. With 35 years of construction expertise and 25 years of culinary experience, we specialize in designing efficient, sustainable, and easy-to-clean spaces while supplying high-quality new, used, and reconditioned equipment."
+        },
+        {
+          "type": "p",
+          "text": "We partner with a diverse range of businesses—including restaurants (from fast casual and fine dining to food trucks and ghost kitchens), grocery stores (supermarkets, delis, and specialty markets), and convenience stores—to deliver cost-effective solutions that prioritize savings, employee retention, operational efficiency, and scalability for future growth or franchising."
+        }
+      ]
+    },
+    {
+      "id": "about-us-926461c",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h3",
+          "text": "Our Mission"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/fb8e1aed15b805-mission.webp",
+            "alt": ""
+          }
+        },
+        {
+          "type": "p",
+          "text": "To design and equip restaurant, grocery, and convenience spaces across the United States with innovative, cost-effective solutions using high-quality new, used, and reconditioned equipment."
+        },
+        {
+          "type": "h3",
+          "text": "Our Vision"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/fc4f029f56ba02-vision.webp",
+            "alt": ""
+          }
+        },
+        {
+          "type": "p",
+          "text": "To become the leading Restaurant, Grocery, and Convenience Equipment Company in the United States, recognized for our deep expertise, resourceful solutions, scalable franchise support, and ability to create distinctive, highly efficient spaces that help clients stand out and succeed."
+        }
+      ]
+    },
+    {
+      "id": "about-us-80fa8a1",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 5,
+      "items": [
+        {
+          "type": "h2",
+          "text": "The RestGro Team"
+        },
+        {
+          "type": "p",
+          "text": "A dedicated collective of designers, equipment specialists, and consultants committed to your success."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/e0f07025f08a8c-Matt-Nemeth.webp",
+            "alt": "Matt Nemeth"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Matt Nemeth"
+        },
+        {
+          "type": "p",
+          "text": "FounderMatt serves as the primary architect behind RestGro’s growth and operational strategy, providing the guiding light for the company’s mission to equip culinary visions. As Founder, he oversees the high-level coordination of the USA Team, ensuring that every project—from initial concept to final installation—adheres to strict timelines and exceptional quality standards. By bridging the gap between client needs and technical execution, Matt drives results-oriented outcomes in kitchen design, equipment procurement, and operational setup. His leadership ensures that RestGro delivers more than just equipment; he builds sustainable, efficient, and easy-to-clean spaces that help restaurants, grocery stores, and convenience operations reduce costs and scale for long-term success."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/284942b3d3671a-Paddy-Faustino-1024x1024.webp",
+            "alt": "Paddy Faustino"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Paddy Faustino"
+        },
+        {
+          "type": "p",
+          "text": "Project Manager / Operations Manager Paddy serves as RestGro’s Onshore Operations Lead, acting as the primary link between client needs and project execution. He oversees local operations and coordinates closely with the offshore team to ensure every equipment solution and kitchen design meets our rigorous standards. By managing on-site logistics and strategic planning, Paddy ensures that RestGro delivers high-performance, cost-effective environments that empower restaurants and retail operations to scale with confidence."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/144bb7f129e11b-Charlie-Caldosa-1-1024x1024.webp",
+            "alt": "Charlie Caldosa"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Charlie Caldosa"
+        },
+        {
+          "type": "p",
+          "text": "IT SpecialistCharlie is RestGro's essential IT Specialist, providing comprehensive support to keep the team productive and connected. He promptly resolves IT concerns, troubleshoots issues, accesses laptops remotely for quick fixes, and ensures smooth technology operations across the organization. Charlie also handles account creation and management, enabling seamless collaboration and reliable systems that support RestGro's nationwide service to restaurant, grocery, and convenience store clients. His fast, dependable technical expertise helps maintain the efficiency and responsiveness our partners expect."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/2d168c091668dc-Roniefil-Porquiado-1024x1024.webp",
+            "alt": "Roniefil Porquiado"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Roniefil Porquiado"
+        },
+        {
+          "type": "p",
+          "text": "Web DeveloperRon is RestGro's skilled Website Developer, responsible for building, maintaining, and optimizing our online platform to effectively showcase our expertise in restaurant, grocery, and convenience equipment solutions. He codes and updates the site with clean, responsive design, ensuring seamless functionality, fast performance, and user-friendly navigation for clients nationwide. Ron integrates features that highlight our sustainable designs, cost-effective equipment options (new, used, and reconditioned), and client success stories—supporting lead generation, information sharing, and digital engagement that helps businesses explore efficient, scalable solutions for their operations. His technical work keeps RestGro's digital presence professional, reliable, and aligned with our commitment to quality and client success."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/ea273905151b05-Richelyne-Modelo-1024x1024.webp",
+            "alt": "Richelyne Modelo"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Richelyne Modelo"
+        },
+        {
+          "type": "p",
+          "text": "Recruiter (Onshore US and Offshore PH)Richelyn is RestGro's dedicated Recruiter, expertly sourcing and onboarding talent both onshore in the US and offshore in the Philippines. She identifies skilled professionals who embody RestGro's commitment to quality, efficiency, and client success, building strong teams across operations, support, and project roles. Through strategic screening and recruitment, Richelyn fuels RestGro's growth—ensuring we continue delivering cost-effective, scalable equipment and design solutions to diverse businesses, from fast-casual restaurants and ghost kitchens to supermarkets and convenience stores."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/4ce860318b0d37-Jonathan-1024x1024.webp",
+            "alt": "Jonathan Vallo"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Jonathan Vallo"
+        },
+        {
+          "type": "p",
+          "text": "Social Media ManagerJonathan is RestGro’s strategic Social Media Manager, responsible for managing and scaling our brand across all major social platforms. He crafts results-driven content strategies that highlight our inventory of new and reconditioned equipment, sustainable designs, and client success stories. With a keen eye for detail, Jonathan manages all graphics creation and ensures every post aligns with RestGro’s core brand standards. Through targeted engagement and consistent visual storytelling, he builds lasting connections with fine dining establishments, specialty markets, and fast-casual brands nationwide."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/6fe82853f94b80-Joyce-Cuenco-1024x1024.webp",
+            "alt": "Joyce Cuenco"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Joyce Cuenco"
+        },
+        {
+          "type": "p",
+          "text": "Social Media ManagerJoyce is RestGro's dynamic Social Media Manager, managing and growing our presence across all major platforms—including Facebook, Instagram, TikTok, Pinterest, X, Threads, YouTube, and LinkedIn. She creates engaging content that showcases our high-quality new, used, and reconditioned equipment, sustainable kitchen designs, client success stories, and industry tips—helping restaurants, grocery stores, and convenience businesses discover cost-saving, efficient solutions. Joyce also handles graphics creation and strictly maintains brand guidelines to ensure consistent, professional visual identity across all channels. Her strategic approach builds brand visibility, fosters community engagement, and connects RestGro with fast-casual spots, fine dining, food trucks, specialty markets, and more nationwide."
+        }
+      ]
+    },
+    {
+      "id": "about-us-f5abf0c",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 6,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Our Core Values"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/154e742dc7af59-R-1024x1024.webp",
+            "alt": "Resourcefulness"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Resourcefulness"
+        },
+        {
+          "type": "p",
+          "text": "Delivering value through high-quality new, used, and reconditioned equipment."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/478c89ad235c30-E-1024x1024.webp",
+            "alt": "Excellence"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Excellence"
+        },
+        {
+          "type": "p",
+          "text": "Executing superior projects backed by 35 years of proven construction expertise."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/34b3eff2d8f8ca-S-1024x1024.webp",
+            "alt": "Service"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Service"
+        },
+        {
+          "type": "p",
+          "text": "Personalized solutions informed by 25 years of culinary experience."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/f57781d12a31cc-T-1024x1024.webp",
+            "alt": "Teamwork"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Teamwork"
+        },
+        {
+          "type": "p",
+          "text": "Close collaboration to build seamless, high-impact spaces."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/7fd0004a0806dc-G-1024x1024.webp",
+            "alt": "Growth"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Growth"
+        },
+        {
+          "type": "p",
+          "text": "Continuous improvement and expanding to support client success."
+        },
+        {
+          "type": "h3",
+          "text": "Responsibility"
+        },
+        {
+          "type": "p",
+          "text": "Acting with integrity, accountability, and sustainability."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/22eebbc887cdfc-O-1024x1024.webp",
+            "alt": "Originality"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Originality"
+        },
+        {
+          "type": "p",
+          "text": "Creating distinctive spaces that set RestGro and our clients apart."
+        }
+      ]
+    },
+    {
+      "id": "about-us-d0ee144",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 7,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Subscribe to Our Newsletter"
+        },
+        {
+          "type": "p",
+          "text": "Get updates to our latest products, exclusive industry insights, and special offers delivered straight to your inbox."
+        }
+      ]
+    },
+    {
+      "id": "about-us-cd6dc66",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 8,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

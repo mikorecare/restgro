@@ -1,0 +1,1055 @@
+{
+  "id": "home-3",
+  "slug": "/home-3/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Home 3 - RestGro",
+    "description": "",
+    "image": "/assets/4d6642f4f756ad-Home-3.webp",
+    "canonical": "https://restgro.com/home-3/"
+  },
+  "sections": [
+    {
+      "id": "home-3-551ff89",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Equipping Your Vision From Start to Finish."
+        },
+        {
+          "type": "p",
+          "text": "Premium restaurant equipment and expert consulting services designed to scale your culinary dreams into successful realities."
+        },
+        {
+          "type": "link",
+          "text": "Explore Products",
+          "href": "commerce:/shop/"
+        },
+        {
+          "type": "link",
+          "text": "Learn More",
+          "href": "/services/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/4d6642f4f756ad-Home-3.webp",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "home-3-a4f1af3",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "p",
+          "text": "DESIGN"
+        },
+        {
+          "type": "p",
+          "text": "BUILD"
+        },
+        {
+          "type": "p",
+          "text": "EQUIP"
+        },
+        {
+          "type": "p",
+          "text": "SERVICE"
+        },
+        {
+          "type": "p",
+          "text": "RESTORE"
+        },
+        {
+          "type": "p",
+          "text": "Years of Experience"
+        },
+        {
+          "type": "p",
+          "text": "0"
+        },
+        {
+          "type": "p",
+          "text": "+"
+        },
+        {
+          "type": "p",
+          "text": "Projects Completed"
+        },
+        {
+          "type": "p",
+          "text": "Products Sold"
+        },
+        {
+          "type": "p",
+          "text": "Happy Clients"
+        },
+        {
+          "type": "p",
+          "text": "%"
+        }
+      ]
+    },
+    {
+      "id": "home-3-1bcff85",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Our Services"
+        },
+        {
+          "type": "p",
+          "text": "From initial consultation to final delivery, RestGro provides end-to-end solutions for all your commercial equipment needs."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/44f3e9e8398e68-phone-consultation-1.webp",
+            "alt": "Phone Consultation"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Phone Consultation"
+        },
+        {
+          "type": "p",
+          "text": "Expert guidance in selecting the right equipment for your restaurant, grocery store, or convenience store needs."
+        },
+        {
+          "type": "link",
+          "text": "Schedule Call",
+          "href": "/services/phone-consultation/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/5472140e012e5e-site-survey.webp",
+            "alt": "On-site Survey"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "On-site Survey"
+        },
+        {
+          "type": "link",
+          "text": "Book Survey",
+          "href": "/services/on-site-survey-services/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/e55a1ceba83741-food-service-plan.webp",
+            "alt": "Food Service Plans"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Food Service Plans"
+        },
+        {
+          "type": "p",
+          "text": "Tailored planning solutions designed specifically for your food service establishment’s unique requirements."
+        },
+        {
+          "type": "link",
+          "text": "Get Plan",
+          "href": "/services/service-plans-autocad-drawings/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/555fd051ebe1ea-autocad.webp",
+            "alt": "AutoCAD Drawings"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "AutoCAD Drawings"
+        },
+        {
+          "type": "p",
+          "text": "Precise technical drawings for equipment layout and installation to maximize space efficiency."
+        },
+        {
+          "type": "link",
+          "text": "Request Drawing",
+          "href": "/services/service-plans-autocad-drawings/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/c0dc9782237797-equipment.webp",
+            "alt": "Equipment Estimates"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Equipment Estimates"
+        },
+        {
+          "type": "p",
+          "text": "Detailed quotations with competitive pricing to help you make informed purchasing decisions."
+        },
+        {
+          "type": "link",
+          "text": "Get Quote",
+          "href": "/services/equipment-estimate-quotation/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/7f25643dfa467e-delivery.webp",
+            "alt": "Equipment Delivery"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Equipment Delivery"
+        },
+        {
+          "type": "p",
+          "text": "Reliable delivery and professional setup services to get your equipment operational quickly."
+        }
+      ]
+    },
+    {
+      "id": "home-3-8cbc074",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Our Brand Partners"
+        },
+        {
+          "type": "p",
+          "text": "Restaurant, Grocery and Convenience Outfitters"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/e8ae2201fe2e42-vulcan-150x150.webp",
+            "alt": "Vulcan commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/53119f5a710d43-vollrath-150x150.webp",
+            "alt": "Vollrath commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/f84d57de6fb7c1-vitamix-150x150.webp",
+            "alt": "Vitamix commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/e35e5dade3bbec-true-150x150.webp",
+            "alt": "True commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/f81cf6e3d1f296-pitco-150x150.webp",
+            "alt": "Pitco commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/bb7a4a67ce8f27-perlick-150x150.webp",
+            "alt": "Perlick commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/40e8e28ae2a716-manitowoc-150x150.webp",
+            "alt": "Manitowoc commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/ba3fc441adfbd8-liebherr-150x150.webp",
+            "alt": "Liebherr commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/77f6e18d21e94d-krowne-150x150.webp",
+            "alt": "Krowne commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/24fe1b7063a713-kold-draft-150x150.webp",
+            "alt": "Kold Draft commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/569adedc05fe90-ice-o-matic-150x150.webp",
+            "alt": "Ice o Matic commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/b40153333bad6c-hoshizaki-150x150.webp",
+            "alt": "Hoshizaki commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/7a1fda39514568-hestan-150x150.webp",
+            "alt": "Hestan commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/8ab327930d94bd-glastender-150x150.webp",
+            "alt": "Glastender commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/e48eba298f13dd-eagle-group-150x150.webp",
+            "alt": "Eagle Group commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/565d6a0c499f95-duke-150x150.webp",
+            "alt": "Duke commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/84f1d73c32266b-chill-rite-32-150x150.webp",
+            "alt": "Chill rite commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/f975068d34e5aa-carlisle-150x150.webp",
+            "alt": "Carlisle commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/f781091237caa9-captiveaire-150x150.webp",
+            "alt": "Captive aire commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/ffcba9c0a409e2-cambro-150x150.webp",
+            "alt": "Cambro commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/db812c3c5975bf-blodgett-150x150.webp",
+            "alt": "Blodgett commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/603946702d7730-blakeslee-150x150.webp",
+            "alt": "Blakeslee commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/d38d9be1a5f8b4-bk-resources-150x150.webp",
+            "alt": "BK resources commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/1d6805da9af921-beverage-air-150x150.webp",
+            "alt": "Beverage air commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/ff54da7b00019a-bar-maid-150x150.webp",
+            "alt": "Bar Maid commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/6bc4568ceb779f-bakers-pride-150x150.webp",
+            "alt": "Bakers Pride commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/73177387cd5b11-apw-wyott-150x150.webp",
+            "alt": "APW wyott commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/393270d7e97d4a-american-range-150x150.webp",
+            "alt": "American Range commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/b01be04b076008-american-panel-150x150.webp",
+            "alt": "American Panel commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/29cc6cf7a1c5bd-alto-shaam-150x150.webp",
+            "alt": "Alto Shaam commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/5d2f62539d7ddb-advance-tabco-150x150.webp",
+            "alt": "Advance Tabco commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        }
+      ]
+    },
+    {
+      "id": "home-3-5e65dca",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 5,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Featured Kitchen Essentials"
+        },
+        {
+          "type": "p",
+          "text": "Professional-grade equipment designed for high-volume performance and durability."
+        },
+        {
+          "type": "link",
+          "text": "View All Products",
+          "href": "commerce:/shop/"
+        },
+        {
+          "type": "p",
+          "text": "- no promo code necessary, just sign in!"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/49d2445af9aeb4-Turbo-Chef-Pizza-Oven-1.webp",
+            "alt": "Turbo Chef HHD-9500-1 pizza oven full view"
+          },
+          "href": "commerce:/product/turbo-chef-hhd-9500-1-pizza-oven-for-sale/"
+        },
+        {
+          "type": "link",
+          "text": "Commercial Cooking Equipment",
+          "href": "commerce:/product-category/commercial-cooking-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "Turbo Chef HHD-9500-1 Pizza Oven – From a premier American bakery-café fast-casual restaurant chain.",
+          "href": "commerce:/product/turbo-chef-hhd-9500-1-pizza-oven-for-sale/"
+        },
+        {
+          "type": "p",
+          "text": "From a leading American fast-casual bakery-café chain with over 2,000 locations in the U.S. and Canada. This Turbo Chef HHD-9500-1 […]"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/b94deb65c5f2fc-Multi-Well-Refrigerated-Buffet-Service-Counter-1.webp",
+            "alt": "Multi-well refrigerated buffet service counter full view"
+          },
+          "href": "commerce:/product/multi-well-refrigerated-buffet-counter-for-sale/"
+        },
+        {
+          "type": "link",
+          "text": "Commercial Buffets & Cold Food Tables",
+          "href": "commerce:/product-category/refrigeration-equipment/commercial-buffets-cold-food-tables/"
+        },
+        {
+          "type": "link",
+          "text": "Multi-Well Refrigerated Buffet Service Counter, Used Reconditioned",
+          "href": "commerce:/product/multi-well-refrigerated-buffet-counter-for-sale/"
+        },
+        {
+          "type": "p",
+          "text": "American cuisine casual dining restaurant chain. This Multi-Well Refrigerated Buffet Service Counter for sale is a large self-serve refrigerated display. […]"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/d49150e8e2855f-SOLD1-Mono-FG247-G28S01-Electric-3-Deck-Oven.webp",
+            "alt": "Mono FG247-G28S01 Electric 3 Deck Oven 74.5” x 50” x 80.5” – From a premier American bakery-café fast-casual restaurant chain."
+          },
+          "href": "commerce:/product/reconditioned-mono-fg247-3-deck-electric-oven/"
+        },
+        {
+          "type": "link",
+          "text": "Baking Equipment",
+          "href": "commerce:/product-category/commercial-cooking-equipment/baking-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "Mono FG247-G28S01 Electric 3 Deck Oven 74.5” x 50” x 80.5” – From a premier American bakery-café fast-casual restaurant chain.",
+          "href": "commerce:/product/reconditioned-mono-fg247-3-deck-electric-oven/"
+        },
+        {
+          "type": "p",
+          "text": "SOLD ON EBAY Triple-Deck Precision: Features three independently controlled baking chambers, allowing you to bake different products—such as breads, pastries, and cakes—simultaneously at varying temperatures. Artisan Stone Hearth: Each deck is typically equipped with a stone baking hearth to ensure excellent heat retention and a traditional “stone-baked” crust on artisanal breads and sourdoughs. Integrated Steam System: Outfitted with an independent steaming function for each deck (visible via the control interface), essential for creating the perfect humidity needed for high-volume bread production. User-Friendly Digital Controls: Features the Mono “Eco-Touch” or G4 style digital interface, providing programmable bake timers, temperature settings, and energy-saving sleep modes. Full-View Glass Doors: Each chamber includes a large, heat-tempered glass window and internal halogen lighting, allowing bakers to monitor the progress without opening the doors and losing heat. Space-Efficient Verticality: The 80.5″ height maximizes baking capacity within a 74.5″ x 50″ footprint, making it ideal for high-output"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/f5fd3ef4af5392-Walk-in-Combo-Cooler-Freezer-1.webp",
+            "alt": "ICS combo walk-in cooler freezer exterior full view"
+          },
+          "href": "commerce:/product/reconditioned-ics-idt927-walk-in-combo-cooler-freezer/"
+        },
+        {
+          "type": "link",
+          "text": "Commercial Refrigeration",
+          "href": "commerce:/product-category/refrigeration-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "ICS OCT 2000 Combo Walk-In Cooler/Freezer, Used Reconditioned",
+          "href": "commerce:/product/reconditioned-ics-idt927-walk-in-combo-cooler-freezer/"
+        },
+        {
+          "type": "p",
+          "text": "American cuisine casual dining restaurant chain. This International Cold Storage (ICS) OCT 2000 Combo Walk-In Cooler/Freezer, Interior Dims Cooler 219”x […]"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/bf1e627871ec93-Continental-Refrigerator-SW60-12-60-3A.webp",
+            "alt": "Continental SW60N24M 60\" sandwich unit refrigerator full view"
+          },
+          "href": "commerce:/product/continental-sw60n24m-60-sandwich-unit-refrigerator-for-sale/"
+        },
+        {
+          "type": "link",
+          "text": "Continental SW60N24M 60″ Sandwich Unit Refrigerator, Used Reconditioned",
+          "href": "commerce:/product/continental-sw60n24m-60-sandwich-unit-refrigerator-for-sale/"
+        },
+        {
+          "type": "p",
+          "text": "This equipment came from a celebrity chef restaurant. Add a little celebrity shine to your operation. This Continental SW60N24M 60″ […]"
+        }
+      ]
+    },
+    {
+      "id": "home-3-11a9d8b",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 6,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Testimonial"
+        },
+        {
+          "type": "p",
+          "text": "\"Great deals\""
+        },
+        {
+          "type": "p",
+          "text": "\"Great deals, great products, and great people to work worth! I highly recommend working with them.\""
+        },
+        {
+          "type": "p",
+          "text": "J. Craig"
+        },
+        {
+          "type": "p",
+          "text": "Colorado Springs, CO"
+        },
+        {
+          "type": "p",
+          "text": "\"Always good prices\""
+        },
+        {
+          "type": "p",
+          "text": "\"I have bought equipment from RestGro over a dozen times. Always good prices, good service and good selection. I supply all my locations.\""
+        },
+        {
+          "type": "p",
+          "text": "Rafael Romo"
+        },
+        {
+          "type": "p",
+          "text": "Bradento, Sarasota, Palmetto and Naples"
+        },
+        {
+          "type": "p",
+          "text": "\"A Great Find\""
+        },
+        {
+          "type": "p",
+          "text": "\"These guys are great. Prices are the best and fast install, great support. Thanks.\""
+        },
+        {
+          "type": "p",
+          "text": "Rick Benninghove"
+        },
+        {
+          "type": "p",
+          "text": "Sarasota, FL"
+        }
+      ]
+    },
+    {
+      "id": "home-3-ade67f6",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 7,
+      "items": [
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/bb576a64a04ff7-RestGro-Mascot-and-Poses_Original-768x1285.webp",
+            "alt": "Coolio, the RestGro mascot, a commercial glass-door refrigerator giving a thumbs up, representing expert food service plans and restaurant equipment supply."
+          }
+        },
+        {
+          "type": "h2",
+          "text": "Why Choose RestGro?"
+        },
+        {
+          "type": "p",
+          "text": "RestGro helps restaurants and grocery stores across the U.S. succeed bycombining 35 years of construction expertise and 25 years of culinaryexperience. We want clients to associate RestGro with these defining traits—our “personality”."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/a28f080ba38d55-18.webp",
+            "alt": "Expert Guidance"
+          }
+        },
+        {
+          "type": "h4",
+          "text": "Expert Guidance"
+        },
+        {
+          "type": "p",
+          "text": "Expert guidance in selecting the right equipment for your specific needs"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/75b0d1328bdd12-4.webp",
+            "alt": "Comprehensive Planning"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Comprehensive Planning"
+        },
+        {
+          "type": "p",
+          "text": "Comprehensive planning and design services with AutoCAD drawings"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/84658345d7c370-8.webp",
+            "alt": "Competitive Pricing"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Competitive Pricing"
+        },
+        {
+          "type": "p",
+          "text": "Competitive pricing and accurate estimates for all equipment needs"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/5b9312ef3e46d0-13.webp",
+            "alt": "Professional Layouts"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Professional Layouts"
+        },
+        {
+          "type": "p",
+          "text": "Professional AutoCAD drawings for precise layouts and installations"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/cb8bf1ada222eb-27.webp",
+            "alt": "Reliable Delivery"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Reliable Delivery"
+        },
+        {
+          "type": "p",
+          "text": "Reliable delivery and installation services to get you up and running"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/892c7687920a8c-6-1.webp",
+            "alt": "Personalized Solutions"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Personalized Solutions"
+        },
+        {
+          "type": "p",
+          "text": "Personalized food service planning and on-site surveys for optimal placement"
+        }
+      ]
+    },
+    {
+      "id": "home-3-7230f40",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 8,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "type": "faq",
+          "text": "Where do I register for a RestGro account?",
+          "answer": "You can register by clicking Sign Up at the top of the RestGro website. Creating an account allows you to track orders, save addresses, and manage account details."
+        },
+        {
+          "type": "faq",
+          "text": "Do you ship nationwide?",
+          "answer": "Yes. RestGro ships to most locations within the United States. Shipping availability and delivery timelines depend on the product and destination."
+        },
+        {
+          "type": "faq",
+          "text": "How long does delivery take?",
+          "answer": "Delivery times vary by item, warehouse location, and shipping method. Estimated delivery dates are shown during checkout and on your order confirmation."
+        },
+        {
+          "type": "faq",
+          "text": "What is your return policy?",
+          "answer": "Most items may be returned within the approved return window, provided they meet eligibility requirements. Some items, including custom or consumable products, may be non‑returnable."
+        },
+        {
+          "type": "faq",
+          "text": "Do you sell to businesses and individuals?",
+          "answer": "Yes. RestGro serves restaurants, foodservice professionals, and individual customers."
+        },
+        {
+          "type": "faq",
+          "text": "How do I create a RestGro account?",
+          "answer": "Click Sign Up and complete the registration form with your email and account details."
+        },
+        {
+          "type": "faq",
+          "text": "How do I update my account information?",
+          "answer": "Log in and visit My Account to update your contact details, password, and saved addresses."
+        },
+        {
+          "type": "faq",
+          "text": "What are the benefits of creating an account?",
+          "answer": "Registered users can view order history, track shipments, save payment methods, and manage returns more easily."
+        },
+        {
+          "type": "faq",
+          "text": "I forgot my password. How can I reset it?",
+          "answer": "Select Forgot Password on the login page and follow the instructions sent to your registered email."
+        },
+        {
+          "type": "faq",
+          "text": "How do I view my past orders?",
+          "answer": "All past and current orders are accessible through the My Account dashboard."
+        },
+        {
+          "type": "faq",
+          "text": "How do I place an order?",
+          "answer": "Add items to your cart, proceed to checkout, enter shipping and payment information, and submit your order."
+        },
+        {
+          "type": "faq",
+          "text": "Why can’t I proceed through checkout?",
+          "answer": "Issues may be caused by incomplete information, address verification problems, or payment authorization errors."
+        },
+        {
+          "type": "faq",
+          "text": "What is a Cart ID?",
+          "answer": "Your Cart ID is a unique identifier for your shopping cart, found on the cart or checkout page when contacting support."
+        },
+        {
+          "type": "faq",
+          "text": "Why is my shipping address not verified?",
+          "answer": "Some carriers require address verification. Please confirm your address details or try an alternative format."
+        },
+        {
+          "type": "faq",
+          "text": "Who is RestGro?",
+          "answer": "RestGro is an online supplier specializing in buying and selling used, refurbished, and new restaurant equipment and foodservice supplies, serving businesses and individuals nationwide."
+        },
+        {
+          "type": "faq",
+          "text": "Do you have a physical store location?",
+          "answer": "RestGro operates primarily online to provide competitive pricing and nationwide shipping."
+        },
+        {
+          "type": "faq",
+          "text": "How do I contact Customer Solutions?",
+          "answer": "Reach our Customer Solutions Team through the contact form on our website."
+        },
+        {
+          "type": "faq",
+          "text": "Are you hiring or accepting vendors?",
+          "answer": "For career or vendor inquiries, please contact RestGro directly through the website."
+        },
+        {
+          "type": "faq",
+          "text": "Can I modify or cancel my order?",
+          "answer": "Order changes or cancellations may be possible if the order has not yet shipped. Contact Customer Solutions promptly."
+        },
+        {
+          "type": "faq",
+          "text": "How do I check my order status?",
+          "answer": "Log in to your account or refer to your order confirmation email for tracking updates."
+        },
+        {
+          "type": "faq",
+          "text": "Why is my order on hold?",
+          "answer": "Orders may be held for payment verification, inventory confirmation, or shipping clarification."
+        },
+        {
+          "type": "faq",
+          "text": "Will my order ship in multiple packages?",
+          "answer": "Yes. Items may ship separately depending on warehouse location and product availability."
+        },
+        {
+          "type": "faq",
+          "text": "What if my order is missing or incorrect?",
+          "answer": "Contact Customer Solutions with your order number for assistance."
+        },
+        {
+          "type": "faq",
+          "text": "What payment methods do you accept?",
+          "answer": "RestGro accepts major credit cards and approved electronic payment methods displayed at checkout."
+        },
+        {
+          "type": "faq",
+          "text": "When will my card be charged?",
+          "answer": "Your payment method is typically charged once the order is processed or shipped."
+        },
+        {
+          "type": "faq",
+          "text": "Is my payment information secure?",
+          "answer": "Yes. RestGro uses secure encryption and PCI‑compliant payment systems to protect your information."
+        },
+        {
+          "type": "faq",
+          "text": "Do you offer financing options?",
+          "answer": "Financing availability depends on the product and order value. Options will appear during checkout if applicable."
+        },
+        {
+          "type": "faq",
+          "text": "How does RestGro protect my information?",
+          "answer": "We use industry‑standard security measures to safeguard customer data."
+        },
+        {
+          "type": "faq",
+          "text": "Is it safe to shop on your website?",
+          "answer": "Yes. Our website is protected by secure technology to ensure safe transactions."
+        },
+        {
+          "type": "faq",
+          "text": "Where can I view your Privacy Policy?",
+          "answer": "Our Privacy Policy is available on the RestGro website and explains how your information is collected and used."
+        },
+        {
+          "type": "faq",
+          "text": "Do you sell used equipment?",
+          "answer": "Yes. RestGro specializes in used, refurbished, and new equipment. Product listings clearly indicate condition."
+        },
+        {
+          "type": "faq",
+          "text": "Are products customizable?",
+          "answer": "Some products may offer customization options. Availability will be noted on the product listing."
+        },
+        {
+          "type": "faq",
+          "text": "How do I find replacement parts?",
+          "answer": "Use the search bar or contact Customer Solutions for assistance locating compatible parts."
+        },
+        {
+          "type": "faq",
+          "text": "What does “Special Order” mean?",
+          "answer": "Special Order items are not regularly stocked and may have extended lead times."
+        },
+        {
+          "type": "faq",
+          "text": "How do I return an item?",
+          "answer": "Contact Customer Solutions to request a return authorization before sending items back."
+        },
+        {
+          "type": "faq",
+          "text": "Do you charge restocking fees?",
+          "answer": "Some returns may be subject to a restocking fee depending on the product and reason."
+        },
+        {
+          "type": "faq",
+          "text": "Are all items returnable?",
+          "answer": "Certain items, including consumables and custom products, may not be eligible for return."
+        },
+        {
+          "type": "faq",
+          "text": "Why am I being charged sales tax?",
+          "answer": "Sales tax is applied based on shipping destination and applicable state laws."
+        },
+        {
+          "type": "faq",
+          "text": "How do I apply for tax exemption?",
+          "answer": "Submit valid tax exemption documentation through your account or by contacting Customer Solutions."
+        },
+        {
+          "type": "faq",
+          "text": "How long does tax exemption approval take?",
+          "answer": "Processing times vary, but documents are typically reviewed within a few business days."
+        },
+        {
+          "type": "faq",
+          "text": "What shipping methods do you use?",
+          "answer": "RestGro ships using reputable carriers and freight services depending on item size and destination."
+        },
+        {
+          "type": "faq",
+          "text": "How much does shipping cost?",
+          "answer": "Shipping costs are calculated at checkout based on order weight, dimensions, and delivery location."
+        },
+        {
+          "type": "faq",
+          "text": "What should I do if my order arrives damaged?",
+          "answer": "Report any damage immediately to Customer Solutions with photos and your order number."
+        },
+        {
+          "type": "faq",
+          "text": "Do you offer promotions or discounts?",
+          "answer": "Yes. Special offers may be available periodically. Sign up for emails to stay informed."
+        },
+        {
+          "type": "faq",
+          "text": "Can I request a quote?",
+          "answer": "Yes. Contact Customer Solutions for bulk or large equipment quotes."
+        },
+        {
+          "type": "faq",
+          "text": "Do products include a warranty?",
+          "answer": "Most products include a manufacturer’s warranty. Details are listed on the product page."
+        },
+        {
+          "type": "faq",
+          "text": "Do you offer extended warranties?",
+          "answer": "Extended warranty options may be available for select equipment."
+        },
+        {
+          "type": "faq",
+          "text": "How do I file a warranty claim?",
+          "answer": "Submit warranty claims according to the manufacturer’s instructions or through Customer Solutions for guidance."
+        }
+      ]
+    },
+    {
+      "id": "home-3-c0b4dcd",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 9,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Subscribe to Our Newsletter"
+        },
+        {
+          "type": "p",
+          "text": "Get updates to our latest products, exclusive industry insights, and special offers delivered straight to your inbox."
+        }
+      ]
+    },
+    {
+      "id": "home-3-f6ec5b5",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 10,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

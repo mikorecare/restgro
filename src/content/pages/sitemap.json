@@ -1,0 +1,268 @@
+{
+  "id": "sitemap",
+  "slug": "/sitemap/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Sitemap | RestGro",
+    "description": "RestGro designs commercial kitchen plans and supplies affordable equipment—CAD drawings, layout support, and full project guidance.",
+    "image": "/assets/d082d9cc232e28-Official-Logo.webp",
+    "canonical": "https://restgro.com/sitemap/"
+  },
+  "sections": [
+    {
+      "id": "sitemap-66ee0af",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Sitemap"
+        }
+      ]
+    },
+    {
+      "id": "sitemap-fff4864",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Pages"
+        },
+        {
+          "type": "link",
+          "text": "Careers 2",
+          "href": "/careers/"
+        },
+        {
+          "type": "link",
+          "text": "Contact Us 2",
+          "href": "/contact-us/"
+        },
+        {
+          "type": "link",
+          "text": "About Us 2",
+          "href": "/about-us/"
+        },
+        {
+          "type": "link",
+          "text": "FAQ",
+          "href": "/frequently-asked-questions/"
+        },
+        {
+          "type": "link",
+          "text": "Perlick",
+          "href": "/vendor/perlick-commercial/"
+        },
+        {
+          "type": "link",
+          "text": "Pitco",
+          "href": "/vendor/pitco-commercial-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "True",
+          "href": "/vendor/true-refrigeration/"
+        },
+        {
+          "type": "link",
+          "text": "Used and Reconditioned Furniture/Accessories",
+          "href": "/used-furniture-accessories/"
+        },
+        {
+          "type": "link",
+          "text": "Used and Reconditioned Equipments",
+          "href": "/used-reconditioned-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "Vitamix",
+          "href": "/vendor/vitamix/"
+        },
+        {
+          "type": "link",
+          "text": "Vollrath",
+          "href": "/vendor/vollrath/"
+        },
+        {
+          "type": "link",
+          "text": "Vulcan",
+          "href": "/vendor/vulcan-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "Vendor",
+          "href": "/vendor/"
+        },
+        {
+          "type": "link",
+          "text": "RESTORE",
+          "href": "/restore/"
+        },
+        {
+          "type": "link",
+          "text": "BUILD",
+          "href": "/build/"
+        },
+        {
+          "type": "link",
+          "text": "SERVICE",
+          "href": "/service-2/"
+        },
+        {
+          "type": "link",
+          "text": "EQUIP",
+          "href": "/equip/"
+        },
+        {
+          "type": "link",
+          "text": "Design",
+          "href": "/design-and-planning/"
+        },
+        {
+          "type": "link",
+          "text": "Services V2",
+          "href": "/services/"
+        },
+        {
+          "type": "link",
+          "text": "Home 3",
+          "href": "/home-3/"
+        },
+        {
+          "type": "link",
+          "text": "Home V2",
+          "href": "/"
+        },
+        {
+          "type": "link",
+          "text": "International Shipping Policy",
+          "href": "/international-shipping-policy/"
+        },
+        {
+          "type": "link",
+          "text": "Refund and Return Policy",
+          "href": "/refund-and-return-policy/"
+        },
+        {
+          "type": "link",
+          "text": "Shipping Policy",
+          "href": "/shipping-policy/"
+        },
+        {
+          "type": "link",
+          "text": "Products",
+          "href": "commerce:/products/"
+        },
+        {
+          "type": "link",
+          "text": "Cooking Equipment",
+          "href": "/cooking-equipment-4/"
+        },
+        {
+          "type": "link",
+          "text": "Convenience Store Equipment",
+          "href": "/convenience-store/"
+        },
+        {
+          "type": "link",
+          "text": "Grocery Equipment",
+          "href": "/grocery-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "Apply Influencer Program",
+          "href": "/apply-influencer-program/"
+        },
+        {
+          "type": "link",
+          "text": "Careers 1",
+          "href": "/careers-1/"
+        },
+        {
+          "type": "link",
+          "text": "Delivery Service",
+          "href": "/services/delivery-service/"
+        },
+        {
+          "type": "link",
+          "text": "Equipment Estimate & Quotation",
+          "href": "/services/equipment-estimate-quotation/"
+        },
+        {
+          "type": "link",
+          "text": "Service Plans & AutoCAD Drawings",
+          "href": "/services/service-plans-autocad-drawings/"
+        },
+        {
+          "type": "link",
+          "text": "On-site Survey Services",
+          "href": "/services/on-site-survey-services/"
+        },
+        {
+          "type": "link",
+          "text": "Restaurant Equipment",
+          "href": "/restaurant/"
+        },
+        {
+          "type": "link",
+          "text": "Thank you",
+          "href": "/thank-you/"
+        },
+        {
+          "type": "link",
+          "text": "Terms and Condition",
+          "href": "/terms-and-condition/"
+        },
+        {
+          "type": "link",
+          "text": "Privacy Policy",
+          "href": "/privacy-policy/"
+        },
+        {
+          "type": "link",
+          "text": "We Buy Equipment",
+          "href": "/we-buy-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "Phone Consultation",
+          "href": "/services/phone-consultation/"
+        },
+        {
+          "type": "link",
+          "text": "Blog",
+          "href": "/blog/"
+        },
+        {
+          "type": "link",
+          "text": "Wishlist",
+          "href": "commerce:/wishlist/"
+        },
+        {
+          "type": "link",
+          "text": "My account",
+          "href": "commerce:/my-account/"
+        },
+        {
+          "type": "link",
+          "text": "Checkout",
+          "href": "commerce:/checkout/"
+        },
+        {
+          "type": "link",
+          "text": "Cart",
+          "href": "commerce:/cart/"
+        },
+        {
+          "type": "link",
+          "text": "Shop",
+          "href": "commerce:/shop/"
+        }
+      ]
+    }
+  ]
+}

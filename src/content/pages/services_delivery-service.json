@@ -1,0 +1,237 @@
+{
+  "id": "services_delivery-service",
+  "slug": "/services/delivery-service/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Commercial Restaurant Equipment Delivery Service | RestGro",
+    "description": "Professional delivery services for commercial kitchen equipment in Moultrie, GA. Specialized transport for refrigeration, ranges, and prep tables. Reliable, safe, and job-site ready.",
+    "image": "/assets/46de8f568dab19-Delivery-Service-1.webp",
+    "canonical": "https://restgro.com/services/delivery-service/"
+  },
+  "sections": [
+    {
+      "id": "services_delivery-service-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Delivery Service"
+        },
+        {
+          "type": "p",
+          "text": "Precision handling for your high-value culinary equipment. From warehouse to kitchen line, we ensure a seamless transition."
+        }
+      ]
+    },
+    {
+      "id": "services_delivery-service-c86dd4a",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Fast & Reliable Equipment Delivery"
+        },
+        {
+          "type": "p",
+          "text": "At RestGro, we deliver new, used, and reconditioned equipment straight to your facility—fast, safe, and on time."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/46de8f568dab19-Delivery-Service-1.webp",
+            "alt": "Delivery Service"
+          }
+        }
+      ]
+    },
+    {
+      "id": "services_delivery-service-9f04ae4",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "What’s Included?"
+        },
+        {
+          "type": "h3",
+          "text": "Delivery to your business location"
+        },
+        {
+          "type": "h3",
+          "text": "Safe packaging to protect during transit"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/a28f080ba38d55-18.webp",
+            "alt": "Expert Guidance"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Flexible scheduling that fits your timeline"
+        },
+        {
+          "type": "h3",
+          "text": "Local & regional coverage for foodservice facilities"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/cb8bf1ada222eb-27.webp",
+            "alt": "Reliable Delivery"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Delivery for all equipment sizes (from fryers to walk-ins)"
+        }
+      ]
+    },
+    {
+      "id": "services_delivery-service-708a0c9",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "When to Choose Delivery-Only?"
+        },
+        {
+          "type": "h3",
+          "text": "Our delivery-only option is perfect if:"
+        },
+        {
+          "type": "p",
+          "text": "1. You already have an installer or contractor."
+        },
+        {
+          "type": "p",
+          "text": "2. You’re replacing a single piece of equipment."
+        },
+        {
+          "type": "p",
+          "text": "3. You want equipment fast without setup services"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "services_delivery-service-428bd27",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 5,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "type": "faq",
+          "text": "1. What is RestGro's delivery service for equipment?",
+          "answer": "RestGro offers a reliable delivery-only service for foodservice equipment, ensuring new, used, or reconditioned items arrive safely at your restaurant, café, grocery store, or other business. They handle packaging, transport, and scheduling to minimize downtime and logistical hassles."
+        },
+        {
+          "type": "faq",
+          "text": "2. What does RestGro's delivery service include?",
+          "answer": "The service covers fast and reliable delivery to your business location, protective packaging to safeguard equipment during transit, flexible scheduling to fit your timeline, coverage for local and regional areas, and handling of both small items (like fryers and ovens) and large ones (such as walk-in refrigerators)."
+        },
+        {
+          "type": "faq",
+          "text": "3. When should I choose RestGro's delivery-only option?",
+          "answer": "Opt for delivery-only if you have a contractor or in-house team for installation, are replacing a single piece of equipment without needing setup assistance, or require quick equipment access without additional service costs. It’s ideal for straightforward logistics needs."
+        },
+        {
+          "type": "faq",
+          "text": "4. How do I book a consultation related to delivery?",
+          "answer": "Use the booking tool on the RestGro site to schedule a 30-minute call, selecting an available time (e.g., starting from October 13, 2025, in America/New_York time zone, GMT-04:00 EDT). Share your project details during the consultation for expert advice on delivery options."
+        },
+        {
+          "type": "faq",
+          "text": "5. Why choose RestGro for equipment delivery?",
+          "answer": "RestGro brings decades of experience in restaurant and grocery equipment logistics, supports delivery for new, used, and reconditioned items, earns trust from foodservice professionals for on-time and safe service, and provides affordable rates customized to your order size and location."
+        },
+        {
+          "type": "faq",
+          "text": "6. What types of equipment can RestGro deliver?",
+          "answer": "They deliver a wide range, including cooking equipment, refrigeration units, prep tools, kitchen stainless steel items, and bar equipment. This covers bakery, restaurant, deli, grocery, and bar needs, with options for both new and quality reconditioned products."
+        },
+        {
+          "type": "faq",
+          "text": "7. Does RestGro offer installation with delivery?",
+          "answer": "The delivery-only service focuses on transport and does not include installation. However, if you need full setup, RestGro can guide you toward additional services or partners during your consultation, as they provide end-to-end support for projects."
+        },
+        {
+          "type": "faq",
+          "text": "8. What areas does RestGro cover for delivery?",
+          "answer": "Primarily local and regional areas around their base in Moultrie, GA, serving restaurants, cafés, and grocery stores in the southeastern U.S. For specific coverage or quotes outside this, contact them directly to confirm availability."
+        },
+        {
+          "type": "faq",
+          "text": "9. How can I request a delivery quote?",
+          "answer": "Click “REQUEST A DELIVERY QUOTE” on the RestGro site or book a consultation to discuss your order. Provide details like equipment type, quantity, and location for a tailored, no-obligation estimate."
+        },
+        {
+          "type": "p",
+          "text": "10. Where is RestGro located, and how can I contact them for delivery inquiries?"
+        },
+        {
+          "type": "faq",
+          "text": "11. What do customers say about RestGro's delivery and service?",
+          "answer": "RestGro maintains a 5-star overall rating. Clients appreciate their efficiency and support, with testimonials like: “These guys are great. Prices are great. Install, great support. Thanks!” from Rick Benninghoven in Sarasota, FL, and “I have bought equipment from RestGro over a dozen times. Always good prices, good service and good selection,” from Rafael Romo serving multiple locations in Florida."
+        }
+      ]
+    },
+    {
+      "id": "services_delivery-service-35516e5",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 6,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Subscribe to Our Newsletter"
+        },
+        {
+          "type": "p",
+          "text": "Get updates to our latest products, exclusive industry insights, and special offers delivered straight to your inbox."
+        }
+      ]
+    },
+    {
+      "id": "services_delivery-service-304eea3",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 7,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

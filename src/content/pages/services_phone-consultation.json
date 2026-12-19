@@ -1,0 +1,331 @@
+{
+  "id": "services_phone-consultation",
+  "slug": "/services/phone-consultation/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Expert Food Service Consultation | Free Project Guidance | RestGro",
+    "description": "Start your project with expert guidance. RestGro offers professional phone consultations for restaurant, grocery, and catering kitchen plans. Get the expertise you need to succeed.",
+    "image": "/assets/01267459f92401-a-woman-in-glasses-is-talking-on-the-phone-free-photo-1.webp",
+    "canonical": "https://restgro.com/services/phone-consultation/"
+  },
+  "sections": [
+    {
+      "id": "services_phone-consultation-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Phone Consultation"
+        },
+        {
+          "type": "p",
+          "text": "Expert guidance for your food service project, just a call away."
+        }
+      ]
+    },
+    {
+      "id": "services_phone-consultation-c86dd4a",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "One Call Can Save You Time, Money, and Headaches."
+        },
+        {
+          "type": "p",
+          "text": "Not sure where to start with your restaurant or grocery store project? Our expert team is ready to guide you step by step. With a quick phone consultation, you’ll get clarity on design, equipment, and planning—so you can move forward with confidence."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/01267459f92401-a-woman-in-glasses-is-talking-on-the-phone-free-photo-1.webp",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "services_phone-consultation-9f04ae4",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "What’s Included in a RestGro Phone Consultation"
+        },
+        {
+          "type": "p",
+          "text": "Our structured consultation process ensures you get the most value out of every minute on the call."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/9f9f50ebf0732e-Coolio-with-Shadow.webp",
+            "alt": "RestGro Coolio showcasing premium top selling restaurant equipment in Moultrie GA"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Personalized project discussion"
+        },
+        {
+          "type": "h3",
+          "text": "Food Services Plans Interior Construction Documents 3D Conceptual Renderings"
+        },
+        {
+          "type": "h3",
+          "text": "Guidance on choosing used, reconditioned, or new equipment"
+        },
+        {
+          "type": "h3",
+          "text": "Tips to avoid costly installation mistakes"
+        },
+        {
+          "type": "h3",
+          "text": "Answers to all your questions from professionals"
+        }
+      ]
+    },
+    {
+      "id": "services_phone-consultation-708a0c9",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Why Book a Consultation?"
+        },
+        {
+          "type": "p",
+          "text": "Save Time"
+        },
+        {
+          "type": "p",
+          "text": ": Get answers fast without endless research."
+        },
+        {
+          "type": "p",
+          "text": "Save Money"
+        },
+        {
+          "type": "p",
+          "text": ": Learn how to optimize layouts & purchases."
+        },
+        {
+          "type": "p",
+          "text": "Plan Better"
+        },
+        {
+          "type": "p",
+          "text": ": Align ideas with proven industry standards."
+        },
+        {
+          "type": "p",
+          "text": "Confidence"
+        },
+        {
+          "type": "p",
+          "text": ": Move forward backed by expert guidance."
+        },
+        {
+          "type": "h3",
+          "text": "How It Works?"
+        },
+        {
+          "type": "p",
+          "text": "1."
+        },
+        {
+          "type": "p",
+          "text": "Book a Call"
+        },
+        {
+          "type": "p",
+          "text": ": Choose your time slot"
+        },
+        {
+          "type": "p",
+          "text": "2."
+        },
+        {
+          "type": "p",
+          "text": "Tell Us Your Needs"
+        },
+        {
+          "type": "p",
+          "text": ": Share details about your project."
+        },
+        {
+          "type": "p",
+          "text": "3."
+        },
+        {
+          "type": "p",
+          "text": "Get Expert Guidance"
+        },
+        {
+          "type": "p",
+          "text": ": Speak directly with specialists."
+        },
+        {
+          "type": "p",
+          "text": "4."
+        },
+        {
+          "type": "p",
+          "text": ": Plan, purchase, or full project support."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+            "alt": ""
+          }
+        },
+        {
+          "type": "p",
+          "text": "1."
+        },
+        {
+          "type": "p",
+          "text": ": Choose your preferred time slot."
+        },
+        {
+          "type": "p",
+          "text": "2."
+        },
+        {
+          "type": "p",
+          "text": ": Share a few details about your project."
+        },
+        {
+          "type": "p",
+          "text": "3."
+        },
+        {
+          "type": "p",
+          "text": ": Speak directly with our specialists."
+        },
+        {
+          "type": "p",
+          "text": "4."
+        },
+        {
+          "type": "p",
+          "text": ": Whether you need a food service plan, equipment, or full project support, we’ll guide you."
+        }
+      ]
+    },
+    {
+      "id": "services_phone-consultation-428bd27",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 5,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "type": "faq",
+          "text": "1. What is a RestGro Phone Consultation?",
+          "answer": "A RestGro Phone Consultation is a scheduled call with an expert to help you plan your restaurant or grocery store project, guiding you step by step through equipment, design, and setup decisions."
+        },
+        {
+          "type": "faq",
+          "text": "2. What topics are covered in a phone consultation?",
+          "answer": "Personalized discussion about your project or equipment needs"
+        },
+        {
+          "type": "p",
+          "text": "Expert input on food service plans and CAD drawings"
+        },
+        {
+          "type": "p",
+          "text": "Tips to avoid costly installation/setup mistakes"
+        },
+        {
+          "type": "p",
+          "text": "Answers to all your questions from experienced professionals"
+        },
+        {
+          "type": "faq",
+          "text": "3. Why should I book a consultation?",
+          "answer": "Booking a consultation helps save time, save money by optimizing purchases and layouts, allows better planning, and provides confidence by ensuring you have expert support throughout your project."
+        },
+        {
+          "type": "faq",
+          "text": "4. How does the phone consultation process work?",
+          "answer": "Book a call by choosing a preferred time slot."
+        },
+        {
+          "type": "p",
+          "text": "Tell your needs and share project details before the call."
+        },
+        {
+          "type": "p",
+          "text": "Get expert solutions with feedback and advice during the consultation."
+        },
+        {
+          "type": "faq",
+          "text": "5. How do I book a consultation?",
+          "answer": "Reservations can be made via an online scheduling tool on the RestGro website by selecting a date and time that works for you."
+        },
+        {
+          "type": "faq",
+          "text": "6. Who is the consultation for?",
+          "answer": "It is ideal for anyone starting or expanding a restaurant, grocery, or food service venue, or those needing guidance on equipment or design setup."
+        },
+        {
+          "type": "faq",
+          "text": "7. What can I expect after the call?",
+          "answer": "You will have project clarity and feel confident to move forward with your restaurant or foodservice plans, knowing you have expert input."
+        }
+      ]
+    },
+    {
+      "id": "services_phone-consultation-35516e5",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 6,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Subscribe to Our Newsletter"
+        },
+        {
+          "type": "p",
+          "text": "Get updates to our latest products, exclusive industry insights, and special offers delivered straight to your inbox."
+        }
+      ]
+    },
+    {
+      "id": "services_phone-consultation-ec185a1",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 7,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

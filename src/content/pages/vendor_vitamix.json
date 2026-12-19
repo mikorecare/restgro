@@ -1,0 +1,105 @@
+{
+  "id": "vendor_vitamix",
+  "slug": "/vendor/vitamix/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Vitamix Commercial Blenders | RestGro",
+    "description": "Shop new Vitamix commercial blenders. From The Quiet One to Vita-Prep 3, get professional blending power for smoothies, soups, and bar service at warehouse prices.",
+    "image": "/assets/0228b51e9af957-Vitamix-36019-ABAB-1.webp",
+    "canonical": "https://restgro.com/vendor/vitamix/"
+  },
+  "sections": [
+    {
+      "id": "vendor_vitamix-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Vitamix Commercial Blenders, Parts & Accessories"
+        },
+        {
+          "type": "p",
+          "text": "Elevate your beverage and culinary program with factory-fresh Vitamix blenders. The professional’s choice for precision, power, and long-term durability."
+        }
+      ]
+    },
+    {
+      "id": "vendor_vitamix-9f04ae4",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Top Products"
+        },
+        {
+          "type": "link",
+          "text": "Commercial Blenders",
+          "href": "commerce:/product-category/food-prep-processing/food-prep-equipment/commercial-blenders/"
+        },
+        {
+          "type": "link",
+          "text": "Vitamix 15978 Advance 48 oz. Clear Tritan™ Copolyester Deluxe Blender Jar with Lid and Wet Blade Assembly for Vitamix Blenders",
+          "href": "commerce:/product/vitamix-15978-advance-48oz-blender-jar/"
+        },
+        {
+          "type": "p",
+          "text": "–"
+        },
+        {
+          "type": "link",
+          "text": "Vitamix 62827 Vita-Prep 2.3 hp Blender with 64 oz. Container – 120V",
+          "href": "commerce:/product/vitamix-62827-vita-prep-2-3-hp-blender-with-64-oz-container-120v/"
+        },
+        {
+          "type": "link",
+          "text": "Vitamix 068255 T&G Advance Blending Station 2.3 hp Blender with Cover and 32 oz. Tritan™ Container – 120V",
+          "href": "commerce:/product/new-vitamix-068255-tg-advance-blender/"
+        },
+        {
+          "type": "link",
+          "text": "Vitamix 62826 Vita-Prep 3 3 hp Blender with 64 oz. Container – 120V",
+          "href": "commerce:/product/new-vitamix-62826-vita-prep-3/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/0228b51e9af957-Vitamix-36019-ABAB-1.webp",
+            "alt": "Brand new Vitamix 36019 The Quiet One commercial blender with sound enclosure closed."
+          },
+          "href": "commerce:/product/new-vitamix-the-quiet-one-36019/"
+        },
+        {
+          "type": "link",
+          "text": "Vitamix 36019-ABAB The Quiet One 3 hp Blender with Cover and 48 oz. Container – 120V",
+          "href": "commerce:/product/new-vitamix-the-quiet-one-36019/"
+        }
+      ]
+    },
+    {
+      "id": "vendor_vitamix-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "build",
+  "slug": "/build/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Interior Construction Documents & Blueprints | RestGro",
+    "description": "Get technical with RestGro’s interior construction documents and blueprints. We provide the detailed plans your contractors need for a precise restaurant build-out.",
+    "image": "/assets/0eca587fcb3fe6-Build-Coordinate.webp",
+    "canonical": "https://restgro.com/build/"
+  },
+  "sections": [
+    {
+      "id": "build-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "BUILD"
+        },
+        {
+          "type": "p",
+          "text": "BUILT RIGHT. BUILT TO LAST."
+        }
+      ]
+    },
+    {
+      "id": "build-c86dd4a",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "p",
+          "text": "OUR PHILOSOPHY"
+        },
+        {
+          "type": "p",
+          "text": "With 35 years of construction experience, RestGro ensures your build is executed with precision, durability, and efficiency. From ground-up builds to remodels, we manage construction details that directly impact operations, so your space works as hard as you do."
+        },
+        {
+          "type": "h3",
+          "text": "Construction expertise that brings your concept to life."
+        }
+      ]
+    },
+    {
+      "id": "build-9f04ae4",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "OUR BUILD PROCESS"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/0eca587fcb3fe6-Build-Coordinate.webp",
+            "alt": "Build - Coordinate"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Coordinate"
+        },
+        {
+          "type": "p",
+          "text": "We align construction with design, equipment specs, and timelines to keep projects moving smoothly."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/2a2676fa32881a-Build-Execute.webp",
+            "alt": "Build - Execute"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Execute"
+        },
+        {
+          "type": "p",
+          "text": "Our experienced team manages on-site work with a focus on quality, safety, and operational readiness."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/4a09bed8e36258-Build-Deliver.webp",
+            "alt": "Build - Deliver"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Deliver"
+        },
+        {
+          "type": "p",
+          "text": "Projects are completed on time, on budget, and ready for equipment installation and inspections."
+        }
+      ]
+    },
+    {
+      "id": "build-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get My Free Build Quote",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

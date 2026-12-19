@@ -1,0 +1,128 @@
+{
+  "id": "restore",
+  "slug": "/restore/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Equipment Restoration & Reconditioning | RestGro",
+    "description": "Expert restoration and reconditioning for commercial kitchen equipment. We breathe new life into high-value assets, ensuring they are clean, tested, and ready to work.",
+    "image": "/assets/dc445fd1ae147b-RESTORE-Evaluate.webp",
+    "canonical": "https://restgro.com/restore/"
+  },
+  "sections": [
+    {
+      "id": "restore-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "RESTORE"
+        },
+        {
+          "type": "p",
+          "text": "EXTEND THE LIFE OF YOUR INVESTMENT"
+        }
+      ]
+    },
+    {
+      "id": "restore-c86dd4a",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "p",
+          "text": "OUR PHILOSOPHY"
+        },
+        {
+          "type": "p",
+          "text": "Not every upgrade requires brand-new equipment. RestGro restores and reconditions equipment to extend lifespan, improve performance, and reduce capital expenses, helping operators stay competitive while controlling costs."
+        },
+        {
+          "type": "h3",
+          "text": "Restore performance without replacing everything."
+        }
+      ]
+    },
+    {
+      "id": "restore-9f04ae4",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "OUR RESTORE PROCESS"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/dc445fd1ae147b-RESTORE-Evaluate.webp",
+            "alt": "RESTORE - Evaluate"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Evaluate"
+        },
+        {
+          "type": "p",
+          "text": "We assess existing equipment to determine restoration potential and cost savings."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/353d25033c8b18-RESTORE-Recondition.webp",
+            "alt": "RESTORE - Recondition"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Recondition"
+        },
+        {
+          "type": "p",
+          "text": "Equipment is cleaned, repaired, tested, and brought back to reliable working condition."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/3737515008b8c7-RESTORE-Reintegrate.webp",
+            "alt": "RESTORE - Reintegrate"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Reintegrate"
+        },
+        {
+          "type": "p",
+          "text": "Restored equipment is reinstalled and optimized for continued use or expansion."
+        }
+      ]
+    },
+    {
+      "id": "restore-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get My Free Restore Quote",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

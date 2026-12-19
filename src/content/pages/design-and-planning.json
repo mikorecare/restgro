@@ -1,0 +1,128 @@
+{
+  "id": "design-and-planning",
+  "slug": "/design-and-planning/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Restaurant Design & 3D Planning | RestGro",
+    "description": "Professional restaurant design services in Moultrie, GA. We offer 3D conceptual drawings and efficient food service plans to bring your culinary vision to life.",
+    "image": "/assets/27e165ee639cc1-Design-Consult.webp",
+    "canonical": "https://restgro.com/design-and-planning/"
+  },
+  "sections": [
+    {
+      "id": "design-and-planning-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "DESIGN"
+        },
+        {
+          "type": "p",
+          "text": "SMART DESIGN THAT WORKS FROM DAY ONE"
+        }
+      ]
+    },
+    {
+      "id": "design-and-planning-c86dd4a",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "p",
+          "text": "OUR PHILOSOPHY"
+        },
+        {
+          "type": "p",
+          "text": "Thoughtful design is the foundation of every successful restaurant, grocery, and convenience store operation. RestGro gets involved early—during concepting—to create efficient, easy-to-clean layouts that support daily operations, employee retention, and long-term growth. Every design balances performance, compliance, and cost, setting your project up for success before equipment is ever installed."
+        },
+        {
+          "type": "h3",
+          "text": "Design spaces that flow, scale, and perform."
+        }
+      ]
+    },
+    {
+      "id": "design-and-planning-9f04ae4",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "OUR DESIGN PROCESS"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/27e165ee639cc1-Design-Consult.webp",
+            "alt": "Design - Consult"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Consult"
+        },
+        {
+          "type": "p",
+          "text": "We start with your vision, budget, and growth plans to understand how your space needs to function today—and tomorrow."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/b5332c5d47444e-Design-Plan.webp",
+            "alt": "Design - Plan"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Plan"
+        },
+        {
+          "type": "p",
+          "text": "Our team designs practical, code-compliant layouts that optimize workflow, cleanliness, and labor efficiency."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/9275144343f439-Design-Prepare.webp",
+            "alt": "Design - Prepare"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Prepare"
+        },
+        {
+          "type": "p",
+          "text": "Final plans are aligned with equipment, utilities, and scalability needs to avoid costly revisions later."
+        }
+      ]
+    },
+    {
+      "id": "design-and-planning-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get My Free Design Quote",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

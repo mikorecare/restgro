@@ -1,0 +1,98 @@
+{
+  "id": "vendor_pitco-commercial-equipment",
+  "slug": "/vendor/pitco-commercial-equipment/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "New Pitco® Commercial Deep Fryers | RestGro",
+    "description": "Shop New Pitco® Commercial Fryers. From the legendary 35C+ economy gas fryers to high-efficiency Solstice series. Fast heat recovery & rugged durability for any kitchen.",
+    "image": "/assets/d082d9cc232e28-Official-Logo.webp",
+    "canonical": "https://restgro.com/vendor/pitco-commercial-equipment/"
+  },
+  "sections": [
+    {
+      "id": "vendor_pitco-commercial-equipment-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Pitco® Commercial Restaurant Equipment"
+        },
+        {
+          "type": "p",
+          "text": "High-volume kitchens don’t have time to wait for oil to reheat. Pitco® fryers are engineered for lightning-fast recovery and superior heat transfer. Whether you need the straightforward reliability of the 35C+ or the energy-saving power of the Solstice™ High-Efficiency series, our selection of factory-new Pitco® equipment ensures your fried favorites are served golden, crispy, and on time."
+        }
+      ]
+    },
+    {
+      "id": "vendor_pitco-commercial-equipment-9f04ae4",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Top Products"
+        },
+        {
+          "type": "link",
+          "text": "Business & Industrial",
+          "href": "commerce:/product-category/commercial-cooking-equipment/business-industrial/"
+        },
+        {
+          "type": "link",
+          "text": "Pitco® 35C+S Natural Gas 35-40 lb. Stainless Steel Floor Fryer",
+          "href": "commerce:/product/new-pitco-35cs-natural-gas-fryer/"
+        },
+        {
+          "type": "link",
+          "text": "Pitco® 65C+S Liquid Propane 65-80 lb. Stainless Steel Floor Fryer",
+          "href": "commerce:/product/new-pitco-65cs-liquid-propane-fryer/"
+        },
+        {
+          "type": "link",
+          "text": "Pitco® 45C+S Natural Gas 42-50 lb. Stainless Steel Floor Fryer",
+          "href": "commerce:/product/new-pitco-45cs-natural-gas-floor-fryer/"
+        },
+        {
+          "type": "link",
+          "text": "Pitco® SG18-S Natural Gas 75 lb. Stainless Steel Floor Fryer",
+          "href": "commerce:/product/new-pitco-sg18-s-solstice-gas-fryer/"
+        },
+        {
+          "type": "link",
+          "text": "Pitco® 65C+S Natural Gas 65-80 lb. Stainless Steel Floor Fryer",
+          "href": "commerce:/product/new-pitco-65cs-natural-gas-fryer/"
+        },
+        {
+          "type": "link",
+          "text": "Pitco® 40D Natural Gas 40-45 lb. Stainless Steel Floor Fryer",
+          "href": "commerce:/product/new-pitco-40d-natural-gas-fryer/"
+        }
+      ]
+    },
+    {
+      "id": "vendor_pitco-commercial-equipment-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

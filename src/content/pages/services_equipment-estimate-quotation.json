@@ -1,0 +1,259 @@
+{
+  "id": "services_equipment-estimate-quotation",
+  "slug": "/services/equipment-estimate-quotation/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Equipment Estimate & Quotation | RestGro",
+    "description": "Get a precise commercial kitchen equipment estimate for your project. RestGro provides detailed quotations for restaurants, grocery stores, and catering facilities to ensure your budget stays on track.",
+    "image": "/assets/0236fe5a067b40-engroupcafe0020.webp",
+    "canonical": "https://restgro.com/services/equipment-estimate-quotation/"
+  },
+  "sections": [
+    {
+      "id": "services_equipment-estimate-quotation-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Equipment Estimate & Quotation"
+        },
+        {
+          "type": "p",
+          "text": "Precision budgeting and comprehensive equipment lists for your commercial kitchen."
+        }
+      ]
+    },
+    {
+      "id": "services_equipment-estimate-quotation-c86dd4a",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Know the Real Cost Before You Build"
+        },
+        {
+          "type": "p",
+          "text": "One of the most challenging aspects of opening or expanding a foodservice business is understanding the true costs of equipment. RestGro makes it easy with transparent, tailored estimates and quotes."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/0236fe5a067b40-engroupcafe0020.webp",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "services_equipment-estimate-quotation-9f04ae4",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Why Request an Estimate?"
+        },
+        {
+          "type": "h3",
+          "text": "Accurate Cost Planning"
+        },
+        {
+          "type": "p",
+          "text": "Itemized quotes prevent surprise costs"
+        },
+        {
+          "type": "h3",
+          "text": "Flexible Options"
+        },
+        {
+          "type": "h3",
+          "text": "Expert Guidance"
+        },
+        {
+          "type": "p",
+          "text": "Recommendations matched to your space & workflow"
+        },
+        {
+          "type": "h3",
+          "text": "Time-Saving"
+        },
+        {
+          "type": "p",
+          "text": "Clear pricing lets you move forward with confidence"
+        }
+      ]
+    },
+    {
+      "id": "services_equipment-estimate-quotation-708a0c9",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "What’s Included?"
+        },
+        {
+          "type": "p",
+          "text": "Itemized equipment list"
+        },
+        {
+          "type": "p",
+          "text": "Pricing for new, used & reconditioned units"
+        },
+        {
+          "type": "p",
+          "text": "Delivery cost breakdown"
+        },
+        {
+          "type": "p",
+          "text": "Optional add-ons (warranties, service plans, etc.)"
+        },
+        {
+          "type": "p",
+          "text": "Integration with your Food Service Plan"
+        },
+        {
+          "type": "h2",
+          "text": "How It Works?"
+        },
+        {
+          "type": "p",
+          "text": "1. Share your project details & budget goals"
+        },
+        {
+          "type": "p",
+          "text": "2. We review & recommend the right mix of equipment"
+        },
+        {
+          "type": "p",
+          "text": "3. Receive a detailed, transparent quotation"
+        },
+        {
+          "type": "p",
+          "text": "4. Approve & move forward with installation support"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "services_equipment-estimate-quotation-428bd27",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 5,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "type": "faq",
+          "text": "1. What is RestGro's Equipment Estimate & Quotation service?",
+          "answer": "RestGro offers tailored, accurate estimates for foodservice equipment to help plan your restaurant, café, grocery store, or catering facility. These quotes consider your project’s unique needs, including affordable used, reconditioned, or brand-new options, providing transparency to avoid hidden costs and stress."
+        },
+        {
+          "type": "faq",
+          "text": "2. Why request an estimate from RestGro?",
+          "answer": "Estimates from RestGro enable accurate cost planning with itemized details, flexible comparisons of new, used, and reconditioned equipment to fit your budget, expert recommendations based on your facility size, layout, and workflow, and time-saving clarity to advance your project confidently."
+        },
+        {
+          "type": "faq",
+          "text": "3. What's included in a RestGro quotation?",
+          "answer": "Your quotation features an itemized list of recommended equipment, pricing for new, used, and reconditioned units, estimates for delivery and installation costs, optional add-ons like warranties or service plans, and integration with Food Service Plans & CAD drawings if applicable."
+        },
+        {
+          "type": "faq",
+          "text": "4. How does the Equipment Estimate process work at RestGro?",
+          "answer": "Share Project Details"
+        },
+        {
+          "type": "p",
+          "text": ": Provide information about your space, equipment needs, and budget goals."
+        },
+        {
+          "type": "p",
+          "text": "Review and Recommendations"
+        },
+        {
+          "type": "p",
+          "text": ": RestGro’s team assesses your requirements and suggests the optimal equipment mix."
+        },
+        {
+          "type": "p",
+          "text": "Receive Quotation"
+        },
+        {
+          "type": "p",
+          "text": ": Get a detailed estimate with clear pricing and options."
+        },
+        {
+          "type": "p",
+          "text": "Decide and Proceed"
+        },
+        {
+          "type": "p",
+          "text": ": Approve the quote, and RestGro assists with securing and installing your selected equipment."
+        },
+        {
+          "type": "faq",
+          "text": "5. How do I book a consultation for an equipment estimate?",
+          "answer": "Schedule a 30-minute consultation through the booking tool on the RestGro site, selecting an available slot (e.g., in October 2025, America/New_York time zone, GMT-04:00 EDT). During the call, discuss your project needs with a specialist for personalized guidance."
+        },
+        {
+          "type": "faq",
+          "text": "6. Why choose RestGro over other suppliers for estimates?",
+          "answer": "RestGro provides end-to-end support beyond just pricing, including estimates, drawings, delivery, installation, and project guidance."
+        }
+      ]
+    },
+    {
+      "id": "services_equipment-estimate-quotation-35516e5",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 6,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Subscribe to Our Newsletter"
+        },
+        {
+          "type": "p",
+          "text": "Get updates to our latest products, exclusive industry insights, and special offers delivered straight to your inbox."
+        }
+      ]
+    },
+    {
+      "id": "services_equipment-estimate-quotation-20ebf76",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 7,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

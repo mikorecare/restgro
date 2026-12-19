@@ -1,0 +1,128 @@
+{
+  "id": "service-2",
+  "slug": "/service-2/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "On-Site Surveys & Delivery Services | RestGro",
+    "description": "Comprehensive restaurant support services including on-site surveys, equipment estimates, and professional delivery throughout Georgia. We handle the logistics.",
+    "image": "/assets/97358b6fedbe3f-SERVICE-inspect.webp",
+    "canonical": "https://restgro.com/service-2/"
+  },
+  "sections": [
+    {
+      "id": "service-2-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "SERVICE"
+        },
+        {
+          "type": "p",
+          "text": "KEEPING YOUR OPERATION RUNNING"
+        }
+      ]
+    },
+    {
+      "id": "service-2-c86dd4a",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "p",
+          "text": "OUR PHILOSOPHY"
+        },
+        {
+          "type": "p",
+          "text": "Downtime costs money. RestGro provides dependable service and support to keep your equipment operating at peak performance. Whether routine maintenance or urgent repairs, our team responds with speed and expertise."
+        },
+        {
+          "type": "h3",
+          "text": "Reliable service that minimizes downtime."
+        }
+      ]
+    },
+    {
+      "id": "service-2-9f04ae4",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "OUR SERVICE PROCESS"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/97358b6fedbe3f-SERVICE-inspect.webp",
+            "alt": "SERVICE - Inspect"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Inspect"
+        },
+        {
+          "type": "p",
+          "text": "We identify issues early through regular checks and performance evaluations."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/030d448ec4b7dc-SERVICE-Repair.webp",
+            "alt": "SERVICE - Repair"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Repair"
+        },
+        {
+          "type": "p",
+          "text": "Our technicians address problems quickly using proven solutions and quality parts."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/a260efca01ee32-SERVICE-Support.webp",
+            "alt": "SERVICE - Support"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Support"
+        },
+        {
+          "type": "p",
+          "text": "Ongoing service ensures long-term reliability and operational confidence."
+        }
+      ]
+    },
+    {
+      "id": "service-2-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get My Free Service Quote",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

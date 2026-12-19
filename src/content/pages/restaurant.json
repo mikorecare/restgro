@@ -1,0 +1,327 @@
+{
+  "id": "restaurant",
+  "slug": "/restaurant/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Restaurant Equipment",
+    "description": "RestGro designs commercial kitchen plans and supplies affordable equipment—CAD drawings, layout support, and full project guidance.",
+    "image": "/assets/e59c31a38f3556-restaurant-equipment-1.webp",
+    "canonical": "https://restgro.com/restaurant/"
+  },
+  "sections": [
+    {
+      "id": "restaurant-bed2168",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Restaurant Equipment"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-26f22e5",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/e59c31a38f3556-restaurant-equipment-1.webp",
+            "alt": "Explore Our Cooking Equipment"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Explore Our Cooking Equipment"
+        },
+        {
+          "type": "p",
+          "text": "Equip your commercial kitchen with high-quality cooking equipment from trusted brands, all available at competitive prices you won’t find elsewhere."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/b93c78347ede14-refrigeration-equipment-1.webp",
+            "alt": "Refrigeration Equipment"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Refrigeration Equipment"
+        },
+        {
+          "type": "p",
+          "text": "Discover a wide selection of commercial refrigeration equipment designed for restaurants, grocery stores, and convenience stores. From reach-in coolers to walk-in freezers, find the perfect unit that keeps your products fresh, safe, and ready to serve."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/85b61a59918ec4-prep-equipment-2.webp",
+            "alt": "Commercial Work Tables & Prep Stations"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Commercial Work Tables & Prep Stations"
+        },
+        {
+          "type": "p",
+          "text": "Create an efficient and organized workspace with our wide range of commercial work tables and prep stations. Whether you’re looking for economy options or premium stainless steel designs, undershelf or open base styles — RestGro has the perfect table to match your kitchen’s workflow and durability needs."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/bdca8a67d4475f-food-preparation-1.webp",
+            "alt": "Food Preparation"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Food Preparation"
+        },
+        {
+          "type": "p",
+          "text": "Equip your kitchen for success with RestGro’s wide range of food preparation tools and equipment. From mixers and slicers to prep tables and processors, we provide everything you need to turn fresh ingredients into perfectly crafted dishes."
+        }
+      ]
+    },
+    {
+      "id": "restaurant-b1e1b93",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/451c6b7a61c67a-restgro-logo-revised-1024x851.webp",
+            "alt": "RESTGRO Logo"
+          }
+        },
+        {
+          "type": "h4",
+          "text": "RestGro Cooking Equipment"
+        },
+        {
+          "type": "p",
+          "text": "Shop All"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/68b6eddebc0543-combi-oven-1024x1024.webp",
+            "alt": "Combi Oven"
+          }
+        },
+        {
+          "type": "h4",
+          "text": "Combi Oven"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/ec1d0ef82d184e-holding-cabinets.webp",
+            "alt": "Holding Cabinets"
+          }
+        },
+        {
+          "type": "h4",
+          "text": "Holding Cabinets"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/0b7951ce642bfd-cook-and-hold-ovens.webp",
+            "alt": "Cook and Hold Ovens"
+          }
+        },
+        {
+          "type": "h4",
+          "text": "Cook and Hold Ovens"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/b7d9ef93196199-multi-cook-ovens.webp",
+            "alt": "Multi-cook Ovens"
+          }
+        },
+        {
+          "type": "h4",
+          "text": "Multi-cook Ovens"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-0e0dd4e",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/a483fee2437e26-Commercial-Aluminum-Rolling-Sheet-Pan-Rack-1-300x225.webp",
+            "alt": "Commercial aluminum rolling sheet pan rack full front view"
+          },
+          "href": "commerce:/product/commercial-aluminum-rolling-sheet-pan-rack/"
+        },
+        {
+          "type": "link",
+          "text": "Commercial Aluminum Rolling Sheet Pan Rack",
+          "href": "commerce:/product/commercial-aluminum-rolling-sheet-pan-rack/"
+        },
+        {
+          "type": "p",
+          "text": "Brand: Commercial Grade Type: Commercial Aluminum"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/30c77496531fc4-36_-x-18_-x-29_-Green-Epoxy-5-Shelf-Wire-Shelving-Unit-.webp",
+            "alt": "36\" x 18\" x 29\" green epoxy 5 shelf storage unit"
+          },
+          "href": "commerce:/product/green-epoxy-5-shelf-wire-shelving-units-for-sale/"
+        },
+        {
+          "type": "link",
+          "text": "Green Epoxy 5-Shelf Mobile Wire Shelving Unit",
+          "href": "commerce:/product/green-epoxy-5-shelf-wire-shelving-units-for-sale/"
+        },
+        {
+          "type": "p",
+          "text": "–"
+        },
+        {
+          "type": "p",
+          "text": "Brand: Commercial Grade Type: Green Epoxy"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/83043b5e534515-36-x-15-Green-Epoxy-Wall-Mounted-Wire-Shelf-300x225.webp",
+            "alt": "36\" x 15\" green epoxy wall-mounted wire shelf full view"
+          },
+          "href": "commerce:/product/36-x-15-green-epoxy-wall-mounted-wire-shelf-for-sale/"
+        },
+        {
+          "type": "link",
+          "text": "36″ x 15″ Green Epoxy Wall-Mounted Wire Shelf",
+          "href": "commerce:/product/36-x-15-green-epoxy-wall-mounted-wire-shelf-for-sale/"
+        },
+        {
+          "type": "p",
+          "text": "Brand: Commercial Grade Type: 36\" x"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-c34243e",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 5,
+      "items": [
+        {
+          "type": "p",
+          "text": "Our Brand Partners"
+        },
+        {
+          "type": "h2",
+          "text": "Restaurant, Grocery and Convenience Outfitters"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-7511387",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 6,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Testimonial"
+        },
+        {
+          "type": "p",
+          "text": "\"Great deals\""
+        },
+        {
+          "type": "p",
+          "text": "\"Great deals, great products, and great people to work worth! I highly recommend working with them.\""
+        },
+        {
+          "type": "p",
+          "text": "J. Craig"
+        },
+        {
+          "type": "p",
+          "text": "Colorado Springs, CO"
+        },
+        {
+          "type": "p",
+          "text": "\"Always good prices\""
+        },
+        {
+          "type": "p",
+          "text": "\"I have bought equipment from RestGro over a dozen times. Always good prices, good service and good selection. I supply all my locations.\""
+        },
+        {
+          "type": "p",
+          "text": "Rafael Romo"
+        },
+        {
+          "type": "p",
+          "text": "Bradento, Sarasota, Palmetto and Naples"
+        },
+        {
+          "type": "p",
+          "text": "\"A Great Find\""
+        },
+        {
+          "type": "p",
+          "text": "\"These guys are great. Prices are the best and fast install, great support. Thanks.\""
+        },
+        {
+          "type": "p",
+          "text": "Rick Benninghove"
+        },
+        {
+          "type": "p",
+          "text": "Sarasota, FL"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-3330715",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 7,
+      "items": [
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/4f8b085d8b30b8-MSS-floor-plan-design.webp",
+            "alt": "MSS Floor Plan"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Ready to start your project?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "p",
+          "text": "Request a Food Service Plan"
+        }
+      ]
+    }
+  ]
+}

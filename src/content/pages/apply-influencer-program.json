@@ -1,0 +1,38 @@
+{
+  "id": "apply-influencer-program",
+  "slug": "/apply-influencer-program/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Apply Influencer Program",
+    "description": "RestGro designs commercial kitchen plans and supplies affordable equipment—CAD drawings, layout support, and full project guidance.",
+    "image": "/assets/451c6b7a61c67a-restgro-logo-revised-1024x851.webp",
+    "canonical": "https://restgro.com/apply-influencer-program/"
+  },
+  "sections": [
+    {
+      "id": "apply-influencer-program-2540805",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/451c6b7a61c67a-restgro-logo-revised-1024x851.webp",
+            "alt": "RESTGRO Logo"
+          },
+          "href": "/"
+        },
+        {
+          "type": "h1",
+          "text": "Apply to our Influencer Program"
+        },
+        {
+          "type": "p",
+          "text": "Do you have what it takes to represent RestGro? Let’s do this!"
+        }
+      ]
+    }
+  ]
+}

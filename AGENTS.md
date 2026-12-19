@@ -1,0 +1,3 @@
+# Repository conventions
+
+Preserve live RestGro layouts, copy, paths and approved artwork. Keep the six brand values in globals.css unchanged. Use local assets with appropriate alt text. Keep business data in validated JSON and read it via src/lib/content.ts. Add section types to both the schema and the component registry. Prefer Server Components. Keep output export-compatible and all commerce external. Never embed WordPress scripts, credentials, tracking or admin features. Respect robots rules and do not send real form submissions. Run lint, typecheck, build and Playwright on out/ before committing. Record gaps and compare against docs/visual. Production deployment requires approval.

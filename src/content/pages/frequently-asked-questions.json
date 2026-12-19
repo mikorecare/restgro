@@ -1,0 +1,315 @@
+{
+  "id": "frequently-asked-questions",
+  "slug": "/frequently-asked-questions/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Commercial Kitchen Equipment FAQ",
+    "description": "Find answers to common questions about commercial kitchen equipment, shipping, warranties, and kitchen design. Your guide to buying and maintaining pro supplies.",
+    "image": "/assets/d082d9cc232e28-Official-Logo.webp",
+    "canonical": "https://restgro.com/frequently-asked-questions/"
+  },
+  "sections": [
+    {
+      "id": "frequently-asked-questions-66ee0af",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Support Center"
+        },
+        {
+          "type": "p",
+          "text": "Find answers to your questions about our industrial kitchen solutions and account management."
+        }
+      ]
+    },
+    {
+      "id": "frequently-asked-questions-fff4864",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "faq",
+          "text": "Where do I register for a RestGro account?",
+          "answer": "You can register by clicking Sign Up at the top of the RestGro website. Creating an account allows you to track orders, save addresses, and manage account details."
+        },
+        {
+          "type": "faq",
+          "text": "Do you ship nationwide?",
+          "answer": "Yes. RestGro ships to most locations within the United States. Shipping availability and delivery timelines depend on the product and destination."
+        },
+        {
+          "type": "faq",
+          "text": "How long does delivery take?",
+          "answer": "Delivery times vary by item, warehouse location, and shipping method. Estimated delivery dates are shown during checkout and on your order confirmation."
+        },
+        {
+          "type": "faq",
+          "text": "What is your return policy?",
+          "answer": "Most items may be returned within the approved return window, provided they meet eligibility requirements. Some items, including custom or consumable products, may be non‑returnable."
+        },
+        {
+          "type": "faq",
+          "text": "Do you sell to businesses and individuals?",
+          "answer": "Yes. RestGro serves restaurants, foodservice professionals, and individual customers."
+        },
+        {
+          "type": "faq",
+          "text": "How do I create a RestGro account?",
+          "answer": "Click Sign Up and complete the registration form with your email and account details."
+        },
+        {
+          "type": "faq",
+          "text": "How do I update my account information?",
+          "answer": "Log in and visit My Account to update your contact details, password, and saved addresses."
+        },
+        {
+          "type": "faq",
+          "text": "What are the benefits of creating an account?",
+          "answer": "Registered users can view order history, track shipments, save payment methods, and manage returns more easily."
+        },
+        {
+          "type": "faq",
+          "text": "I forgot my password. How can I reset it?",
+          "answer": "Select Forgot Password on the login page and follow the instructions sent to your registered email."
+        },
+        {
+          "type": "faq",
+          "text": "How do I view my past orders?",
+          "answer": "All past and current orders are accessible through the My Account dashboard."
+        },
+        {
+          "type": "faq",
+          "text": "How do I place an order?",
+          "answer": "Add items to your cart, proceed to checkout, enter shipping and payment information, and submit your order."
+        },
+        {
+          "type": "faq",
+          "text": "Why can’t I proceed through checkout?",
+          "answer": "Issues may be caused by incomplete information, address verification problems, or payment authorization errors."
+        },
+        {
+          "type": "faq",
+          "text": "What is a Cart ID?",
+          "answer": "Your Cart ID is a unique identifier for your shopping cart, found on the cart or checkout page when contacting support."
+        },
+        {
+          "type": "faq",
+          "text": "Why is my shipping address not verified?",
+          "answer": "Some carriers require address verification. Please confirm your address details or try an alternative format."
+        },
+        {
+          "type": "faq",
+          "text": "Who is RestGro?",
+          "answer": "RestGro is an online supplier specializing in buying and selling used, refurbished, and new restaurant equipment and foodservice supplies, serving businesses and individuals nationwide."
+        },
+        {
+          "type": "faq",
+          "text": "Do you have a physical store location?",
+          "answer": "RestGro operates primarily online to provide competitive pricing and nationwide shipping."
+        },
+        {
+          "type": "faq",
+          "text": "How do I contact Customer Solutions?",
+          "answer": "Reach our Customer Solutions Team through the contact form on our website."
+        },
+        {
+          "type": "faq",
+          "text": "Are you hiring or accepting vendors?",
+          "answer": "For career or vendor inquiries, please contact RestGro directly through the website."
+        },
+        {
+          "type": "faq",
+          "text": "Can I modify or cancel my order?",
+          "answer": "Order changes or cancellations may be possible if the order has not yet shipped. Contact Customer Solutions promptly."
+        },
+        {
+          "type": "faq",
+          "text": "How do I check my order status?",
+          "answer": "Log in to your account or refer to your order confirmation email for tracking updates."
+        },
+        {
+          "type": "faq",
+          "text": "Why is my order on hold?",
+          "answer": "Orders may be held for payment verification, inventory confirmation, or shipping clarification."
+        },
+        {
+          "type": "faq",
+          "text": "Will my order ship in multiple packages?",
+          "answer": "Yes. Items may ship separately depending on warehouse location and product availability."
+        },
+        {
+          "type": "faq",
+          "text": "What if my order is missing or incorrect?",
+          "answer": "Contact Customer Solutions with your order number for assistance."
+        },
+        {
+          "type": "faq",
+          "text": "What payment methods do you accept?",
+          "answer": "RestGro accepts major credit cards and approved electronic payment methods displayed at checkout."
+        },
+        {
+          "type": "faq",
+          "text": "When will my card be charged?",
+          "answer": "Your payment method is typically charged once the order is processed or shipped."
+        },
+        {
+          "type": "faq",
+          "text": "Is my payment information secure?",
+          "answer": "Yes. RestGro uses secure encryption and PCI‑compliant payment systems to protect your information."
+        },
+        {
+          "type": "faq",
+          "text": "Do you offer financing options?",
+          "answer": "Financing availability depends on the product and order value. Options will appear during checkout if applicable."
+        },
+        {
+          "type": "faq",
+          "text": "How does RestGro protect my information?",
+          "answer": "We use industry‑standard security measures to safeguard customer data."
+        },
+        {
+          "type": "faq",
+          "text": "Is it safe to shop on your website?",
+          "answer": "Yes. Our website is protected by secure technology to ensure safe transactions."
+        },
+        {
+          "type": "faq",
+          "text": "Where can I view your Privacy Policy?",
+          "answer": "Our Privacy Policy is available on the RestGro website and explains how your information is collected and used."
+        },
+        {
+          "type": "faq",
+          "text": "Do you sell used equipment?",
+          "answer": "Yes. RestGro specializes in used, refurbished, and new equipment. Product listings clearly indicate condition."
+        },
+        {
+          "type": "faq",
+          "text": "Are products customizable?",
+          "answer": "Some products may offer customization options. Availability will be noted on the product listing."
+        },
+        {
+          "type": "faq",
+          "text": "How do I find replacement parts?",
+          "answer": "Use the search bar or contact Customer Solutions for assistance locating compatible parts."
+        },
+        {
+          "type": "faq",
+          "text": "What does “Special Order” mean?",
+          "answer": "Special Order items are not regularly stocked and may have extended lead times."
+        },
+        {
+          "type": "faq",
+          "text": "How do I return an item?",
+          "answer": "Contact Customer Solutions to request a return authorization before sending items back."
+        },
+        {
+          "type": "faq",
+          "text": "Do you charge restocking fees?",
+          "answer": "Some returns may be subject to a restocking fee depending on the product and reason."
+        },
+        {
+          "type": "faq",
+          "text": "Are all items returnable?",
+          "answer": "Certain items, including consumables and custom products, may not be eligible for return."
+        },
+        {
+          "type": "faq",
+          "text": "Why am I being charged sales tax?",
+          "answer": "Sales tax is applied based on shipping destination and applicable state laws."
+        },
+        {
+          "type": "faq",
+          "text": "How do I apply for tax exemption?",
+          "answer": "Submit valid tax exemption documentation through your account or by contacting Customer Solutions."
+        },
+        {
+          "type": "faq",
+          "text": "How long does tax exemption approval take?",
+          "answer": "Processing times vary, but documents are typically reviewed within a few business days."
+        },
+        {
+          "type": "faq",
+          "text": "What shipping methods do you use?",
+          "answer": "RestGro ships using reputable carriers and freight services depending on item size and destination."
+        },
+        {
+          "type": "faq",
+          "text": "How much does shipping cost?",
+          "answer": "Shipping costs are calculated at checkout based on order weight, dimensions, and delivery location."
+        },
+        {
+          "type": "faq",
+          "text": "What should I do if my order arrives damaged?",
+          "answer": "Report any damage immediately to Customer Solutions with photos and your order number."
+        },
+        {
+          "type": "faq",
+          "text": "Do you offer promotions or discounts?",
+          "answer": "Yes. Special offers may be available periodically. Sign up for emails to stay informed."
+        },
+        {
+          "type": "faq",
+          "text": "Can I request a quote?",
+          "answer": "Yes. Contact Customer Solutions for bulk or large equipment quotes."
+        },
+        {
+          "type": "faq",
+          "text": "Do products include a warranty?",
+          "answer": "Most products include a manufacturer’s warranty. Details are listed on the product page."
+        },
+        {
+          "type": "faq",
+          "text": "Do you offer extended warranties?",
+          "answer": "Extended warranty options may be available for select equipment."
+        },
+        {
+          "type": "faq",
+          "text": "How do I file a warranty claim?",
+          "answer": "Submit warranty claims according to the manufacturer’s instructions or through Customer Solutions for guidance."
+        }
+      ]
+    },
+    {
+      "id": "frequently-asked-questions-d0ee144",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Subscribe to Our Newsletter"
+        },
+        {
+          "type": "p",
+          "text": "Get updates to our latest products, exclusive industry insights, and special offers delivered straight to your inbox."
+        }
+      ]
+    },
+    {
+      "id": "frequently-asked-questions-cd6dc66",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

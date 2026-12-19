@@ -1,0 +1,3 @@
+# Future provider
+
+CONTENT_SOURCE=local and CONTENT_API_URL are reserved. No remote requests are active. Implement ContentProvider in src/lib/content.ts with build-only GET calls for /pages and /site and validate responses using the same schemas. Keep authentication in private build environment variables. Fetch only published content and approved local media, then rebuild and deploy atomically. Continue rejecting duplicate IDs, missing media and unknown internal destinations. No public mutation routes are needed.

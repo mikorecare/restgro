@@ -1,0 +1,244 @@
+{
+  "id": "services",
+  "slug": "/services/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Food Service Plans & Restaurant Equipment Services | RestGro",
+    "description": "RestGro provides food service plans, CAD drawings, equipment sales, and installation support for restaurants and grocery stores.",
+    "image": "/assets/21ddc818d99e6a-Phone-Consultation.webp",
+    "canonical": "https://restgro.com/services/"
+  },
+  "sections": [
+    {
+      "id": "services-ca8a34f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Our Professional Services"
+        },
+        {
+          "type": "p",
+          "text": "Expert consulting and precision kitchen planning for modern restaurants. From initial call to final delivery, we build the engine of your business."
+        }
+      ]
+    },
+    {
+      "id": "services-6522f40",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/21ddc818d99e6a-Phone-Consultation.webp",
+            "alt": "Icon for booking a professional phone consultation for restaurant equipment in Moultrie GA"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Phone Consultation"
+        },
+        {
+          "type": "p",
+          "text": "Expert guidance in selecting the right equipment for your restaurant, grocery store, or convenience store needs."
+        },
+        {
+          "type": "link",
+          "text": "Schedule Call",
+          "href": "/services/phone-consultation/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/aaeb7a175f2213-Service-Plans-AutoCAD-Drawings.webp",
+            "alt": "Commercial food services plans and blueprints for installing restaurant equipment in Moultrie"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "• Food Services Plans • Interior Construction Documents • 3D Conceptual Renderings"
+        },
+        {
+          "type": "p",
+          "text": "RestGro creates professional Food Service Plans and AutoCAD drawings that make building or remodeling your foodservice facility simple and stress-free."
+        },
+        {
+          "type": "link",
+          "text": "Get Plan",
+          "href": "/services/service-plans-autocad-drawings/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/a7b5161220928c-Equipment-Estimate-Quotation.webp",
+            "alt": "Price estimation and formal quotation for top selling restaurant equipment in Moultrie GA"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Equipment Estimate & Quotation"
+        },
+        {
+          "type": "p",
+          "text": "Detailed quotations with competitive pricing and transparent cost forecasting to help you make informed purchasing decisions for your project."
+        },
+        {
+          "type": "link",
+          "text": "Get Quote",
+          "href": "/services/equipment-estimate-quotation/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/a42bd4bf5fa065-On-Site-Survey-Services.webp",
+            "alt": "Commercial kitchen on-site survey services for matching restaurant equipment in Moultrie"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "On-Site Survey Services"
+        },
+        {
+          "type": "p",
+          "text": "Professional field measurements and site analysis to ensure your equipment fits perfectly within your facility’s real-world dimensions."
+        },
+        {
+          "type": "link",
+          "text": "Book Survey",
+          "href": "/services/on-site-survey-services/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/a0b181f90cbe0c-Delivery-Service.webp",
+            "alt": "Secure freight delivery service box truck hauling restaurant equipment in Moultrie GA"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Delivery Service"
+        },
+        {
+          "type": "p",
+          "text": "At RestGro, we deliver new, used, and reconditioned equipment straight to your facility—fast, safe, and on time."
+        },
+        {
+          "type": "link",
+          "text": "Learn More",
+          "href": "/services/delivery-service/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/434d18a1f67fec-Coolio-Maitenance-1024x1024.webp",
+            "alt": "RestGro Coolio Maitenance"
+          }
+        }
+      ]
+    },
+    {
+      "id": "services-435e5bf",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "type": "faq",
+          "text": "1. What services does RestGro offer?",
+          "answer": "RestGro offers a range of services, including phone consultation, on-site survey and measurement, food service plans and AutoCAD drawings, equipment estimate and quotation, and delivery of equipment."
+        },
+        {
+          "type": "faq",
+          "text": "2. How can I start my restaurant or foodservice project with RestGro?",
+          "answer": "You can begin with a phone consultation where the RestGro staff will guide you step by step, providing clarity on design, equipment, and planning."
+        },
+        {
+          "type": "faq",
+          "text": "3. What is included in the on-site survey and measurement?",
+          "answer": "The on-site survey and measurement service will provide you with accurate information for your restaurant, café, grocery store, or catering facility, ensuring confidence in your project’s setup."
+        },
+        {
+          "type": "faq",
+          "text": "4. Can RestGro help with restaurant design and floor plans?",
+          "answer": "Yes, RestGro provides professional food service plans and AutoCAD drawings tailored to your project’s needs, whether you are building a new restaurant, remodeling, or expanding your facility."
+        },
+        {
+          "type": "faq",
+          "text": "5. Does RestGro provide equipment estimates and quotations?",
+          "answer": "Yes, RestGro offers comprehensive equipment estimates and quotations to help you budget and plan for your project."
+        },
+        {
+          "type": "faq",
+          "text": "6. Will RestGro handle the delivery of equipment?",
+          "answer": "Yes, RestGro makes it easy to receive your ordered equipment delivered directly to your restaurant, café, or grocery store, ensuring timely supply and convenience."
+        },
+        {
+          "type": "faq",
+          "text": "7. Why should I choose RestGro?",
+          "answer": "RestGro is a one-stop solution for design, equipment, and support, offering affordable equipment (new and used), and is a trusted partner with a proven track record for restaurant and foodservice businesses."
+        },
+        {
+          "type": "faq",
+          "text": "8. Can I request a consultation or service appointment online?",
+          "answer": "Yes, you can book appointments for all major services directly through the website."
+        },
+        {
+          "type": "faq",
+          "text": "9. What types of clients does RestGro serve?",
+          "answer": "RestGro serves restaurants, cafés, grocery stores, catering services, and other foodservice businesses."
+        },
+        {
+          "type": "faq",
+          "text": "10. Does RestGro buy used restaurant equipment?",
+          "answer": "Yes, there is an option for equipment buyback as mentioned in the “We Buy Equipment” section."
+        }
+      ]
+    },
+    {
+      "id": "services-d82181f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Subscribe to Our Newsletter"
+        },
+        {
+          "type": "p",
+          "text": "Get updates to our latest products, exclusive industry insights, and special offers delivered straight to your inbox."
+        }
+      ]
+    },
+    {
+      "id": "services-ba1ae19",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 5,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "careers",
+  "slug": "/careers/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Careers",
+    "description": "RestGro designs commercial kitchen plans and supplies affordable equipment—CAD drawings, layout support, and full project guidance.",
+    "image": "/assets/d082d9cc232e28-Official-Logo.webp",
+    "canonical": "https://restgro.com/careers/"
+  },
+  "sections": [
+    {
+      "id": "careers-66ee0af",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Join the RestGro Team"
+        },
+        {
+          "type": "p",
+          "text": "Build the Future of Food Service with Us."
+        }
+      ]
+    },
+    {
+      "id": "careers-fff4864",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/73ad598bbb2b67-We-Are-Hiring-Post-1-1-150x150.webp",
+            "alt": "General Sales Manager (Warehouse)"
+          }
+        },
+        {
+          "type": "link",
+          "text": "General Sales Manager (Warehouse)",
+          "href": "/job/general-sales-manager-warehouse/"
+        },
+        {
+          "type": "p",
+          "text": "General Manager"
+        },
+        {
+          "type": "link",
+          "text": "More Details",
+          "href": "/job/general-sales-manager-warehouse/"
+        }
+      ]
+    },
+    {
+      "id": "careers-d0ee144",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Subscribe to Our Newsletter"
+        },
+        {
+          "type": "p",
+          "text": "Get updates to our latest products, exclusive industry insights, and special offers delivered straight to your inbox."
+        }
+      ]
+    }
+  ]
+}

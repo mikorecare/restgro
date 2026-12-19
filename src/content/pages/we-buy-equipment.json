@@ -1,0 +1,139 @@
+{
+  "id": "we-buy-equipment",
+  "slug": "/we-buy-equipment/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "We Buy Equipment - RestGro",
+    "description": "",
+    "image": "/assets/d082d9cc232e28-Official-Logo.webp",
+    "canonical": "https://restgro.com/we-buy-equipment/"
+  },
+  "sections": [
+    {
+      "id": "we-buy-equipment-7b85d20",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Turn Your Surplus Equipment into Capital"
+        },
+        {
+          "type": "p",
+          "text": "We buy pre-owned restaurant and food service equipment at competitive prices."
+        }
+      ]
+    },
+    {
+      "id": "we-buy-equipment-2831a5e",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "How It Works"
+        },
+        {
+          "type": "p",
+          "text": "Our streamlined process ensures you get the best value for your equipment with minimal effort."
+        },
+        {
+          "type": "h3",
+          "text": "1. Submit Details"
+        },
+        {
+          "type": "p",
+          "text": "Fill out our simple form with equipment details and upload a few photos of your items."
+        },
+        {
+          "type": "h3",
+          "text": "2. Expert Appraisal"
+        },
+        {
+          "type": "p",
+          "text": "Our team of specialists reviews your submission and provides a fair market valuation."
+        },
+        {
+          "type": "h3",
+          "text": "3. Fast Payment"
+        },
+        {
+          "type": "p",
+          "text": "Once agreed, we arrange a hassle-free pickup and issue your payment promptly."
+        }
+      ]
+    },
+    {
+      "id": "we-buy-equipment-4716ab4",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "What We Buy"
+        },
+        {
+          "type": "p",
+          "text": "We are looking for high-quality, pre-owned equipment across all categories."
+        },
+        {
+          "type": "h3",
+          "text": "Cooking Equipment"
+        },
+        {
+          "type": "h3",
+          "text": "Refrigeration"
+        },
+        {
+          "type": "h3",
+          "text": "Preparation Tables"
+        },
+        {
+          "type": "h3",
+          "text": "Stainless Steel Sinks"
+        }
+      ]
+    },
+    {
+      "id": "we-buy-equipment-466fb05",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Subscribe to Our Newsletter"
+        },
+        {
+          "type": "p",
+          "text": "Get updates to our latest products, exclusive industry insights, and special offers delivered straight to your inbox."
+        }
+      ]
+    },
+    {
+      "id": "we-buy-equipment-8754af5",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 5,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

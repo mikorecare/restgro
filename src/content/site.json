@@ -1,0 +1,231 @@
+{
+  "logo": {
+    "src": "/assets/fce7cf7bd9e681-RG-LOGO-2-e1769780616947.webp",
+    "alt": "RESTGRO Logo Horizontal"
+  },
+  "mascot": {
+    "src": "/assets/223abc5573a51a-Chef-Coolio-with-Shadow-819x1024.webp",
+    "alt": "Chef Coolio RestGro"
+  },
+  "social": [
+    {
+      "text": "Facebook",
+      "href": "https://www.facebook.com/share/19tCVLJXNk/?mibextid=wwXIfr"
+    },
+    {
+      "text": "Tiktok",
+      "href": "https://www.tiktok.com/@restgromoultrie.ga"
+    },
+    {
+      "text": "Instagram",
+      "href": "https://www.instagram.com/restgromoultrie.ga/"
+    },
+    {
+      "text": "Pinterest",
+      "href": "https://pin.it/ttB0xTUMo"
+    },
+    {
+      "text": "Linkedin",
+      "href": "https://www.linkedin.com/company/restgro/"
+    },
+    {
+      "text": "Youtube",
+      "href": "https://youtube.com/@restgro8301?si=lWbzZ05-0TOwo-Wc"
+    }
+  ],
+  "account": [
+    {
+      "text": "Sign In",
+      "href": "commerce:/my-account/"
+    },
+    {
+      "text": "Create An Account",
+      "href": "commerce:/my-account/"
+    },
+    {
+      "text": "My Account",
+      "href": "commerce:/my-account/"
+    },
+    {
+      "text": "My Orders",
+      "href": "commerce:/my-account/orders/"
+    }
+  ],
+  "nav": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/services/"
+    },
+    {
+      "text": "Products",
+      "href": "commerce:/shop/"
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "text": "Careers",
+      "href": "/careers/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "/contact-us/"
+    }
+  ],
+  "services": [
+    {
+      "text": "Phone Consultation",
+      "href": "/services/phone-consultation/"
+    },
+    {
+      "text": "Food Service Plans and Construction Documentation",
+      "href": "/services/service-plans-autocad-drawings/"
+    },
+    {
+      "text": "Equipment Estimate & Quotation",
+      "href": "/services/equipment-estimate-quotation/"
+    },
+    {
+      "text": "On-site Survey Services",
+      "href": "/services/on-site-survey-services/"
+    },
+    {
+      "text": "Delivery Service",
+      "href": "/services/delivery-service/"
+    }
+  ],
+  "phone": {
+    "text": "1-833-REST-GRO",
+    "href": "tel:+1-833-7378-476"
+  },
+  "call": "CALL FOR BEST PRICES",
+  "footer": [
+    {
+      "text": "Facebook",
+      "href": "https://www.facebook.com/share/19tCVLJXNk/?mibextid=wwXIfr"
+    },
+    {
+      "text": "Tiktok",
+      "href": "https://www.tiktok.com/@restgromoultrie.ga"
+    },
+    {
+      "text": "Instagram",
+      "href": "https://www.instagram.com/restgromoultrie.ga/"
+    },
+    {
+      "text": "Pinterest",
+      "href": "https://pin.it/ttB0xTUMo"
+    },
+    {
+      "text": "Linkedin",
+      "href": "https://www.linkedin.com/company/restgro/"
+    },
+    {
+      "text": "Youtube",
+      "href": "https://youtube.com/@restgro8301?si=lWbzZ05-0TOwo-Wc"
+    },
+    {
+      "text": "Apply Influencer Program",
+      "href": "/apply-influencer-program/"
+    },
+    {
+      "text": "We Buy Equipment",
+      "href": "/we-buy-equipment/"
+    },
+    {
+      "text": "CALL FOR BEST PRICES",
+      "href": "/"
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/services/"
+    },
+    {
+      "text": "Phone Consultation",
+      "href": "/services/phone-consultation/"
+    },
+    {
+      "text": "Food Service Plans & AutoCAD Drawings",
+      "href": "/services/service-plans-autocad-drawings/"
+    },
+    {
+      "text": "Equipment Estimate & Quotation",
+      "href": "/services/equipment-estimate-quotation/"
+    },
+    {
+      "text": "On-site Survey Services",
+      "href": "/services/on-site-survey-services/"
+    },
+    {
+      "text": "Delivery Service",
+      "href": "/services/delivery-service/"
+    },
+    {
+      "text": "Products",
+      "href": "commerce:/shop/"
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "text": "Careers",
+      "href": "/careers/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "/contact-us/"
+    },
+    {
+      "text": "Address: 151 Hiers Ave,Moultrie, GA 31788",
+      "href": "https://maps.app.goo.gl/mYkc7pkQaepvT4vk9"
+    },
+    {
+      "text": "Phone: (229) 222-8997",
+      "href": "tel:(229)%20222-8997"
+    },
+    {
+      "text": "Phone: (229) 297-2279",
+      "href": "tel:(229)%20297-2279"
+    },
+    {
+      "text": "Shipping Policy",
+      "href": "/shipping-policy/"
+    },
+    {
+      "text": "Refund and Return Policy",
+      "href": "/refund-and-return-policy/"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy/"
+    },
+    {
+      "text": "International Shipping Policy",
+      "href": "/international-shipping-policy/"
+    },
+    {
+      "text": "Terms and Conditions",
+      "href": "/terms-and-condition/"
+    }
+  ],
+  "copyright": "",
+  "fields": [
+    "Name",
+    "Email",
+    "Message"
+  ]
+}

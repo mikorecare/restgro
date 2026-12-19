@@ -1,0 +1,227 @@
+{
+  "id": "refund-and-return-policy",
+  "slug": "/refund-and-return-policy/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Refund and Return Policy - RestGro",
+    "description": "",
+    "image": "/assets/d082d9cc232e28-Official-Logo.webp",
+    "canonical": "https://restgro.com/refund-and-return-policy/"
+  },
+  "sections": [
+    {
+      "id": "refund-and-return-policy-5ffd0141",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Refund and Return Policy"
+        },
+        {
+          "type": "p",
+          "text": "Last updated: December 30, 2025"
+        },
+        {
+          "type": "p",
+          "text": "At RestGro, we strive to provide high-quality outfitting supplies and equipment for restaurants, groceries, and convenience stores. We understand that sometimes a product may not meet your needs, and we aim to make the return process as straightforward as possible. This Refund and Return Policy apply to purchases made through our website and our WooCommerce platform. Purchases made via our eBay store are subject to eBay’s return policies in addition to any applicable terms here."
+        },
+        {
+          "type": "p",
+          "text": "By making a purchase, you agree to this policy. If you have any questions, please contact our customer service team before placing an order."
+        },
+        {
+          "type": "p",
+          "text": "RestGro is committed to complying with applicable federal laws of the United States and the laws of the State of Georgia regarding consumer rights and sales practices."
+        },
+        {
+          "type": "p",
+          "text": "✅ Eligibility for Returns and Refunds"
+        },
+        {
+          "type": "p",
+          "text": "You may return eligible items for a refund or exchange within 30 days of the original purchase date (or delivery date for shipped items), provided the following conditions are met:"
+        },
+        {
+          "type": "p",
+          "text": "The item must be unused, in its original condition, and in the unopened original packaging, including all accessories, components, manuals, and tags."
+        },
+        {
+          "type": "p",
+          "text": "You must provide proof of purchase, such as your order confirmation, receipt, or invoice."
+        },
+        {
+          "type": "p",
+          "text": "Returns require prior authorization via a Return Merchandise Authorization (RMA) number, which can be obtained by contacting our customer service team."
+        },
+        {
+          "type": "p",
+          "text": "Items returned without an RMA or not meeting these conditions may be refused or subject to additional fees."
+        },
+        {
+          "type": "p",
+          "text": "📦 Return Process"
+        },
+        {
+          "type": "p",
+          "text": "Contact Us:"
+        },
+        {
+          "type": "p",
+          "text": "Email us at sales"
+        },
+        {
+          "type": "p",
+          "text": "@restgro.com"
+        },
+        {
+          "type": "p",
+          "text": "or call [1-800-RESTGRO] within 30 days of your purchase to request an RMA. Provide your order number, reason for return, and any supporting details (photos for damaged items)."
+        },
+        {
+          "type": "p",
+          "text": "Receive RMA and Instructions:"
+        },
+        {
+          "type": "p",
+          "text": "We will review your request and, if approved, provide an RMA number along with return shipping instructions. Include the RMA number on your Return ID Ticket (included with your original order) and attach it to the package."
+        },
+        {
+          "type": "p",
+          "text": "Package and Ship:"
+        },
+        {
+          "type": "p",
+          "text": "Securely package the item in its original packaging to prevent damage during transit. Ship the item to the address provided in your RMA instructions. You are responsible for return shipping costs unless the return is due to our error (e.g., wrong item shipped, defective product)."
+        },
+        {
+          "type": "p",
+          "text": "For large or heavy equipment, we may arrange pickup or provide a prepaid label at our discretion."
+        },
+        {
+          "type": "p",
+          "text": "Inspection and Processing:"
+        },
+        {
+          "type": "p",
+          "text": "Upon receipt, we will inspect the item. If it meets our eligibility criteria, we will process your refund or exchange. This typically takes 5-10 business days."
+        },
+        {
+          "type": "p",
+          "text": "For in-person returns (if applicable to warehouse or store locations), bring the item to our Georgia facility with your proof of purchase and RMA."
+        },
+        {
+          "type": "p",
+          "text": "💲 Refunds and Exchanges"
+        },
+        {
+          "type": "p",
+          "text": "Refunds:"
+        },
+        {
+          "type": "p",
+          "text": "Refunds will be issued to your original payment method (e.g., credit card) for the purchase price of the item, minus any applicable restocking fees or shipping costs. Original shipping fees are non-refundable unless the return is due to our error. Refunds are processed within 5-10 business days after we receive and approve the returned item. It may take additional time for the refund to appear on your statement, depending on your bank or payment provider."
+        },
+        {
+          "type": "p",
+          "text": "Exchanges:"
+        },
+        {
+          "type": "p",
+          "text": "If you prefer an exchange for a different size, color, or similar item, please indicate this when requesting your RMA. Exchanges are subject to product availability and the same eligibility criteria as returns. You may be responsible for any price differences or additional shipping costs."
+        },
+        {
+          "type": "p",
+          "text": "Restocking Fee:"
+        },
+        {
+          "type": "p",
+          "text": "A restocking fee of up to 15% of the item’s purchase price may apply to returns that are not due to damage, defect, or our shipping error. This fee covers handling and repackaging costs, particularly for large equipment or supplies."
+        },
+        {
+          "type": "p",
+          "text": "Damaged or Defective Items:"
+        },
+        {
+          "type": "p",
+          "text": "If an item arrives damaged, defective, or incorrect, contact us immediately (within 48 hours of delivery) with photos and details. We will cover return shipping and provide a full refund or replacement at no additional cost. Some items may be covered under manufacturer warranties—contact us for assistance."
+        },
+        {
+          "type": "p",
+          "text": "🚫 Exclusions (Non-Returnable Items)"
+        },
+        {
+          "type": "p",
+          "text": "The following items are generally not eligible for returns, refunds, or exchanges (unless defective or covered by warranty):"
+        },
+        {
+          "type": "p",
+          "text": "Custom-ordered, personalized, or made-to-order items (e.g., custom shelving or equipment modifications)."
+        },
+        {
+          "type": "p",
+          "text": "Consumable or perishable goods (e.g., cleaning supplies, disposable items, or food-related products if applicable)."
+        },
+        {
+          "type": "p",
+          "text": "Clearance, used, scratch-and-dent, floor models, or “as-is” items."
+        },
+        {
+          "type": "p",
+          "text": "Opened software, electronics, or items with broken seals (for hygiene or safety reasons)."
+        },
+        {
+          "type": "p",
+          "text": "Items damaged due to misuse, improper installation, or normal wear and tear."
+        },
+        {
+          "type": "p",
+          "text": "Gift cards, downloadable products, or services."
+        },
+        {
+          "type": "p",
+          "text": "Items subject to manufacturer-specific return policies (e.g., direct-ship items from suppliers)."
+        },
+        {
+          "type": "p",
+          "text": "For international orders or shipments outside Georgia, additional restrictions may apply—contact us for details."
+        },
+        {
+          "type": "p",
+          "text": "🔄 Policy Updates"
+        },
+        {
+          "type": "p",
+          "text": "We may update this Refund and Return Policy from time to time. Changes will be posted on our website with an updated “Last updated” date. Continued use of our services after changes constitutes acceptance of the revised policy."
+        },
+        {
+          "type": "p",
+          "text": "📞 Contact Us"
+        },
+        {
+          "type": "p",
+          "text": "If you have questions about shipping, rates, or your order:"
+        },
+        {
+          "type": "p",
+          "text": "Email:"
+        },
+        {
+          "type": "p",
+          "text": "Phone: [(229) 222-8997, 1-833-RESTGRO]"
+        },
+        {
+          "type": "p",
+          "text": "Website:"
+        },
+        {
+          "type": "link",
+          "text": "https://www.restgro.com/contact",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

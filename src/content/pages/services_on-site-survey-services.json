@@ -1,0 +1,271 @@
+{
+  "id": "services_on-site-survey-services",
+  "slug": "/services/on-site-survey-services/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "On-site Survey Services | RestGro",
+    "description": "Ensure precision from the start. RestGro provides professional on-site surveys and field measurements for restaurants and grocery stores to guarantee your AutoCAD plans fit your physical space perfectly.",
+    "image": "/assets/67c7566bffd27c-Onsite-Survey-Services.webp",
+    "canonical": "https://restgro.com/services/on-site-survey-services/"
+  },
+  "sections": [
+    {
+      "id": "services_on-site-survey-services-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "On-Site Survey Services"
+        },
+        {
+          "type": "p",
+          "text": "Precision starts on the floor. Detailed site analysis for flawless kitchen installations."
+        }
+      ]
+    },
+    {
+      "id": "services_on-site-survey-services-c86dd4a",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Build with Accuracy, Build with Confidence"
+        },
+        {
+          "type": "p",
+          "text": "Every successful project begins with accurate information. At RestGro, our on-site survey and measurement services provide the foundation to design and equip your restaurant, café, grocery store, convenience store, or catering facility with confidence."
+        },
+        {
+          "type": "p",
+          "text": "Why It Matters"
+        },
+        {
+          "type": "p",
+          "text": "An on-site survey prevents costly errors and delays. With accurate details, we create Food Service Plans and CAD drawings that align with your facility’s real-world conditions."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/67c7566bffd27c-Onsite-Survey-Services.webp",
+            "alt": "Onsite-Survey Services"
+          }
+        }
+      ]
+    },
+    {
+      "id": "services_on-site-survey-services-f907de3",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "National Logistics & Service Coverage"
+        },
+        {
+          "type": "p",
+          "text": "From our regional hubs to your kitchen doors. We navigate the complexities of heavy equipment transport with dedicated freight routes across Florida, Georgia, North Carolina, South Carolina, Alabama, Mississippi, Virginia, ensuring your units arrive calibrated, secure, and ready for service."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/124e1710a1f238-MAP-1024x576.webp",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "services_on-site-survey-services-9f04ae4",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "What We Do During an On-Site Survey"
+        },
+        {
+          "type": "h3",
+          "text": "Detailed Measurements"
+        },
+        {
+          "type": "p",
+          "text": "Precise dimensions of your space to eliminate guesswork"
+        },
+        {
+          "type": "h3",
+          "text": "Site Photos & Documentation"
+        },
+        {
+          "type": "p",
+          "text": "High-quality images and notes for design & equipment planning"
+        },
+        {
+          "type": "h3",
+          "text": "Infrastructure Review"
+        },
+        {
+          "type": "p",
+          "text": "Assessment of plumbing, electrical, and mechanical systems"
+        },
+        {
+          "type": "h3",
+          "text": "Space Optimization"
+        },
+        {
+          "type": "p",
+          "text": "Recommendations for workflow efficiency, safety & compliance"
+        }
+      ]
+    },
+    {
+      "id": "services_on-site-survey-services-708a0c9",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 5,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Benefits of Choosing RestGro"
+        },
+        {
+          "type": "p",
+          "text": "Save time & money by avoiding rework and redesigns"
+        },
+        {
+          "type": "p",
+          "text": "Ensure compliance with codes & health regulations"
+        },
+        {
+          "type": "p",
+          "text": "Tailored layouts for your actual space, not generic templates"
+        },
+        {
+          "type": "p",
+          "text": "Smooth transition from design → delivery"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "services_on-site-survey-services-428bd27",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 6,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "type": "faq",
+          "text": "1. What is a RestGro On-Site Survey?",
+          "answer": "An on-site survey is a professional visit by RestGro’s team to your restaurant, café, grocery store, or catering facility, capturing precise measurements and evaluating all key planning factors to guide your project effectively."
+        },
+        {
+          "type": "faq",
+          "text": "2. What do you do during an On-Site Survey?",
+          "answer": "Capture detailed measurements, ensuring accuracy for layout and planning"
+        },
+        {
+          "type": "p",
+          "text": "Take high-quality site photos and documentation"
+        },
+        {
+          "type": "p",
+          "text": "Review infrastructure, plumbing, and mechanical setups for project alignment"
+        },
+        {
+          "type": "p",
+          "text": "Optimize space for the best workflow efficiency, safety, and compliance"
+        },
+        {
+          "type": "faq",
+          "text": "3. Why is an on-site survey important?",
+          "answer": "It prevents costly errors and delays, ensures compliance with building codes and health regulations, and allows designs tailored to your actual space and needs."
+        },
+        {
+          "type": "faq",
+          "text": "4. What are the benefits of choosing RestGro for surveys?",
+          "answer": "Save time and money by avoiding rework and redesigns"
+        },
+        {
+          "type": "p",
+          "text": "Assurance of compliance with local codes"
+        },
+        {
+          "type": "p",
+          "text": "Plans tailored to unique spaces, not generic standards"
+        },
+        {
+          "type": "p",
+          "text": "Smoother transition from design to installation"
+        },
+        {
+          "type": "faq",
+          "text": "5. How do I book an on-site survey?",
+          "answer": "You can book a consultation online by selecting your preferred date and time using RestGro’s booking tool."
+        },
+        {
+          "type": "faq",
+          "text": "6. Who should book an on-site survey?",
+          "answer": "Anyone planning a new restaurant, grocery store, café, or catering facility, or renovating an existing space and needing precise planning should book an on-site survey."
+        },
+        {
+          "type": "faq",
+          "text": "7. What is the next step after the survey?",
+          "answer": "After the survey, you’ll receive data, documentation, and expert recommendations to guide your project’s design, layout, and installation."
+        }
+      ]
+    },
+    {
+      "id": "services_on-site-survey-services-35516e5",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 7,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Subscribe to Our Newsletter"
+        },
+        {
+          "type": "p",
+          "text": "Get updates to our latest products, exclusive industry insights, and special offers delivered straight to your inbox."
+        }
+      ]
+    },
+    {
+      "id": "services_on-site-survey-services-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 8,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

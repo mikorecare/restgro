@@ -1,0 +1,128 @@
+{
+  "id": "equip",
+  "slug": "/equip/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Equip Your Kitchen: Pro-Grade Restaurant Gear | RestGro",
+    "description": "Shop premium commercial kitchen equipment. From refrigeration to cooking lines, we supply high-quality, chain-standard gear to fully equip your restaurant.",
+    "image": "/assets/63e4aad49a1616-EQUIP-Assess.webp",
+    "canonical": "https://restgro.com/equip/"
+  },
+  "sections": [
+    {
+      "id": "equip-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "EQUIP"
+        },
+        {
+          "type": "p",
+          "text": "EQUIP SMART. SAVE BIG."
+        }
+      ]
+    },
+    {
+      "id": "equip-c86dd4a",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "p",
+          "text": "OUR PHILOSOPHY"
+        },
+        {
+          "type": "p",
+          "text": "RestGro specializes in sourcing high-quality used, reconditioned, and new equipment, strategically selected to maximize value without sacrificing reliability. From cooking lines to walk-in coolers, exhaust hoods, and rooftop AC units, every piece is chosen to support performance today and scalability for tomorrow."
+        },
+        {
+          "type": "h3",
+          "text": "The right equipment for performance, budget, and scale."
+        }
+      ]
+    },
+    {
+      "id": "equip-9f04ae4",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "OUR EQUIP PROCESS"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/63e4aad49a1616-EQUIP-Assess.webp",
+            "alt": "EQUIP - Assess"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Assess"
+        },
+        {
+          "type": "p",
+          "text": "We evaluate your menu, volume, space, and budget to determine where new versus reconditioned equipment delivers the most value."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/f7f80952809143-EQUIP-Source.webp",
+            "alt": "EQUIP - Source"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Source"
+        },
+        {
+          "type": "p",
+          "text": "Using our nationwide network, we provide dependable equipment options that control upfront costs while meeting operational demands."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/0eca587fcb3fe6-EQUIP-Coordinate.webp",
+            "alt": "EQUIP - Coordinate"
+          }
+        },
+        {
+          "type": "h3",
+          "text": "Coordinate"
+        },
+        {
+          "type": "p",
+          "text": "We align equipment specifications with your design, utilities, contractors, and timeline to ensure smooth delivery and readiness for installation by your chosen installers."
+        }
+      ]
+    },
+    {
+      "id": "equip-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get My Free Equip Quote",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

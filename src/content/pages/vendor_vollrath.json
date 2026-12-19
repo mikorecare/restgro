@@ -1,0 +1,111 @@
+{
+  "id": "vendor_vollrath",
+  "slug": "/vendor/vollrath/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Vollrath Commercial Kitchen Gear | RestGro",
+    "description": "Shop new Vollrath commercial equipment. From induction ranges and food warmers to professional stainless steel smallwares, get Vollrath quality for less.",
+    "image": "/assets/38ba07efd69511-Vollrath-74701DW-3.webp",
+    "canonical": "https://restgro.com/vendor/vollrath/"
+  },
+  "sections": [
+    {
+      "id": "vendor_vollrath-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Vollrath Products"
+        },
+        {
+          "type": "p",
+          "text": "Discover Quality Foodservice Solutions with Vollrath Cookware, Equipment, and Parts"
+        }
+      ]
+    },
+    {
+      "id": "vendor_vollrath-9f04ae4",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Top Products"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/38ba07efd69511-Vollrath-74701DW-3.webp",
+            "alt": "New Vollrath 74701DW Mirage 7 quart silver drop-in induction warmer."
+          },
+          "href": "commerce:/product/new-vollrath-74701dw-mirage-induction-warmer/"
+        },
+        {
+          "type": "link",
+          "text": "Drop-In Food Warmers",
+          "href": "commerce:/product-category/food-warming-holding/drop-in-food-warmers/"
+        },
+        {
+          "type": "link",
+          "text": "Vollrath 74701DW Mirage® 7 Qt. Silver Drop-In Induction Warmer – 120V, 250W",
+          "href": "commerce:/product/new-vollrath-74701dw-mirage-induction-warmer/"
+        },
+        {
+          "type": "link",
+          "text": "Food Prep & Processing",
+          "href": "commerce:/product-category/food-prep-processing/"
+        },
+        {
+          "type": "link",
+          "text": "Vollrath 40952 12″ Heavy Duty Meat Slicer with Safe Blade Removal System – 1/2 hp",
+          "href": "commerce:/product/vollrath-40952-12-inch-meat-slicer/"
+        },
+        {
+          "type": "link",
+          "text": "Countertop Warmers",
+          "href": "commerce:/product-category/food-warming-holding/countertop-warmers/"
+        },
+        {
+          "type": "link",
+          "text": "Vollrath 71001 Cayenne Full Size Countertop Warmer with Stainless Steel Exterior – 120V, 700W",
+          "href": "commerce:/product/vollrath-71001-cayenne-countertop-warmer/"
+        },
+        {
+          "type": "link",
+          "text": "Business & Industrial",
+          "href": "commerce:/product-category/commercial-cooking-equipment/business-industrial/"
+        },
+        {
+          "type": "link",
+          "text": "Vollrath CBGHD-36 36″ Heavy-Duty Radiant Charbroiler – 120,000 BTU",
+          "href": "commerce:/product/vollrath-cbghd-36-heavy-duty-charbroiler/"
+        }
+      ]
+    },
+    {
+      "id": "vendor_vollrath-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

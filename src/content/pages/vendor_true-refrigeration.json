@@ -1,0 +1,110 @@
+{
+  "id": "vendor_true-refrigeration",
+  "slug": "/vendor/true-refrigeration/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "New True Commercial Refrigeration | RestGro",
+    "description": "Shop brand new True Manufacturing refrigeration. From GDM glass door merchandisers to T-Series reach-ins, get the world's most reliable cooling with full factory warranties.",
+    "image": "/assets/a080e352cb0ec9-True-T-49-HC-54-1.webp",
+    "canonical": "https://restgro.com/vendor/true-refrigeration/"
+  },
+  "sections": [
+    {
+      "id": "vendor_true-refrigeration-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "True Commercial Refrigeration"
+        },
+        {
+          "type": "p",
+          "text": "Invest in the world’s most trusted refrigeration. True Manufacturing delivers unmatched temperature stability, energy-efficient R290 hydrocarbon systems, and “made in the USA” durability. Browse our lineup of factory-fresh True coolers, freezers, and prep tables—all backed by an industry-leading manufacturer warranty."
+        }
+      ]
+    },
+    {
+      "id": "vendor_true-refrigeration-9f04ae4",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Top Products"
+        },
+        {
+          "type": "link",
+          "text": "Commercial Reach-In Refrigerators",
+          "href": "commerce:/product-category/refrigeration-equipment/commercial-reach-in-refrigerators/"
+        },
+        {
+          "type": "link",
+          "text": "True T-72F-HC 78 1/8″ Solid Door Reach-In Freezer",
+          "href": "commerce:/product/new-true-t-72f-hc-3-door-freezer/"
+        },
+        {
+          "type": "p",
+          "text": "–"
+        },
+        {
+          "type": "link",
+          "text": "True T-49F-HC 54 1/8″ Solid Door Reach-In Freezer",
+          "href": "commerce:/product/new-true-t-49f-hc-reach-in-freezer/"
+        },
+        {
+          "type": "link",
+          "text": "Commercial Refrigeration",
+          "href": "commerce:/product-category/refrigeration-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "True GDM-47-HC-LD 54 1/8″ Black Refrigerated Sliding Glass Door Merchandiser with LED Lighting",
+          "href": "commerce:/product/new-true-gdm-47-hc-ld-black-merchandiser/"
+        },
+        {
+          "type": "link",
+          "text": "True TSSU-48-12-HC 48 3/8″ 2 Door Refrigerated Sandwich Prep Table",
+          "href": "commerce:/product/new-true-tssu-sandwich-prep-tables/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/a080e352cb0ec9-True-T-49-HC-54-1.webp",
+            "alt": "New True T-49-HC two-door solid reach-in commercial refrigerator with stainless steel finish."
+          },
+          "href": "commerce:/product/new-true-t-49-hc-reach-in-refrigerator/"
+        },
+        {
+          "type": "link",
+          "text": "True T-49-HC 54 1/8″ Solid Door Reach-In Refrigerator",
+          "href": "commerce:/product/new-true-t-49-hc-reach-in-refrigerator/"
+        }
+      ]
+    },
+    {
+      "id": "vendor_true-refrigeration-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

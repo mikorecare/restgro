@@ -1,0 +1,3 @@
+# Store boundary
+
+The destination helper in src/config/site.ts resolves commerce-prefixed paths against NEXT_PUBLIC_COMMERCE_URL. The store should accept original relative paths for shop, products, categories, product detail, account, cart and checkout. Without configuration all store links become /contact-us/. No order, payment, stock or live pricing logic runs here. See route-inventory.md for excluded paths. Confirm a mapping with the store team before installing permanent redirects.

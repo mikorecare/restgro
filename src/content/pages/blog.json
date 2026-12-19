@@ -1,0 +1,245 @@
+{
+  "id": "blog",
+  "slug": "/blog/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Restaurant Outfitting Blog | RestGro Insights",
+    "description": "Stay updated with RestGro’s restaurant outfitting blog for tips, equipment ideas, and grocery store design trends.",
+    "image": "/assets/fd2637968f5e6b-Beyond-the-Blueprint-Why-an-On-Site-Survey-is-Non-Negot.webp",
+    "canonical": "https://restgro.com/blog/"
+  },
+  "sections": [
+    {
+      "id": "blog-f38ee98",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "RestGro Insights"
+        },
+        {
+          "type": "p",
+          "text": "Expert advice on restaurant design, equipment, and efficiency."
+        }
+      ]
+    },
+    {
+      "id": "blog-f3996ce",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h3",
+          "text": "Expert Tips for Restaurant Outfitting and Commercial Kitchen Design"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/fd2637968f5e6b-Beyond-the-Blueprint-Why-an-On-Site-Survey-is-Non-Negot.webp",
+            "alt": "Beyond the Blueprint: Why an On-Site Survey is Non-Negotiable for Your Food Service Plan"
+          },
+          "href": "/uncategorized/beyond-the-blueprint-why-an-on-site-survey-is-non-negotiable-for-your-food-service-plan/"
+        },
+        {
+          "type": "link",
+          "text": "Beyond the Blueprint: Why an On-Site Survey is Non-Negotiable for Your Food Service Plan",
+          "href": "/uncategorized/beyond-the-blueprint-why-an-on-site-survey-is-non-negotiable-for-your-food-service-plan/"
+        },
+        {
+          "type": "p",
+          "text": "November 20, 2025"
+        },
+        {
+          "type": "p",
+          "text": "|"
+        },
+        {
+          "type": "p",
+          "text": "by rporquiado"
+        },
+        {
+          "type": "p",
+          "text": "You’ve got a fantastic concept, the numbers look great on the spreadsheet, and the floor plan seems right. But in..."
+        },
+        {
+          "type": "link",
+          "text": "Read More →",
+          "href": "/uncategorized/beyond-the-blueprint-why-an-on-site-survey-is-non-negotiable-for-your-food-service-plan/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/2b98378abdff3d-Unlock-Clarity-and-Convenience-The-Power-of-a-Phone-Con.webp",
+            "alt": "Streamline Your Success: The Essential Food Service Plan Consultation"
+          },
+          "href": "/uncategorized/unlock-clarity-and-convenience-the-power-of-a-phone-consultation/"
+        },
+        {
+          "type": "link",
+          "text": "Streamline Your Success: The Essential Food Service Plan Consultation",
+          "href": "/uncategorized/unlock-clarity-and-convenience-the-power-of-a-phone-consultation/"
+        },
+        {
+          "type": "p",
+          "text": "Are you launching a new restaurant concept, scaling up your catering business, or optimizing your current kitchen operations? Food service..."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/42f4ad288b0c7c-grocery-pos.webp",
+            "alt": "Grocery Equipment: Smart Tools for Smarter Operations"
+          },
+          "href": "/uncategorized/grocery-equipment-smart-tools-for-smarter-operations/"
+        },
+        {
+          "type": "link",
+          "text": "Grocery Equipment: Smart Tools for Smarter Operations",
+          "href": "/uncategorized/grocery-equipment-smart-tools-for-smarter-operations/"
+        },
+        {
+          "type": "p",
+          "text": "October 28, 2025"
+        },
+        {
+          "type": "p",
+          "text": "Running a grocery store efficiently is both an art and a science. Beyond great products and friendly service, success comes..."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/c157fe858c7599-Convenience-Store-Equipment-Efficiency-Meets-Accessibil.webp",
+            "alt": "Convenience Store Equipment: Efficiency Meets Accessibility"
+          },
+          "href": "/uncategorized/convenience-store-equipment-efficiency-meets-accessibility/"
+        },
+        {
+          "type": "link",
+          "text": "Convenience Store Equipment: Efficiency Meets Accessibility",
+          "href": "/uncategorized/convenience-store-equipment-efficiency-meets-accessibility/"
+        },
+        {
+          "type": "p",
+          "text": "In today’s fast-paced world, convenience stores are more than just quick stops — they’re essential destinations for customers on the..."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/f691cb1ee6ba1f-Cooking-Equipment-The-Heart-of-Every-Kitchen.webp",
+            "alt": "Cooking Equipment: The Heart of Every Kitchen"
+          },
+          "href": "/uncategorized/cooking-equipment-the-heart-of-every-kitchen/"
+        },
+        {
+          "type": "link",
+          "text": "Cooking Equipment: The Heart of Every Kitchen",
+          "href": "/uncategorized/cooking-equipment-the-heart-of-every-kitchen/"
+        },
+        {
+          "type": "p",
+          "text": "In every successful restaurant or food business, the kitchen is more than just a workspace — it’s the engine that..."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/1060bc44db2b58-How-RestGro-Helps-You-Design-Equip-Your-Restaurant-from.webp",
+            "alt": "How RestGro Helps You Design & Equip Your Restaurant from Start to Finish "
+          },
+          "href": "/uncategorized/how-restgro-helps-you-design-equip-your-restaurant-from-start-to-finish/"
+        },
+        {
+          "type": "link",
+          "text": "How RestGro Helps You Design & Equip Your Restaurant from Start to Finish",
+          "href": "/uncategorized/how-restgro-helps-you-design-equip-your-restaurant-from-start-to-finish/"
+        },
+        {
+          "type": "p",
+          "text": "September 8, 2025"
+        },
+        {
+          "type": "p",
+          "text": "When opening or upgrading a restaurant or grocery store, one of the biggest challenges is figuring out how to design..."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/90241722facd2e-Top-5-Mistakes-to-Avoid-When-Setting-Up-a-Commercial-Ki.webp",
+            "alt": "Top 5 Mistakes to Avoid When Setting Up a Commercial Kitchen "
+          },
+          "href": "/uncategorized/top-5-mistakes-to-avoid-when-setting-up-a-commercial-kitchen/"
+        },
+        {
+          "type": "link",
+          "text": "Top 5 Mistakes to Avoid When Setting Up a Commercial Kitchen",
+          "href": "/uncategorized/top-5-mistakes-to-avoid-when-setting-up-a-commercial-kitchen/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/383c925087435e-What-Is-a-Food-Service-Plan-and-Why-Does-Your-Business-.webp",
+            "alt": "What Is a Food Service Plan and Why Does Your Business Need One? "
+          },
+          "href": "/uncategorized/what-is-a-food-service-plan-and-why-does-your-business-need-one/"
+        },
+        {
+          "type": "link",
+          "text": "What Is a Food Service Plan and Why Does Your Business Need One?",
+          "href": "/uncategorized/what-is-a-food-service-plan-and-why-does-your-business-need-one/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/085b6b4574a31a-The-Benefits-of-Buying-Used-Reconditioned-Restaurant-Eq.webp",
+            "alt": "The Benefits of Buying Used & Reconditioned Restaurant Equipment"
+          },
+          "href": "/uncategorized/the-benefits-of-buying-used-reconditioned-restaurant-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "The Benefits of Buying Used & Reconditioned Restaurant Equipment",
+          "href": "/uncategorized/the-benefits-of-buying-used-reconditioned-restaurant-equipment/"
+        }
+      ]
+    },
+    {
+      "id": "blog-45dc11b",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Subscribe to Our Newsletter"
+        },
+        {
+          "type": "p",
+          "text": "Get updates to our latest products, exclusive industry insights, and special offers delivered straight to your inbox."
+        }
+      ]
+    },
+    {
+      "id": "blog-e0216bb",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 4,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

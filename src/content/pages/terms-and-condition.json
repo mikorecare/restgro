@@ -1,0 +1,138 @@
+{
+  "id": "terms-and-condition",
+  "slug": "/terms-and-condition/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Terms and Condition - RestGro",
+    "description": "",
+    "image": "/assets/d082d9cc232e28-Official-Logo.webp",
+    "canonical": "https://restgro.com/terms-and-condition/"
+  },
+  "sections": [
+    {
+      "id": "terms-and-condition-684f494e",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Terms and Condition"
+        },
+        {
+          "type": "p",
+          "text": "Effective Date: January 5, 2026"
+        },
+        {
+          "type": "p",
+          "text": "Welcome to RestGro.com. By accessing or using our website and services, you agree to be bound by these Terms and Conditions. Please read them carefully."
+        },
+        {
+          "type": "h3",
+          "text": "1. General Use"
+        },
+        {
+          "type": "p",
+          "text": "RestGro provides sales of restaurant and grocery equipment (new, used, and reconditioned), as well as professional food service plans and consulting."
+        },
+        {
+          "type": "p",
+          "text": "By using our site, you agree to comply with these Terms and Conditions and all applicable laws."
+        },
+        {
+          "type": "h3",
+          "text": "2. Products & Services"
+        },
+        {
+          "type": "p",
+          "text": "Product descriptions and images are provided for reference only. Actual items may vary in condition (new, used, or reconditioned)."
+        },
+        {
+          "type": "p",
+          "text": "Food service plans and CAD drawings are provided for planning purposes only and must be reviewed and approved by your licensed architect, engineer, or local authorities before construction or implementation."
+        },
+        {
+          "type": "h3",
+          "text": "3. Pricing & Payments"
+        },
+        {
+          "type": "p",
+          "text": "All prices are listed in USD (United States Dollars)."
+        },
+        {
+          "type": "p",
+          "text": "Payments must be completed in full before products are shipped or services are delivered."
+        },
+        {
+          "type": "p",
+          "text": "Taxes, shipping, handling, and any other applicable fees may be added at checkout."
+        },
+        {
+          "type": "h3",
+          "text": "4. Shipping & Delivery"
+        },
+        {
+          "type": "p",
+          "text": "Delivery times vary depending on product availability, location, and carrier."
+        },
+        {
+          "type": "p",
+          "text": "RestGro is not responsible for delays caused by shipping carriers, weather, or events outside our control (force majeure)."
+        },
+        {
+          "type": "h3",
+          "text": "5. Returns & Refunds"
+        },
+        {
+          "type": "p",
+          "text": "New equipment: Eligible for returns within 30 days of delivery, subject to restocking fees (typically 20-25%) and inspection."
+        },
+        {
+          "type": "p",
+          "text": "Used/reconditioned equipment: Sold as-is and non-returnable/non-refundable unless covered under a specific warranty (e.g., our standard 6-month quality warranty on reconditioned items)."
+        },
+        {
+          "type": "p",
+          "text": "Food service plans, CAD drawings, and custom services: Non-refundable once delivered due to their custom nature."
+        },
+        {
+          "type": "h3",
+          "text": "6. Limitation of Liability"
+        },
+        {
+          "type": "p",
+          "text": "RestGro is not liable for any indirect, incidental, consequential, or punitive damages, including but not limited to project delays, lost profits, or additional costs arising from the use of our products, services, or drawings."
+        },
+        {
+          "type": "p",
+          "text": "Customers are solely responsible for verifying compliance with local building codes, health regulations, and other applicable laws."
+        },
+        {
+          "type": "h3",
+          "text": "7. Intellectual Property"
+        },
+        {
+          "type": "p",
+          "text": "All content on RestGro.com, including designs, drawings, text, images, and materials, is owned by RestGro or its licensors and may not be reproduced, distributed, or used without prior written permission."
+        },
+        {
+          "type": "h3",
+          "text": "8. Governing Law"
+        },
+        {
+          "type": "p",
+          "text": "These terms are governed by the laws of the State of Georgia, United States, without regard to conflict of law principles."
+        },
+        {
+          "type": "h3",
+          "text": "9. Contact Information"
+        },
+        {
+          "type": "p",
+          "text": "RestGro reserves the right to update these Terms and Conditions at any time. Continued use of the site constitutes acceptance of any changes."
+        }
+      ]
+    }
+  ]
+}

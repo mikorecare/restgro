@@ -1,0 +1,101 @@
+{
+  "id": "vendor_vulcan-equipment",
+  "slug": "/vendor/vulcan-equipment/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Vulcan Ovens, Ranges & Salamander Broilers | RestGro",
+    "description": "Heavy-duty Vulcan cooking equipment for professional kitchens. High-performance convection ovens, gas ranges, and griddles, inspected and ready for your line.",
+    "image": "/assets/da55c8c7159428-Vulcan-VCRB36-1-1.webp",
+    "canonical": "https://restgro.com/vendor/vulcan-equipment/"
+  },
+  "sections": [
+    {
+      "id": "vendor_vulcan-equipment-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Vulcan Cooking Equipment"
+        },
+        {
+          "type": "p",
+          "text": "Premier cooking equipment designed for high-volume performance. Engineering excellence in every flame since 1865."
+        }
+      ]
+    },
+    {
+      "id": "vendor_vulcan-equipment-9f04ae4",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Top Products"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/da55c8c7159428-Vulcan-VCRB36-1-1.webp",
+            "alt": "Vulcan VCRB36-1 36-inch natural gas radiant charbroiler with low profile design."
+          },
+          "href": "commerce:/product/vulcan-vcrb36-1-radiant-charbroiler/"
+        },
+        {
+          "type": "link",
+          "text": "Business & Industrial",
+          "href": "commerce:/product-category/commercial-cooking-equipment/business-industrial/"
+        },
+        {
+          "type": "link",
+          "text": "Vulcan VCRB36-1 Natural Gas 36″ Low Profile Radiant Charbroiler – 87,000 BTU",
+          "href": "commerce:/product/vulcan-vcrb36-1-radiant-charbroiler/"
+        },
+        {
+          "type": "link",
+          "text": "Vulcan Chef’sCombi CHEF-101E-208 10 Pan Half Size Electric Combi Oven – 208V, 3 Phase",
+          "href": "commerce:/product/vulcan-chef-101e-electric-combi-oven/"
+        },
+        {
+          "type": "link",
+          "text": "Vulcan SX60F-6B24GN SX Series Natural Gas 6 Burner 60″ Range with 24″ Manual Griddle with 2 Standard Ovens – 258,000 BTU",
+          "href": "commerce:/product/vulcan-sx60f-60-inch-gas-range-griddle-ovens/"
+        },
+        {
+          "type": "link",
+          "text": "Commercial Cooking Equipment",
+          "href": "commerce:/product-category/commercial-cooking-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "Vulcan VC4GD-1 1D150K Natural Gas Single Deck Full Size Gas Convection Oven with Solid State Controls and Legs – 50,000 BTU",
+          "href": "commerce:/product/vulcan-vc4gd-1-single-deck-convection-oven/"
+        }
+      ]
+    },
+    {
+      "id": "vendor_vulcan-equipment-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

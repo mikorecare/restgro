@@ -1,0 +1,269 @@
+{
+  "id": "vendor",
+  "slug": "/vendor/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Top Restaurant Equipment Brands & Vendors | RestGro",
+    "description": "Browse the commercial kitchen brands we trust. RestGro carries premium equipment from top vendors like Continental, Vulcan, and True, sourced from major restaurant liquidations.",
+    "image": "/assets/84277ee1cd1df5-vulcan.webp",
+    "canonical": "https://restgro.com/vendor/"
+  },
+  "sections": [
+    {
+      "id": "vendor-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Our Vendors"
+        },
+        {
+          "type": "p",
+          "text": "Engineering excellence in every corner. We partner with world-class manufacturers to provide industrial-grade performance for your culinary vision."
+        }
+      ]
+    },
+    {
+      "id": "vendor-9f04ae4",
+      "type": "gallery",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Our Trusted Partners"
+        },
+        {
+          "type": "p",
+          "text": "RestGro selectively collaborates with industry pioneers known for durability, precision, and technological innovation. Explore the brands that power the world’s most efficient kitchens."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/84277ee1cd1df5-vulcan.webp",
+            "alt": "Vulcan commercial kitchen gear and restaurant equipment at RestGro"
+          },
+          "href": "/vendor/vulcan-equipment/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/be693488ed1eb8-vollrath.webp",
+            "alt": "Vollrath commercial kitchen gear and restaurant equipment at RestGro"
+          },
+          "href": "/vendor/vollrath/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/b0958f4b7dcc18-vitamix.webp",
+            "alt": "Vitamix commercial kitchen gear and restaurant equipment at RestGro"
+          },
+          "href": "/vendor/vitamix/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/a082d1c2d000c1-true.webp",
+            "alt": "True commercial kitchen gear and restaurant equipment at RestGro"
+          },
+          "href": "/vendor/true-refrigeration/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/b0bb7157e83cea-pitco.webp",
+            "alt": "Pitco commercial kitchen gear and restaurant equipment at RestGro"
+          },
+          "href": "/vendor/pitco-commercial-equipment/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/a7a2fb63660c91-perlick.webp",
+            "alt": "Perlick commercial kitchen gear and restaurant equipment at RestGro"
+          },
+          "href": "/vendor/perlick-commercial/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/38c30b78c8381f-manitowoc.webp",
+            "alt": "Manitowoc commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/d5306287ea1cb9-liebherr.webp",
+            "alt": "Liebherr commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/ed5b56cda99e51-krowne.webp",
+            "alt": "Krowne commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/2279e1e2c409eb-kold-draft.webp",
+            "alt": "Kold Draft commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/4d8b3f463cb6ee-ice-o-matic.webp",
+            "alt": "Ice o Matic commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/91ec7ff3ce358e-hoshizaki.webp",
+            "alt": "Hoshizaki commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/51c2805c00ef49-hestan.webp",
+            "alt": "Hestan commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/d8479e7d99d0cc-glastender.webp",
+            "alt": "Glastender commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/abbeb884a1c78c-eagle-group.webp",
+            "alt": "Eagle Group commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/29cfe24aeded58-duke.webp",
+            "alt": "Duke commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/6ac73007768d13-chill-rite-32.webp",
+            "alt": "Chill rite commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/7d6e078d44f7c9-carlisle.webp",
+            "alt": "Carlisle commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/14626031a8782b-captiveaire.webp",
+            "alt": "Captive aire commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/41c593a8fe0bb6-cambro.webp",
+            "alt": "Cambro commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/5628ba89351133-blodgett.webp",
+            "alt": "Blodgett commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/ec9c8e005d6303-blakeslee.webp",
+            "alt": "Blakeslee commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/c21180cb871637-bk-resources.webp",
+            "alt": "BK resources commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/a0aa58ae94f902-beverage-air.webp",
+            "alt": "Beverage air commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/e20d14a6bcaf92-bar-maid.webp",
+            "alt": "Bar Maid commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/3080d94f8f7a26-bakers-pride.webp",
+            "alt": "Bakers Pride commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/29b9decf65eee6-apw-wyott.webp",
+            "alt": "APW wyott commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/4f8b4b7541cdaa-american-range.webp",
+            "alt": "American Range commercial kitchen gear and restaurant equipment at RestGro"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vendor-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get My Free Quote",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}

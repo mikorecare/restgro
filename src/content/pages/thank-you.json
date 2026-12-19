@@ -1,0 +1,54 @@
+{
+  "id": "thank-you",
+  "slug": "/thank-you/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Thank You RestGro | Restaurant Kitchen Plans & Equipment",
+    "description": "RestGro designs commercial kitchen plans and supplies affordable equipment—CAD drawings, layout support, and full project guidance.",
+    "image": "/assets/d082d9cc232e28-Official-Logo.webp",
+    "canonical": "https://restgro.com/thank-you/"
+  },
+  "sections": [
+    {
+      "id": "thank-you-702bb0ac0f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Thank you"
+        },
+        {
+          "type": "p",
+          "text": "[et_pb_section fb_built=”1″ _builder_version=”4.24.2″ _module_preset=”default” background_color=”RGBA(255,255,255,0)” use_background_color_gradient=”on” background_color_gradient_direction=”137deg” background_color_gradient_stops=”#ffffff 0%|#ffffff 99%” background_enable_image=”off” global_colors_info=”{}”][et_pb_row _builder_version=”4.24.2″ _module_preset=”default” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.27.0″ _module_preset=”default” custom_padding=”50px||||false|false” custom_padding_tablet=”0px||||false|false” custom_padding_phone=”0px||||false|false” custom_padding_last_edited=”on|tablet” global_colors_info=”{}”][et_pb_text _builder_version=”4.24.2″ _module_preset=”default” text_text_color=”#f6891f” header_font=”Comfortaa|700|||||||” header_text_align=”center” header_text_color=”#f6891f” header_font_size=”45px” header_2_font=”Comfortaa|600|||||||” header_2_text_align=”center” header_2_text_color=”#f6891f” header_2_font_size=”36px” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″]"
+        },
+        {
+          "type": "h1",
+          "text": "THANK YOU!"
+        },
+        {
+          "type": "p",
+          "text": "[/et_pb_text][et_pb_text _builder_version=”4.24.2″ _module_preset=”default” text_font=”Open Sans||||||||” text_text_color=”#00aeef” text_font_size=”18px” header_3_font=”Open Sans||||||||” header_3_text_color=”#00aeef” text_orientation=”center” global_colors_info=”{}”]"
+        },
+        {
+          "type": "h3",
+          "text": "Your message has been received — we’ll be in touch soon."
+        },
+        {
+          "type": "p",
+          "text": "[/et_pb_text][et_pb_text _builder_version=”4.24.2″ _module_preset=”default” text_font=”Open Sans||||||||” text_text_color=”#1d1a1b” text_font_size=”18px” header_3_font=”Open Sans||||||||” header_3_text_color=”#00aeef” text_orientation=”center” global_colors_info=”{}”]"
+        },
+        {
+          "type": "p",
+          "text": "We appreciate your interest in RestGro’s solutions for restaurants, grocery stores, and convenience outlets.Our team is reviewing your inquiry and will contact you within 24–48 hours."
+        },
+        {
+          "type": "p",
+          "text": "[/et_pb_text][/et_pb_column][/et_pb_row][/et_pb_section]"
+        }
+      ]
+    }
+  ]
+}

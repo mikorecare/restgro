@@ -1,0 +1,101 @@
+{
+  "id": "vendor_perlick-commercial",
+  "slug": "/vendor/perlick-commercial/",
+  "kind": "page",
+  "status": "published",
+  "seo": {
+    "title": "Perlick Commercial Bar Refrigeration & Beverage Systems | RestGro",
+    "description": "Shop New Pitco® Commercial Fryers. From the legendary 35C+ economy gas fryers to high-efficiency Solstice series. Fast heat recovery & rugged durability for any kitchen.",
+    "image": "/assets/2b9b4530a20ff1-Perlick-HC48RS-BG-STK-48-1.webp",
+    "canonical": "https://restgro.com/vendor/perlick-commercial/"
+  },
+  "sections": [
+    {
+      "id": "vendor_perlick-commercial-0b15b5f",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 1,
+      "items": [
+        {
+          "type": "h1",
+          "text": "Perlick Bar Equipment & Parts"
+        },
+        {
+          "type": "p",
+          "text": "Elevate your bar program with equipment engineered for excellence. Perlick delivers world-class undercounter refrigeration, back bar displays, and draft systems that combine high-end aesthetics with unmatched cooling power. Designed for the most demanding bartenders and the most discerning owners—browse our lineup of factory-new Perlick solutions."
+        }
+      ]
+    },
+    {
+      "id": "vendor_perlick-commercial-9f04ae4",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 2,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Top Products"
+        },
+        {
+          "type": "link",
+          "text": "Commercial Refrigeration",
+          "href": "commerce:/product-category/refrigeration-equipment/"
+        },
+        {
+          "type": "link",
+          "text": "Perlick FR48RT-BS-STK 48″ Black Glass Froster",
+          "href": "commerce:/product/new-perlick-fr48rt-bs-stk-48-glass-froster/"
+        },
+        {
+          "type": "link",
+          "text": "Perlick HC24RS-BS-STK 24″ Black Single Door Undercounter Refrigerator",
+          "href": "commerce:/product/new-perlick-hc24rs-bs-stk-24-undercounter-solid-door/"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/assets/2b9b4530a20ff1-Perlick-HC48RS-BG-STK-48-1.webp",
+            "alt": "New Perlick HC48RS-BG-STK 48-inch two-door black glass undercounter refrigerator."
+          },
+          "href": "commerce:/product/new-perlick-hc48rs-bg-stk-48-undercounter-glass-door/"
+        },
+        {
+          "type": "link",
+          "text": "Perlick HC48RS-BG-STK 48″ Black Two Glass Doors Undercounter Refrigerator",
+          "href": "commerce:/product/new-perlick-hc48rs-bg-stk-48-undercounter-glass-door/"
+        },
+        {
+          "type": "link",
+          "text": "Back Bar Refrigerators",
+          "href": "commerce:/product-category/refrigeration-equipment/back-bar-refrigerators/"
+        },
+        {
+          "type": "link",
+          "text": "Perlick SDBS108 108″ Black Sliding Door Back Bar Refrigerator",
+          "href": "commerce:/product/new-perlick-sdbs108-black-sliding-door-back-bar/"
+        }
+      ]
+    },
+    {
+      "id": "vendor_perlick-commercial-5f62dae",
+      "type": "content",
+      "isVisible": true,
+      "sortOrder": 3,
+      "items": [
+        {
+          "type": "h2",
+          "text": "Ready to Build Your Dream Kitchen?"
+        },
+        {
+          "type": "p",
+          "text": "Whether you need affordable equipment or a full food service plan, RestGro is here to guide you every step of the way. Let’s bring your restaurant or grocery store project to life."
+        },
+        {
+          "type": "link",
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ]
+}
