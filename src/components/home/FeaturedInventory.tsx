@@ -18,15 +18,16 @@ function ProductRow({furniture=false}:{furniture?:boolean}) {
       return <article key={x.href+i}>
         <div className="rg-photo">
           <Image width={258} height={300} src={src} alt={x.name}/>
-          <div className="rg-tools">
-            <button type="button" data-preview="" aria-label={"Preview "+x.name}><Icon name="search"/></button>
-            <a href={link} aria-label={"Inquire about "+x.name}><Icon name="bag"/></a>
-          </div>
+
         </div>
         <div className="rg-copy">
           <small>{x.category}</small>
           <h3><a href={link}>{x.name}</a></h3>
           <strong title="Reference price. Contact RestGro for current pricing.">{x.price}</strong>
+          <div className="rg-tools">
+            <button type="button" data-preview="" aria-label={"Preview "+x.name}><Icon name="search"/> Quick view</button>
+            <a href={link} aria-label={"Inquire about "+x.name}><Icon name="bag"/></a>
+          </div>
         </div>
         <dialog aria-label={x.name}><form method="dialog"><button aria-label="Close preview">×</button></form>
           {src!==x.fallback && <Image src={src} width={460} height={380} alt={x.name}/>}

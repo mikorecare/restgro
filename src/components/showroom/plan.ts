@@ -44,7 +44,7 @@ export const stops = [
   },
 ];
 export const welcome =
-  "Welcome to RestGro! We’re Matt and Coolio. Let’s take a look around.";
+  "Welcome to RestGro! I’m Matt.";
 export const shopPath = "/shop/",
   servicePath = "/services/";
 export const products = [
@@ -84,6 +84,7 @@ export const services = [
 ].map((s, id) => ({
   ...s,
   id,
+  pinLabel: ["Phone consult", "Kitchen plans", "Get a quote", "Site survey", "Delivery"][id],
   description: [
     "Speak with a RestGro specialist about your food service project and equipment needs.",
     "Explore commercial kitchen layouts, AutoCAD drawings and construction documentation for your project.",

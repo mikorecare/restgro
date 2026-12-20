@@ -481,109 +481,121 @@
   height: auto;
   max-height: 86px;
 }
+/* Featured inventory: contained photography and branded card surfaces. */
 .rg-site .rg-stock {
-  background: linear-gradient(white, var(--blue) 50%, white);
-  padding: 105px 0 44px;
+  background: linear-gradient(180deg, var(--background), color-mix(in srgb, var(--blue) 9%, var(--background)) 50%, var(--background));
+  padding: 80px 0 44px;
 }
 .rg-rowhead {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 16px;
-  margin-bottom: 60px;
+  margin-bottom: 30px;
   text-align: left;
-  padding-right: 6px;
 }
 .rg-rowhead .rg-btn {
   min-height: 48px;
-  border-radius: 3px;
+  border-radius: 10px;
   flex: none;
 }
-.rg-rowhead svg {
-  stroke-width: 3;
-}
-.rg-row + .rg-row {
-  margin-top: 150px;
-}
-.rg-row + .rg-row h2 span {
-  color: white;
-}
+.rg-row + .rg-row { margin-top: 72px; }
+.rg-stock .rg-rowhead h2 span { color: var(--link); }
 .rg-products {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 30px;
+  gap: 20px;
   text-align: left;
-  font:
-    400 18px/1.2 Arial,
-    sans-serif;
+  padding: 5px 3px 18px;
 }
 .rg-products article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
   background: var(--surface);
-  border-radius: 10px;
-  overflow: hidden;
-  border: 1px solid #0001;
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, var(--blue) 17%, var(--surface-tertiary));
+  box-shadow: 0 6px 18px #00000009;
+  transition: border-color .2s, box-shadow .2s;
+}
+.rg-products article:hover {
+  border-color: var(--blue);
+  box-shadow: 0 8px 22px #00aeef20;
 }
 .rg-photo {
   position: relative;
-  aspect-ratio: 258/300;
-  background: white;
+  aspect-ratio: 1 / 1.08;
+  margin: 10px 10px 0;
+  border-radius: 11px;
+  background: #f5f7fa;
+  overflow: hidden;
 }
-.rg-photo > img {
+.rg-site .rg-photo > img {
   position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-}
-.rg-tools {
-  position: absolute;
-  right: 9%;
-  top: 31%;
-  width: 25%;
-  height: 38%;
-  display: grid;
-  grid-template-rows: 1fr 1fr;
-  background: white;
-  box-shadow: 0 5px 18px #0001;
-  border-radius: 80px;
-  padding: 4% 0;
-  color: black;
-}
-.rg-tools :is(button, a) {
-  display: grid;
-  place-items: center;
-}
-.rg-tools button:hover {
-  color: var(--blue);
-}
-.rg-tools svg {
-  stroke-width: 1.5;
+  padding: 8px;
+  object-fit: contain;
+  object-position: center;
 }
 .rg-copy {
-  padding: 28px clamp(14px, 1.55vw, 30px) 45px;
-  min-height: 222px;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 16px 14px 14px;
+  min-width: 0;
 }
 .rg-copy small {
-  font-size: 14px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: var(--body);
-}
-.rg-copy small::before {
-  content: "";
-  width: 20px;
-  flex: none;
-  border-top: 2px solid #999;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+  color: var(--link);
 }
 .rg-products h3 {
-  font:
-    700 18px/1.2 Arial,
-    sans-serif;
-  margin: 14px 0 10px;
+  font: 700 16px/1.45 var(--font-open-sans, "Open Sans"), sans-serif;
+  margin: 9px 0 14px;
+  overflow-wrap: anywhere;
 }
 .rg-copy strong {
+  margin-top: auto;
   font-size: 20px;
+  line-height: 1.4;
   color: var(--orange);
+}
+.rg-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44px;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--surface-tertiary);
+}
+.rg-stock .rg-tools :is(button, a) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--surface-secondary);
+  color: var(--foreground);
+  border: 1px solid var(--surface-tertiary);
+}
+.rg-stock .rg-tools button {
+  background: var(--blue);
+  color: #082b3a;
+  border-color: var(--blue);
+}
+.rg-stock .rg-tools :is(button, a):hover { filter: brightness(.94); }
+.rg-tools svg { width: 18px; height: 18px; stroke-width: 1.7; }
+.rg-stock dialog img { object-fit: contain; }
+@media (prefers-reduced-motion: reduce) {
+  .rg-products article, .rg-stock .rg-tools :is(button, a) { transition: none; }
 }
 .rg-stock > p {
   font-size: 14px;
@@ -1007,7 +1019,7 @@
   background: var(--soft);
 }
 .dark .rg-site .rg-stock {
-  background: linear-gradient(#0d1117, #064966, #0d1117);
+  background: linear-gradient(180deg, var(--background), #102735 50%, var(--background));
 }
 .dark
   .rg-site
@@ -1471,6 +1483,10 @@
   .rg-account a:first-child {
     display: none;
   }
+}
+@media (max-width: 360px) {
+  .rg-site .rg-rail { max-width: calc(100% - 70px); }
+  .rg-site .rg-rowhead h2 { font-size: 22px; overflow-wrap: anywhere; }
 }
 @media (max-width: 430px) {
   .rg-rail button {

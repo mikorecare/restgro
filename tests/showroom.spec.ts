@@ -7,7 +7,13 @@ function monitor(page: Page) {
     if (r.status() >= 400) errors.push(r.url());
   });
   page.on("console", (e) => {
-    if (e.type() === "error") errors.push(e.text());
+    if (
+      e.type() === "error" ||
+      /hydration failed|encountered a script tag|module factory is not available/i.test(
+        e.text(),
+      )
+    )
+      errors.push(e.text());
   });
   return errors;
 }
@@ -15,8 +21,15 @@ test("Back returns to the homepage and restores an open tour", async ({
   page,
 }) => {
   const errors = monitor(page);
+  await page.addInitScript(() => localStorage.setItem("theme", "dark"));
   await page.goto("/");
   const open = page.getByRole("button", { name: "Explore Our Showroom" });
+  await expect(open).toBeVisible();
+  await expect(open.locator("svg")).toHaveCount(1);
+  await expect(page.locator("html")).toHaveClass(/dark/);
+  await page.locator('.rg-hero a[href="/we-buy-equipment/"]').click();
+  await expect(page).toHaveURL(/we-buy-equipment/);
+  await page.goBack();
   await expect(open).toBeVisible();
   await page
     .locator("header")
@@ -27,6 +40,13 @@ test("Back returns to the homepage and restores an open tour", async ({
   await expect(page).toHaveURL(/about-us/);
   await page.goBack();
   await expect(open).toBeVisible();
+  await expect(open).toHaveClass(/walk-start/);
+  await expect(open.locator("svg")).toHaveCount(1);
+  await expect(page.locator("#showroom")).toHaveAttribute(
+    "data-motion",
+    "idle",
+  );
+  await expect(page.locator("html")).toHaveClass(/dark/);
   await open.click();
   await expect(page.locator(".walk")).toBeVisible();
   await page.locator(".walk select").selectOption("2");
@@ -39,6 +59,7 @@ test("Back returns to the homepage and restores an open tour", async ({
     await page.keyboard.press("Escape");
   await page.keyboard.press("Escape");
   await expect(page.locator(".walk")).toHaveCount(0);
+  await expect(open).toBeFocused();
   await expect(page).toHaveURL("/");
   expect(errors).toEqual([]);
 });
@@ -57,7 +78,9 @@ for (const width of [1440, 390])
     });
     await page.goto("/");
     await page.waitForLoadState("networkidle");
-    await expect(page.locator("canvas,video")).toHaveCount(0);
+    await expect(page.locator("#showroom canvas,#showroom video")).toHaveCount(
+      0,
+    );
     await expect(page.locator(".rg-hero-scene img")).toHaveJSProperty(
       "complete",
       true,
@@ -65,7 +88,18 @@ for (const width of [1440, 390])
     await page
       .locator(".rg-hero")
       .screenshot({ path: "test-results/hero-" + width + ".jpg" });
-    await page.getByText("Explore Our Showroom", { exact: true }).click();
+    await page.getByRole("button", { name: "Explore Our Showroom" }).click();
+    await expect(page.locator(".walk")).toBeVisible();
+    await expect(page.locator("#showroom")).toHaveAttribute(
+      "data-motion",
+      "idle",
+    );
+    await expect(page.locator(".walk-welcome .walk-matt")).toContainText(
+      "Welcome to RestGro",
+    );
+    await expect(page.locator(".walk-welcome .walk-coolio")).toContainText(
+      "Tap a label",
+    );
     const tour = page.locator(".walk"),
       nav = tour.locator("select");
     for (let i = 0; i < stops.length; i++) {
@@ -81,6 +115,16 @@ for (const width of [1440, 390])
       expect(await tour.evaluate((e) => e.scrollWidth)).toBeLessThanOrEqual(
         width,
       );
+      if (i === 1) {
+        await expect(tour.locator(".walk-coolio")).toContainText("Swipe");
+        await tour
+          .locator(".walk-coolio")
+          .evaluate((el) =>
+            Promise.all(el.getAnimations().map((a) => a.finished)).then(
+              () => {},
+            ),
+          );
+      }
       await page.screenshot({
         path: "test-results/" + stops[i].file + "-" + width + ".jpg",
       });
@@ -89,10 +133,7 @@ for (const width of [1440, 390])
           "data-spoken",
           /Welcome to RestGro/,
         );
-      if (i === 1)
-        await expect(tour.locator(".walk-welcome")).toContainText(
-          "Welcome to RestGro",
-        );
+
       for (const p of products.filter((p) => p.zone === i)) {
         const pin = tour.locator('.walk-pin[aria-label="' + p.label + '"]');
         if (width === 390) await pin.tap();
@@ -106,10 +147,17 @@ for (const width of [1440, 390])
         );
         await tour.getByLabel("Close product").click();
       }
-      for (const s of services.filter((s) => s.zone === i))
-        await expect(
-          tour.locator('.walk-pin[aria-label="' + s.text + '"]'),
-        ).toHaveAttribute("href", s.href);
+      for (const s of services.filter((s) => s.zone === i)) {
+        const pin = tour.locator('.walk-pin[aria-label="' + s.text + '"]');
+        await expect(pin.locator("span")).toBeVisible();
+        if (width === 390) await pin.tap();
+        else await pin.click();
+        await expect(tour.locator(".walk-destination a")).toHaveAttribute(
+          "href",
+          s.href,
+        );
+        await tour.getByLabel("Close preview").click();
+      }
       if (i === 6) break;
       if (i === 0) await tour.locator(".walk-tag").click();
       else await tour.locator(".walk-controls .walk-primary").click();
@@ -130,6 +178,7 @@ for (const width of [1440, 390])
     await expect(tour.locator("video")).toHaveCount(0);
     await tour.getByText("Exit", { exact: false }).first().click();
     await expect(tour).toHaveCount(0);
+    await expect(page.locator(".walk-start")).toBeFocused();
     expect(errors).toEqual([]);
     await page.close();
   });

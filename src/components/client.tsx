@@ -1,20 +1,50 @@
 "use client";
-import { ThemeProvider, useTheme } from "next-themes";
-import { useState } from "react";
-export function ThemeToggle() {
-  const { theme, setTheme } = useTheme();
+import { useLayoutEffect, useState } from "react";
+
+// Apply the preference after hydration, outside the route tree. Keep the
+// existing "theme" key and cross-tab updates, including on a bfcache restore.
+function applyTheme(dark: boolean) {
+  const root = document.documentElement;
+  root.classList.toggle("dark", dark);
+  root.classList.toggle("light", !dark);
+}
+
+export function ThemePreference() {
+  useLayoutEffect(() => {
+    function restore() {
+      try {
+        applyTheme(localStorage.getItem("theme") === "dark");
+      } catch {
+        /* Storage can be unavailable in private browsing. */
+      }
+    }
+    function sync(event: StorageEvent) {
+      if (event.key === "theme" || event.key === null) restore();
+    }
+    restore();
+    window.addEventListener("storage", sync);
+    window.addEventListener("pageshow", restore);
+    return () => {
+      window.removeEventListener("storage", sync);
+      window.removeEventListener("pageshow", restore);
+    };
+  }, []);
+  if (process.env.NEXT_PUBLIC_THEME_SWITCH !== "true") return null;
   return (
-    <button onClick={() => setTheme(theme === "dark" ? "light" : "dark")}>
+    <button
+      type="button"
+      onClick={() => {
+        const dark = !document.documentElement.classList.contains("dark");
+        applyTheme(dark);
+        try {
+          localStorage.setItem("theme", dark ? "dark" : "light");
+        } catch {
+          /* Keep the preference for this page. */
+        }
+      }}
+    >
       Toggle theme
     </button>
-  );
-}
-export function Themes({ children }: { children: React.ReactNode }) {
-  return (
-    <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
-      {children}
-      {process.env.NEXT_PUBLIC_THEME_SWITCH === "true" && <ThemeToggle />}
-    </ThemeProvider>
   );
 }
 export function ContactForm({

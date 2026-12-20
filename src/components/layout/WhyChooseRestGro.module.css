@@ -1,0 +1,7 @@
+/* The DOM follows RESTGRO. Retain the original desktop two-column layout. */
+@media (min-width: 761px) {
+  .values {
+    grid-auto-flow: column;
+    grid-template-rows: repeat(4, auto);
+  }
+}

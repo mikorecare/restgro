@@ -7,7 +7,7 @@ import {
 } from "react";
 import Image from "next/image";
 import { Directory, Product, Destination, type DestinationInfo } from "./Directory";
-import { stops, photo, products, services, shopPath } from "./plan";
+import { stops, photo, products, services, shopPath, welcome } from "./plan";
 
 type Props = {
   zone: number;
@@ -202,6 +202,7 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
   }
   return (
     <section
+      data-stop={current.file}
       ref={ref}
       hidden={!visible}
       tabIndex={-1}
@@ -333,7 +334,7 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
                     aria-label={s.text}
                     style={{ left: s.x + "%", top: s.y + "%" }}
                   >
-                    <span>{s.text}</span>
+                    <span>{s.pinLabel}</span>
                   </button>
                 ))}
               {zone === 6 && (
@@ -365,6 +366,12 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
           </button>
         </div>
       </div>
+      {zone < 2 && !clip && (
+        <div className="walk-welcome" key={zone}>
+          <p className="walk-matt"><strong>Matt</strong>{zone===0?welcome:"Let’s find the right gear for your kitchen!"}</p>
+          <p className="walk-coolio"><strong>Coolio</strong>{zone===0?"I’m Coolio! Tap a label to explore.":"Swipe or use the arrows to change rooms."}</p>
+        </div>
+      )}
       <div className="walk-dock">
         <div className="walk-route">
           <div aria-live="polite">
@@ -395,7 +402,7 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
                 ? clip.ended
                   ? "Arriving…"
                   : "Skip transition"
-                : current.action}{" "}
+                : zone < 2 ? "Next stop" : current.action}{" "}
               →
             </button>
           </div>

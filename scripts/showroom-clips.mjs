@@ -50,12 +50,21 @@ function done(proc) {
   });
 }
 
-async function journey(i) {
+async function journey(i, returning = false) {
+  const conversation = i === 0 && !returning;
   const from = names[i],
     to = names[(i + 1) % names.length];
   const base = from + "-to-" + to;
   console.log("Rendering", base);
-  const frames = proof ? 9 : i === 0 ? 144 : 108;
+  const frames = proof
+    ? conversation
+      ? 21
+      : 9
+    : conversation
+      ? 180
+      : i === 0
+        ? 144
+        : 108;
   const width = proof ? 480 : 1600;
   const parameters = [
     texture(from),
@@ -66,6 +75,7 @@ async function journey(i) {
     0,
     frames - 1,
   ].map(String);
+  if (conversation) parameters.push(texture("background"));
   if (proof) {
     const pixels = execFileSync(binary, parameters, { maxBuffer: 16000000 });
     const height = (width * 9) / 16;
@@ -101,6 +111,31 @@ async function journey(i) {
       (back ? to + "-to-" + from : base) + (small ? "-960" : "") + ".mp4",
     ),
   ];
+  // The return journey has its own neutral take. Never reverse the dialogue.
+  const directions = i === 0 ? [returning] : [false, true];
+  const streams = directions.flatMap((back) =>
+    [false, true].map((small) => ({ back, small })),
+  );
+  const graph = [
+    "[0:v]split=" +
+      streams.length +
+      streams.map((_, n) => "[src" + n + "]").join(""),
+    ...streams.map(({ back, small }, n) => {
+      const size = small ? "960:540:flags=lanczos" : "1600:900";
+      const target = (small ? "mobile" : "desktop") + (back ? "Back" : "");
+      return (
+        "[src" +
+        n +
+        "]scale=" +
+        size +
+        ":out_color_matrix=bt709,format=yuv420p," +
+        (back ? "reverse," : "") +
+        "tpad=stop_mode=clone:stop=12[" +
+        target +
+        "]"
+      );
+    }),
+  ].join(";");
   const encoder = spawn(
     ffmpeg,
     [
@@ -110,11 +145,8 @@ async function journey(i) {
       "-y",
       ...raw,
       "-filter_complex",
-      "[0:v]split=2[d][m];[d]scale=1600:900:out_color_matrix=bt709,format=yuv420p,split=2[dd][dr];[m]scale=960:540:flags=lanczos:out_color_matrix=bt709,format=yuv420p,split=2[mm][mr];[dd]tpad=stop_mode=clone:stop=12[desktop];[dr]reverse,tpad=stop_mode=clone:stop=12[desktopBack];[mm]tpad=stop_mode=clone:stop=12[mobile];[mr]reverse,tpad=stop_mode=clone:stop=12[mobileBack]",
-      ...output(false),
-      ...output(true),
-      ...output(false, true),
-      ...output(true, true),
+      graph,
+      ...streams.flatMap(({ back, small }) => output(small, back)),
     ],
     { stdio: ["pipe", "ignore", "inherit"] },
   );
@@ -139,8 +171,12 @@ try {
     ],
     { stdio: "inherit" },
   );
-  for (const name of names) {
-    const pixels = await sharp(join(dir, name + ".webp"))
+  for (const name of [...names, "background"]) {
+    const pixels = await sharp(
+      name === "background"
+        ? "scripts/reception-background.webp"
+        : join(dir, name + ".webp"),
+    )
       .resize(1920, 1080, { fit: "fill" })
       .removeAlpha()
       .raw()
@@ -148,7 +184,10 @@ try {
     writeFileSync(texture(name), pixels);
   }
   for (let i = 0; i < names.length; i++) {
-    if (!selected.length || selected.includes(names[i])) await journey(i);
+    if (selected.length && !selected.includes(names[i])) continue;
+    await journey(i);
+    if (i === 0 && !proof && !args.includes("--approach"))
+      await journey(i, true);
   }
 } finally {
   rmSync(scratch, { recursive: true, force: true });

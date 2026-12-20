@@ -1,5 +1,6 @@
 import { asset } from "@/components/layout/shared";
 import Image from "next/image";
+import { BrandCarousel } from "./BrandCarousel";
 import brands from "./brands.json";
 
 const chains = ["Baskin-Robbins","Smoothie King","Burger King","Dunkin’","El Pollo Loco","Crumbl Cookies","Qdoba"];
@@ -7,6 +8,7 @@ const chains = ["Baskin-Robbins","Smoothie King","Burger King","Dunkin’","El P
 function LogoRail({chain=false}:{chain?:boolean}) {
   const logos = chain ? chains.map((alt,i)=>({alt,src:`/restgro/chain${i}.webp`})) :
     brands.map(b=>({alt:b.alt,src:asset(b.src,b.fallback)})).filter(b=>b.src);
+  if (!chain) return <BrandCarousel logos={logos}/>;
   return <div className="rg-rail rg-wrap" data-rail="">
     <button type="button" aria-label="Previous logos">‹</button>
     <div className="rg-track">{logos.map(l=><div key={l.src}><Image src={l.src} alt={l.alt} width={200} height={155}/></div>)}</div>

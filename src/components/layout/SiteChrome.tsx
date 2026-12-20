@@ -110,7 +110,7 @@ export function Header() {
 
           <div className="rg-account">
             {site.account.slice(0, 2).map((x, i) => (
-              <a key={x.text} href={account}>
+              <a key={x.text} href={x.href}>
                 <Icon name={i ? "user" : "lock"} />
                 {x.text}
               </a>

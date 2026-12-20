@@ -1,11 +1,12 @@
 import "./globals.css";
+import "./route-motion.css";
 import "./home.css";
 import "./about.css";
 import "./legacy.css";
 import { Header, Footer, FloatingLinks } from "@/components/layout/SiteChrome";
 import { SiteControls } from "@/components/layout/SiteControls";
 import localFont from "next/font/local";
-import { Themes } from "@/components/client";
+import { ThemePreference } from "@/components/client";
 import { origin, production } from "@/config/site";
 const body = localFont({
   src: "../../node_modules/@fontsource-variable/quicksand/files/quicksand-latin-wght-normal.woff2",
@@ -23,13 +24,9 @@ export const metadata = {
   metadataBase: new URL(origin),
   robots: { index: production, follow: production },
 };
-export default function Layout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-US" suppressHydrationWarning>
+    <html lang="en-US">
       <body
         className={
           body.variable +
@@ -40,15 +37,14 @@ export default function Layout({
           " bg-background text-foreground"
         }
       >
-        <Themes>
-          <div className="rg-site">
-            <Header />
-            {children}
-            <Footer />
-            <FloatingLinks />
-            <SiteControls />
-          </div>
-        </Themes>
+        <div className="rg-site">
+          <Header />
+          {children}
+          <Footer />
+          <FloatingLinks />
+          <SiteControls />
+        </div>
+        <ThemePreference />
       </body>
     </html>
   );

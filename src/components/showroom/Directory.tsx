@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { products, services, shopPath, welcome } from "./plan";
+import { products, services, shopPath } from "./plan";
 import brands from "../home/brands.json";
 import catalog from "../products/catalog.json";
 import { useRef, useEffect } from "react";
@@ -45,8 +45,7 @@ export function Directory({
   choose: (n: number) => void;
   navigate: (info: DestinationInfo) => void;
 }) {
-  if (zone === 0) return null;
-  if (zone === 1) return <p className="walk-welcome">{welcome}</p>;
+  if (zone < 2) return null;
   return (
     <div className="walk-links">
       {products

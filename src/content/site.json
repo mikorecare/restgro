@@ -36,11 +36,11 @@
   "account": [
     {
       "text": "Sign In",
-      "href": "commerce:/my-account/"
+      "href": "/sign-in/"
     },
     {
       "text": "Create An Account",
-      "href": "commerce:/my-account/"
+      "href": "/sign-in/"
     },
     {
       "text": "My Account",

@@ -1,0 +1,394 @@
+/* The panels live inside the hero and never lock the document. */
+#showroom {
+  position: relative;
+  isolation: isolate;
+}
+#showroom:not([data-motion="idle"]) {
+  overflow: clip;
+  background: #061824;
+}
+.walk-doors {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  perspective: 145vw;
+  pointer-events: auto;
+  overflow: hidden;
+}
+.walk-door {
+  position: relative;
+  width: 50%;
+  height: 100%;
+  --swing: -98deg;
+  transform-origin: left center;
+  backface-visibility: hidden;
+  border-inline: clamp(5px, 0.75vw, 15px) solid #192b36;
+  background:
+    linear-gradient(
+      118deg,
+      transparent 8%,
+      #c5dddf26 9%,
+      #fff1 17%,
+      transparent 17.3%,
+      transparent 62%,
+      #b0eaff20 63%,
+      transparent 71%
+    ),
+    linear-gradient(90deg, #071b29b3, #083d54c9 55%, #081c29f2),
+    url("/showroom/equipment-960.webp") left center / 200% 100% no-repeat;
+  box-shadow:
+    inset -3px 0 #6dd7fe,
+    inset -6px 0 24px #00aeef4d,
+    inset 4px 0 #fff5;
+}
+.walk-door + .walk-door {
+  --swing: 98deg;
+  transform-origin: right center;
+  background-position: right center;
+  box-shadow:
+    inset 3px 0 #6dd7fe,
+    inset 6px 0 24px #00aeef4d,
+    inset -4px 0 #fff5;
+}
+.walk-door i {
+  position: absolute;
+  right: 6%;
+  top: 35%;
+  height: 30%;
+  width: clamp(8px, 1vw, 18px);
+  background: linear-gradient(
+    90deg,
+    #37434a,
+    #b8bdbb 22%,
+    #fff8e4 37%,
+    #867669 61%,
+    #473f38 84%,
+    #d5b588
+  );
+  border-radius: 4px;
+  box-shadow: -5px 6px 12px #0008;
+}
+.walk-door + .walk-door i {
+  left: 6%;
+  right: auto;
+}
+.walk-door i:before,
+.walk-door i:after {
+  content: "";
+  position: absolute;
+  left: -25%;
+  width: 150%;
+  top: 7%;
+  height: 6%;
+  border-radius: 3px;
+  background: linear-gradient(#a4aeb2, #324358 48%, #06141f);
+}
+.walk-door i:after {
+  top: auto;
+  bottom: 7%;
+}
+@keyframes rg-glass {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes rg-swing {
+  0% {
+    transform: rotateY(0);
+  }
+  78% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: rotateY(var(--swing));
+  }
+}
+@keyframes rg-approach {
+  from {
+    transform: scale(0.94);
+    opacity: 0.65;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes rg-hero-return {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-motion="cover"] .walk-doors {
+    animation: rg-glass 0.29s ease-out both;
+  }
+  [data-motion="opening"] .walk-door {
+    animation: rg-swing 0.84s cubic-bezier(0.45, 0.05, 0.14, 1) both;
+  }
+  [data-motion="opening"] .walk-stage {
+    animation: rg-approach 0.82s ease-out both;
+  }
+  [data-motion="closing"] .walk-door {
+    animation: rg-swing 0.55s cubic-bezier(0.55, 0, 0.25, 1) reverse both;
+  }
+  [data-motion="returning"] .walk-doors {
+    animation: rg-glass 0.38s ease-in-out reverse both;
+  }
+  [data-motion="returning"] .rg-hero-copy {
+    animation: rg-hero-return 0.37s ease-out both;
+  }
+  [data-motion="cover"] .rg-hero-copy {
+    animation: rg-hero-return 0.26s ease-in reverse both;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .walk-doors {
+    display: none;
+  }
+}
+
+/* Showroom actions */
+#showroom .rg-hero .walk-start,
+.walk .walk-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 2px solid #ffcf90;
+  background: var(--brand-orange);
+  color: #101c26;
+  padding: 12px 20px;
+  min-height: 50px;
+  font-size: clamp(15px, 1.14vw, 19px);
+  font-weight: 800;
+  box-shadow:
+    0 3px 0 #ac4d00,
+    0 6px 22px #0005;
+  transition:
+    background 0.18s,
+    box-shadow 0.18s;
+}
+#showroom .walk-start span,
+.walk .walk-tag:after {
+  font-size: 1.35em;
+  line-height: 1;
+}
+.walk .walk-tag:after {
+  content: "→";
+}
+.walk .walk-tag:before {
+  display: none;
+}
+#showroom .rg-hero .walk-start:hover,
+.walk .walk-tag:hover {
+  background: #ffb353;
+  color: #101c26;
+  text-decoration: none;
+  box-shadow:
+    0 3px 0 #ac4d00,
+    0 0 0 5px #ffc98055;
+}
+.walk-pin:not(.walk-tag) span {
+  font-weight: 800;
+  background: #062335f5;
+  border: 2px solid white;
+  box-shadow: 0 4px 10px #0004;
+}
+.walk-pin:not(.walk-tag):is(:hover, :focus-visible) span {
+  color: #051723;
+  background: #ffab49;
+}
+.walk-pin:not(.walk-tag):before {
+  width: 19px;
+  height: 19px;
+  box-shadow: 0 0 0 6px #001829b0;
+}
+.walk-pin:is(:hover, :focus-visible) {
+  z-index: 2;
+}
+.walk .walk-explore a {
+  border-color: #0075a3;
+  color: #005476;
+  font-weight: 800;
+}
+.walk .walk-explore a:hover {
+  background: #d6f3ff;
+}
+.walk-toolbar :is(button, select) {
+  border: 2px solid #ffffffcf;
+  font-weight: 800;
+}
+
+.rg-site .walk-welcome {
+  position: absolute;
+  inset: 0 0 auto;
+  margin: 0;
+  pointer-events: none;
+  height: clamp(36vw, calc(100svh - 272px), 56.25vw);
+}
+.walk-welcome p {
+  text-wrap: balance;
+  width: clamp(170px, 18vw, 286px);
+  position: absolute;
+  top: 26%;
+  padding: 1.05em 1.05em 0.85em;
+  background: white;
+  color: #071b2a;
+  border: 3px solid #062337;
+  border-radius: 1.3em;
+  box-shadow:
+    0 5px 0 #062337,
+    0 10px 22px #0004;
+  font-size: clamp(14px, 1.22vw, 22px);
+  font-weight: 750;
+  line-height: 1.28;
+}
+.walk-welcome strong {
+  position: absolute;
+  top: -1.25em;
+  left: 1.2em;
+  border: 2px solid #062337;
+  padding: 0.25em 0.9em;
+  border-radius: 100px;
+  font:
+    800 0.84em/1.15 var(--font-quicksand),
+    sans-serif;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: var(--brand-orange);
+}
+.walk-welcome .walk-coolio strong {
+  background: var(--brand-blue);
+}
+.walk-matt {
+  right: 62%;
+  rotate: -2deg;
+}
+.walk-coolio {
+  left: 65%;
+  rotate: 2deg;
+}
+.walk-welcome p:after {
+  content: "";
+  position: absolute;
+  bottom: 12%;
+  right: -1.3em;
+  width: 1.7em;
+  height: 1em;
+  background: white;
+  clip-path: polygon(0 0, 100% 100%, 0 78%);
+}
+.walk-welcome .walk-coolio:after {
+  right: auto;
+  left: -1.3em;
+  transform: scaleX(-1);
+}
+[data-stop="reception"] .walk-matt {
+  right: 77%;
+}
+[data-stop="reception"] .walk-coolio {
+  left: 76%;
+}
+[data-stop="reception"] .walk-welcome p {
+  top: 39%;
+}
+@keyframes rg-say {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes rg-beacon {
+  50% {
+    box-shadow:
+      0 0 0 8px #ffac3e9c,
+      0 0 0 15px #ffac3e44;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .walk-welcome p {
+    animation: rg-say 0.38s cubic-bezier(0.2, 0.85, 0.3, 1.24) 0.1s backwards;
+  }
+  .walk-welcome .walk-coolio {
+    animation-delay: 0.38s;
+  }
+  [data-motion="opening"] .walk-welcome .walk-matt {
+    animation-delay: 0.58s;
+  }
+  [data-motion="opening"] .walk-welcome .walk-coolio {
+    animation-delay: 0.78s;
+  }
+  .walk-pin:not(.walk-tag):before {
+    animation: rg-beacon 1.9s ease-in-out 2;
+  }
+}
+@media (max-width: 760px) {
+  #showroom .rg-hero .walk-start {
+    width: 100%;
+    font-size: 17px;
+  }
+  .walk .walk-tag {
+    font-size: 14px;
+    padding: 9px 14px;
+    min-height: 44px;
+    top: 84%;
+  }
+  .rg-site .walk-welcome {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    height: auto;
+    padding: 20px 4vw 4px;
+    background: var(--paper);
+  }
+  .rg-site .walk-welcome p {
+    position: relative;
+    inset: auto;
+    width: auto;
+    rotate: 0deg;
+    font-size: clamp(13px, 3.5vw, 16px);
+    padding: 1em 0.74em 0.7em;
+    border-width: 2px;
+    box-shadow: 0 3px #062337;
+  }
+  .walk-welcome p:after,
+  .walk-welcome .walk-coolio:after {
+    left: 75%;
+    top: -0.95em;
+    bottom: auto;
+    clip-path: polygon(0 100%, 80% 0, 65% 100%);
+    background: #062337;
+  }
+  .walk-welcome .walk-coolio:after {
+    left: 12%;
+  }
+  .walk-welcome .walk-coolio strong {
+    left: auto;
+    right: 0.8em;
+  }
+  [data-stop="used"] .walk-pin:nth-of-type(even) span,
+  [data-stop="studio"] .walk-pin:nth-of-type(2) span {
+    top: calc(50% + 18px);
+    bottom: auto;
+  }
+  .walk-pin:not(.walk-tag) span {
+    bottom: calc(50% + 16px);
+    font-size: 11px;
+    line-height: 1.1;
+    max-width: 24vw;
+    overflow-wrap: anywhere;
+    border-width: 1px;
+    padding: 4px 5px;
+  }
+}

@@ -5,6 +5,7 @@
 #include <cstdio>
 #include <cstdlib>
 #include <vector>
+#include <memory>
 #ifdef _WIN32
 #include <fcntl.h>
 #include <io.h>
@@ -66,7 +67,7 @@ float depth(int stop,float u,float v) {
     // plane in clear space, or along an actual corner in the source view.
     switch(stop) {
         case 0: // return to the entrance
-            d=3.46f+.72f*rect(u,275,684,161);
+            d=3.46f+.30f*rect(u,270,693,110);
             break;
         case 1: { // counter and reception, backed by shelving
             d=3.44f+.33f*smooth(782,918,u);
@@ -241,14 +242,14 @@ struct Frame {
         room((from+1)%7,TURN*.5f,cam,b);
         divider(cam,a,b,arch,from);
     }
-    // A straight 7.8 m approach from the threshold to the counter.
+    // A straight 5.6 m approach from the threshold to the counter.
     // The entry and reception cameras share the same desk surface. The close
     // survey supplies the higher frequency detail on it as the camera advances.
     void entrance(const Texture& a,const Texture& b,float progress) {
         float t=smooth(0,1,progress);
         float arch=sin(PI*t),phase=PI*progress*8;
-        float z=7.78f*t, ex=.03614f*t+arch*(.015f*sin(phase)+.11f*cos(PI*t));
-        float ey=-.14458f*t+arch*(.012f*sin(phase*2)-.015f);
+        float z=5.60f*t, ex=.0482f*t+arch*(.015f*sin(phase)+.11f*cos(PI*t));
+        float ey=-.128f*t+arch*(.012f*sin(phase*2)-.015f);
         float yaw=-.014f*arch*cos(PI*t);
         float pitch=.004f*arch*sin(phase);
         for(int y=0;y<h;y++){
@@ -259,9 +260,9 @@ struct Frame {
                 float rx=(u-480)/F+yaw;
                 // Intersections with glass entrance, display aisles and polished slab.
                 float d=10.f;
-                if(ry>.0001f)d=min(d,z+(1.08f-ey)/ry);
-                if(ry<-.0001f)d=min(d,z+(-1.44f-ey)/ry);
-                if(abs(rx)>.0001f)d=min(d,z+(copysignf(1.65f,rx)-ex)/rx);
+                if(ry>.0001f)d=min(d,z+(2.12f-ey)/ry);
+                if(ry<-.0001f)d=min(d,z+(-2.06f-ey)/ry);
+                if(abs(rx)>.0001f)d=min(d,z+(copysignf(2.68f,rx)-ex)/rx);
                 float px=ex+rx*(d-z),py=ey+ry*(d-z);
                 float au=480+F*px/d,av=270+F*py/d;
                 float door=480+F*(ex+rx*(3.78f-z))/3.78f;
@@ -273,29 +274,29 @@ struct Frame {
                 // The approach camera and the close-up have slightly different
                 // vertical fields of view. Calibrate to the countertop and eye line.
                 float reach=10-z;
-                float deskX=ex-.03614f+rx*reach;
-                float deskY=ey+.14458f+ry*reach;
-                float uDesk=480+F*deskX/2.22f;
-                float vDesk=270+F*deskY/mix(2.49f,2.22f,t);
+                float deskX=ex-.0482f+rx*reach;
+                float deskY=ey+.128f+ry*reach;
+                float uDesk=480+F*deskX/4.40f;
+                float vDesk=270+F*deskY/mix(4.03f,4.40f,t);
                 // The pair of trees flank the desk on the next plane, and
                 // the overhead track recedes above the heads of the hosts.
                 float rear=smooth(287,524,abs(uDesk-480));
                 float ceiling=smooth(51,-65,vDesk);
                 float back=.68f*rear+.75f*ceiling;
                 float backX=.68f*rear;
-                float bu=480+F*(deskX+rx*backX)/(2.22f+backX);
-                float bv=270+F*(deskY+ry*back)/(mix(2.49f,2.22f,t)+back);
+                float bu=480+F*(deskX+rx*backX)/(4.40f+backX);
+                float bv=270+F*(deskY+ry*back)/(mix(4.03f,4.40f,t)+back);
                 float side=min(bu,960-bu);
                 float width=max(.01f,91.f*(1-smooth(.94f,1,t)));
                 float top=smooth(0,width*.34f,bv);
-                float detail=smooth(.003f,.14f,t)*top*smooth(0,width*.87f,side);
+                float detail=smooth(.025f,.115f,t)*top*smooth(0,width*.87f,side);
                 if(detail>0 && bv<540) {
                     float front=smooth(388,398,vDesk);
-                    float trim=smooth(389,393,au);
+                    float trim=smooth(285,295,au);
                     float boundary=mix(trim,1.f,smooth(.90f,1,t));
                     detail*=mix(1.f,boundary,front);
                     // Round the desk return into the veneer of the wide view.
-                    detail*=mix(1.f,smooth(584,575,au),front*(1-smooth(.88f,1,t)));
+                    detail*=mix(1.f,smooth(682,659,au),front*(1-smooth(.88f,1,t)));
                     detail*=smooth(540,540-width*.86f,bv);
                     col=mix(col,b.at(bu,bv),detail);
                 }
@@ -304,12 +305,14 @@ struct Frame {
         }
     }
 };
+#include "reception-motion.h"
 int main(int argc,char**argv){
-    if(argc!=8)return 1;
+    if(argc!=8 && argc!=9)return 1;
 #ifdef _WIN32
     _setmode(1,_O_BINARY);
 #endif
     Texture a(argv[1]),b(argv[2]);
+    auto background=argc==9 ? make_unique<Texture>(argv[8]) : nullptr;
     int from=atoi(argv[3]),width=atoi(argv[4]),n=atoi(argv[5]),begin=atoi(argv[6]),last=atoi(argv[7]);
     for(int index=begin;index<=last;index++){
         Frame frame(width);
@@ -318,7 +321,11 @@ int main(int argc,char**argv){
             if(from==0)out.entrance(a,b,time);
             else out.gallery(from,a,b,time);
         };
-        expose(frame,t);
+        if(from==0 && background && t>.15f && t<.88f) {
+            Texture staged=b;
+            reception::perform(staged,b,*background,t);
+            frame.entrance(a,staged,t);
+        } else expose(frame,t);
         // Sample the camera through a short shutter interval so thin
         // highlights don't strobe as the near rail crosses the frame.
         if(width>960 && index>0 && index<n-1 && from!=0) {

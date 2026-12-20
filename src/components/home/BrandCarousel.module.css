@@ -1,0 +1,7 @@
+.root { width:100%; }
+.pager { display:flex; justify-content:center; align-items:center; gap:8px; margin: 12px auto 0; flex-wrap:wrap; }
+.pager button { width:24px; height:24px; padding:0; border:0; background:transparent; cursor:pointer; display:grid; place-items:center; }
+.pager button:not(.pause)::after { content:""; width:8px; height:8px; border-radius:50%; background:#b8dce6; transition:background .2s,transform .2s; }
+.pager button[aria-current=true]::after { background:#00acdC; transform:scale(1.35); }
+.pager button:focus-visible { outline:2px solid #00acdc; outline-offset:2px; }
+.pager .pause { color:#0088ad; font-size:14px; }
