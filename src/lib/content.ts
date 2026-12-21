@@ -1,10 +1,9 @@
 import { z } from "zod";
 import fs from "node:fs";
+import { isCatalogMediaUrl } from "@/lib/catalog-media";
 import settings from "@/content/site.json";
 const text = z.string().min(1);
-const asset = text
-  .regex(/^\/assets\/[\w.-]+$/)
-  .refine((p) => fs.existsSync("public" + p));
+const asset = text.refine((p) => isCatalogMediaUrl(p) || (/^\/assets\/[\w.-]+$/.test(p) && fs.existsSync("public" + p)));
 const image = z.object({ src: asset, alt: z.string() });
 const href = text.regex(
   /^(?:\/(?!\/)|https?:\/\/|mailto:|tel:|commerce:\/)[^\\\s]*$/,
@@ -75,7 +74,13 @@ export interface ContentProvider {
   getPages(): Promise<Page[]>;
   getSiteSettings(): Promise<Site>;
 }
-const dir = "src/content/pages/";
+const pageDirectories = [
+  "src/content/pages",
+  "src/content/data/services",
+  "src/content/data/blog",
+  "src/content/data/jobs",
+  "src/content/data/vendors"
+];
 class LocalJsonContentProvider implements ContentProvider {
   async getSiteSettings() {
     return site.parse(settings);
@@ -84,17 +89,15 @@ class LocalJsonContentProvider implements ContentProvider {
   async getPages() {
     const ids = new Set<string>();
 
-    const pages = fs
-      .readdirSync(dir)
-      .filter(
-        (f) =>
-          f.endsWith(".json") &&
-          !["home.json", "about-us.json"].includes(f),
+    const pages = pageDirectories
+      .flatMap((dir) =>
+        fs.readdirSync(dir)
+          .filter((f) => f.endsWith(".json") && f !== "about-us.json")
+          .map((f) => ({ file: dir + "/" + f, name: f })),
       )
-      .map((f) => {
-        const p = page.parse(
-          JSON.parse(fs.readFileSync(dir + f, "utf8")),
-        );
+      .sort((a, b) => a.name < b.name ? -1 : a.name > b.name ? 1 : 0)
+      .map(({ file }) => {
+        const p = page.parse(JSON.parse(fs.readFileSync(file, "utf8")));
 
         for (const id of [
           p.id,
@@ -165,8 +168,7 @@ export const getServiceBySlug = async (slug: string) =>
   (await getServices()).find((p) => p.slug === slug);
 export const getArticleBySlug = async (slug: string) =>
   (await getArticles()).find((p) => p.slug === slug);
-export const getTestimonials = async () => (await import("@/components/home/testimonials.json")).default;
-export const getBrandPartners = async () => (await import("@/components/home/brands.json")).default;
+export const getTestimonials = async () => (await import("@/content/data/testimonials.json")).default;
 export const getEquipmentCategories = async () =>
   (await getPage("/restaurant/"))?.sections.flatMap((s) =>
     s.items.filter((i) => i.type === "link"),

@@ -1,6 +1,6 @@
 import { asset } from "@/components/layout/shared";
 import Image from "next/image";
-import reviews from "./testimonials.json";
+import reviews from "@/content/data/testimonials.json";
 
 export function Testimonials() {
   return <section className="rg-reviews" aria-label="Testimonials">

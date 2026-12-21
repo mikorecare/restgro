@@ -1,5 +1,5 @@
 import { useId, type ReactNode } from "react";
-import { Icon } from "./shared";
+import { Icon } from "./icons";
 
 export function Newsletter() {
   const emailId = useId();

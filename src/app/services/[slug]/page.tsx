@@ -1,5 +1,5 @@
 import { ServicePage } from "@/components/services/ServicePage";
-import { requirePage, pageMetadata, serviceSlugs } from "@/lib/page-route";
+import { pageMetadata, serviceSlugs } from "@/lib/page-route";
 import { notFound } from "next/navigation";
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -11,5 +11,6 @@ async function pathFor({ params }: Props) {
 }
 export async function generateMetadata(props: Props) { return pageMetadata(await pathFor(props)); }
 export default async function Page(props: Props) {
-  return <ServicePage page={await requirePage(await pathFor(props))} />;
+  const path=await pathFor(props);
+  return <ServicePage slug={path.split("/")[2]} />;
 }

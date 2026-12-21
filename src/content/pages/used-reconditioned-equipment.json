@@ -6,7 +6,7 @@
   "seo": {
     "title": "Used & Reconditioned Commercial Kitchen Equipment | RestGro",
     "description": "Save on professional grade kitchen gear. Shop our certified reconditioned inventory of Vulcan, Hobart, and Vollrath equipment. Tested, cleaned, and ready for service.",
-    "image": "/assets/9a66b3b33e1655-Sunfire-36-Two-Compartment-Stainless-Steel-Scullery-Sin.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/9a66b3b33e16552db4c0b360c9395f7a367e847de343ad3d96b09bd560dda360.webp",
     "canonical": "https://restgro.com/used-reconditioned-equipment/"
   },
   "sections": [
@@ -39,7 +39,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/388c4cc2443fe5-Hoshizaki-Commercial-Soda-Dispenser-with-Integrated-Ice.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/388c4cc2443fe5d71c0f7bf238c851a7751ab20f1e66fe6693d7a5fad2682dda.webp",
             "alt": "Hoshizaki soda dispenser with ice bin full view"
           },
           "href": "commerce:/product/hoshizaki-soda-dispenser-with-ice-bin-used-reconditioned/"
@@ -57,7 +57,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ac3eea5ebe4f98-FETCO-LUXUS-Thermal-Beverage-Dispensers-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ac3eea5ebe4f98ae6c82b7023f561a9391e8b6271133b0fe01dabf1ce612aae7.webp",
             "alt": "FETCO LUXUS thermal beverage dispensers full front view pair"
           },
           "href": "commerce:/product/reconditioned-fetco-luxus-thermal-beverage-dispensers-for-sale-near-moultrie-ga/"
@@ -70,7 +70,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/66622bba89fba8-Crathco-G-Cool-Series-Double-Bowl-Refrigerated-Beverage.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/66622bba89fba83d12e38cdbf9ca448f6f8fba83f557e48992ead85bc2608ab1.webp",
             "alt": "Crathco G-Cool double bowl refrigerated beverage dispenser full view"
           },
           "href": "commerce:/product/reconditioned-crathco-g-cool-double-bowl-refrigerated-beverage-dispenser-for-sale-near-moultrie-ga/"
@@ -88,7 +88,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/2fd3322c1c8fb9-FETCO-CBS-52H-Commercial-Twin-Coffee-Brewer-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2fd3322c1c8fb96e730061ba32813651e052a69b78cacb5c94474ef2ebcd7bdd.webp",
             "alt": "FETCO CBS-52H commercial twin coffee brewer full front view"
           },
           "href": "commerce:/product/reconditioned-fetco-cbs-52h-commercial-twin-coffee-brewer-for-sale-near-moultrie-ga/"
@@ -101,7 +101,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f02129a29c0277-BUNN-Commercial-Single-Satellite-Coffee-Brewer.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f02129a29c0277e29cdc831316bbdef9b12dc0fbfc4a392ed45d855f723e1c5d.webp",
             "alt": "BUNN commercial single satellite coffee brewer full view in restaurant"
           },
           "href": "commerce:/product/reconditioned-bunn-commercial-single-satellite-coffee-brewer-for-sale-near-moultrie-ga/"
@@ -119,7 +119,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/3eea1f629606bf-12-ft.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/3eea1f629606bfc03c41349596d7d2926fbc4bd2fbbde884fb7a6ef2ddfb4f25.webp",
             "alt": "12 ft multi-well commercial soup and food warmer station full view"
           },
           "href": "commerce:/product/reconditioned-12-ft-multi-well-commercial-drop-in-soup-and-food-warmer-station/"
@@ -132,7 +132,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4c20af1e8a47b1-Countertop-Microwave-Oven.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4c20af1e8a47b1c57f300f85ccf7d832bdfdf708919cbcddaa51c9345d5b186c.webp",
             "alt": "Commercial countertop microwave oven full front view"
           },
           "href": "commerce:/product/reconditioned-countertop-microwave-oven/"
@@ -150,7 +150,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ae8a5850c80b3d-Waring-Commercial-Panini-Supremo-Sandwich-Grill-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ae8a5850c80b3d67fe73b30a29c3af4755570b79cf0dd24c710a8de3ece45243.webp",
             "alt": "Waring Commercial Panini Supremo sandwich grill full front view"
           },
           "href": "commerce:/product/reconditioned-waring-commercial-panini-supremo-sandwich-grill/"
@@ -163,7 +163,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1a9ec039ff2c43-Custom-Walk-In-Cooler-Freezer-Combo-Unit.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1a9ec039ff2c43b377153589846023d8b87734cc85900d8e93e4b4741dde9e49.webp",
             "alt": "Custom walk-in cooler/freezer combo unit full view with doors"
           },
           "href": "commerce:/product/reconditioned-custom-walk-in-cooler-freezer-combo-unit/"
@@ -181,7 +181,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/2cba2dc3cc5e0e-Wasserstrom-Stainless-Steel-2-Door-Work-Top-Cooler-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2cba2dc3cc5e0e992eea444b49fcd73ece431c299d216c3b98782cade5d4d586.webp",
             "alt": "Wasserstrom stainless steel 2-door work top cooler full view"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-stainless-2-door-work-top-cooler/"
@@ -194,7 +194,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/07af4905a6706c-72x36x30-Stainless-Steel-Prep-Table-with-Overshelf.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/07af4905a6706c3eb100d1ef63770d062c27e23d89f3d15e79b1d5e5c27b513e.webp",
             "alt": "72\" x 36\" x 30\" stainless steel prep table with overshelf full view"
           },
           "href": "commerce:/product/reconditioned-72x36x30-stainless-prep-table-overshelf/"
@@ -207,7 +207,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/6bc34ad8314178-Winston-CVap-28x36x33-Holding-Cabinet-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/6bc34ad83141784c6e5078a0bc1b457fd1db74167b66e07e73910b2b17fd1734.webp",
             "alt": "Winston CVap 28\" x 36\" x 33\" holding cabinet full view"
           },
           "href": "commerce:/product/reconditioned-winston-cvap-under-counter-holding-cabinet/"
@@ -225,7 +225,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/96b77d7105443c-CaptiveAire-11-9-x-34.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/96b77d7105443c391a7d386e88849c98128f97f26d1a54bb5bb46cfe7ee85a57.webp",
             "alt": "CaptiveAire 11'9\" x 34.5\" x 48\" stainless steel exhaust hood full view"
           },
           "href": "commerce:/product/reconditioned-captiveaire-11-9x34-5x48-stainless-exhaust-hood/"
@@ -238,7 +238,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/cc2bdb27636cc5-Beverage-Air-27-2-Drawer-Refrigerated-Sandwich-Prep-Tab.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/cc2bdb27636cc54696a20b2d83474fbd083847c58bc4ed70657bcf7e8f1e5ca2.webp",
             "alt": "Beverage-Air 27\" 2-drawer refrigerated sandwich prep table full view"
           },
           "href": "commerce:/product/reconditioned-beverage-air-sp27-12d-2-drawer-prep-table/"
@@ -251,7 +251,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/335fadb46c912e-Wells-24-Heavy-Duty-Countertop-Gas-Hot-Plate.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/335fadb46c912e16e4826885882590347341772bf849890d757058caa813f664.webp",
             "alt": "Wells 24\" heavy-duty countertop gas hot plate full view"
           },
           "href": "commerce:/product/reconditioned-wells-24-inch-countertop-gas-hot-plate/"
@@ -264,7 +264,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b99ee1e24e0339-36x34x37-Stainless-Steel-Work-Top-Station-with-Open-Sto.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b99ee1e24e033914f286d063fc9d686d81858660af09c4c049aae2b95d563d88.webp",
             "alt": "36\" x 34\" x 37\" stainless steel work top station with open storage full view"
           },
           "href": "commerce:/product/reconditioned-36x34x37-stainless-work-top-station-open-storage/"
@@ -282,7 +282,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/18381c9ad06ee7-Wasserstrom-101x36-Stainless-Steel-Refrigerated-Work-To.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/18381c9ad06ee790367da2b7d7b23314bd2806e263127b639fbb201810744a18.webp",
             "alt": "Wasserstrom 101\" x 36\" stainless steel refrigerated work top table with open storage full view"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-101x36-refrigerated-work-table-open-storage/"
@@ -295,7 +295,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/39cde98cba4250-Wasserstrom-67x33-Stainless-Steel-Refrigerated-Prep-Tab.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/39cde98cba42500bf99810c1522c0c69f55b937830014d0061d7ef6a895a122a.webp",
             "alt": "Wasserstrom 67\" x 33\" stainless steel refrigerated prep table with open storage full view"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-67x33-refrigerated-prep-table-open-storage/"
@@ -308,7 +308,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/09dafc1d422182-Wasserstrom-81x33-Stainless-Steel-Refrigerated-Prep-Tab.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/09dafc1d42218294ef4c431494353107c4277f3fafeec70fe82c9e8695e231c5.webp",
             "alt": "Wasserstrom 81\" x 33\" stainless steel refrigerated prep table full view"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-81x33-refrigerated-prep-table/"
@@ -321,7 +321,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ef09b1b42c0575-48x24-Slanted-Stainless-Steel-Wall-Mounted-Shelf.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ef09b1b42c0575a7cc683ceb82d771e0a0857f27769ce33c642ce7ec781a7ed7.webp",
             "alt": "48\" x 24\" slanted stainless steel wall-mounted shelf full view"
           },
           "href": "commerce:/product/reconditioned-48x24-slanted-stainless-wall-shelf/"
@@ -334,7 +334,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/7b4fc48b2dc18e-Glasstender-Wall-Mounted-Pass-Through-Cooler-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/7b4fc48b2dc18e8c0a44e6af64b5a9c1e05ec3ddd65ac0a5e5926dbdda411882.webp",
             "alt": "Glasstender wall-mounted pass-through cooler full view"
           },
           "href": "commerce:/product/reconditioned-glasstender-wall-mounted-pass-through-cooler/"
@@ -352,7 +352,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/16dd7c669294bc-CaptiveAire-90x30x60-Stainless-Steel-Wall-Canopy-Exhaus.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/16dd7c669294bc38c3efafefbb1d73e819e72a535391f754de075d494cc101d9.webp",
             "alt": "CaptiveAire 90\" x 30\" x 60\" stainless steel wall canopy exhaust hood full view"
           },
           "href": "commerce:/product/reconditioned-captiveaire-90x30x60-stainless-wall-exhaust-hood/"
@@ -365,7 +365,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/331748a3caeea2-Wasserstrom-32x14-Stainless-Steel-Wall-Mounted-Shelf-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/331748a3caeea25782787c3c3744ea460e228e25f9eff70bdddf1c7ee1acf78d.webp",
             "alt": "Wasserstrom 32\" x 14\" stainless steel wall-mounted shelf full view"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-32x14-stainless-wall-shelf/"
@@ -378,7 +378,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/0d778064db1383-Wasserstrom-Stainless-Steel-Sous-Vide-Warmer-Cooker.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/0d778064db13832622baa26269dd30d08164e8b2309b2e035c95e1b59899043c.webp",
             "alt": "Wasserstrom stainless steel sous vide warmer cooker full view"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-stainless-sous-vide-cooker-warmer/"
@@ -391,7 +391,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/5f0df729a03af5-Wasserstrom-Stainless-Steel-Heavy-Duty-Oven-Stand-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/5f0df729a03af51fb91014655e128cfd02664b5889be376ab588b7c69c1a1f54.webp",
             "alt": "Wasserstrom stainless steel heavy-duty oven stand full view"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-stainless-heavy-duty-oven-stand/"
@@ -404,7 +404,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/9410b19d8fcec8-Blodgett-XR8-G-Rotating-Gas-Bakery-Oven-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/9410b19d8fcec8ed16a6cf59bf2ae0a3c3f0259163498607e1126fe475d359a8.webp",
             "alt": "Blodgett XR8 Rotating Gas Bakery Oven"
           },
           "href": "commerce:/product/reconditioned-blodgett-xr8-g-rotating-gas-rack-bakery-oven/"
@@ -417,7 +417,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/7415ea22a4b3d0-CaptiveAire-42x42x30-Stainless-Steel-Type-II-Exhaust-Ho.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/7415ea22a4b3d0ba3bc178efa9230c4f83a3974603ecb8416c5d696880767dc6.webp",
             "alt": "CaptiveAire 42\" x 42\" x 30\" stainless steel Type II exhaust hood full view"
           },
           "href": "commerce:/product/reconditioned-captiveaire-42x42x30-type-ii-exhaust-hood/"
@@ -430,7 +430,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/15348562beb11a-Stainless-Steel-Dish-Prep-Counter-with-Integrated-Sink-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/15348562beb11a02b74cd520dda3e34a6938197a93684a4b03179c40312883b9.webp",
             "alt": "Stainless steel dish prep counter with integrated sink and slanted glass rack shelf full view"
           },
           "href": "commerce:/product/reconditioned-stainless-steel-dish-prep-counter-sink-slanted-shelf/"
@@ -448,7 +448,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1b78df9c89827e-90.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1b78df9c89827eabd4b016b7d05304f8996a054ea0a379b660c44fd041f177e4.webp",
             "alt": "90.5\" x 32\" stainless steel work table with integrated sink and multi-tier shelving full view"
           },
           "href": "commerce:/product/reconditioned-90-5x32-stainless-prep-table-sink-shelving/"
@@ -461,7 +461,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/03edbe6b4fc810-101x32-Custom-Beverage-Station-with-Integrated-Sink-Coo.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/03edbe6b4fc81018e801b582cb7e7b973a15b743375bedea6c18c11e7d65bb5b.webp",
             "alt": "101\" x 32\" custom beverage station with integrated sink cooler and ice bin full view"
           },
           "href": "commerce:/product/reconditioned-101x32-custom-bar-beverage-station/"
@@ -474,7 +474,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/dda6f31c57b5ac-48x30-Stainless-Steel-Storage-Cupboard-with-2-Sliding-D.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/dda6f31c57b5ace582bea6af82d8d18b43298ac76b6d5f03c07e76c56abe8e94.webp",
             "alt": "48\" x 30\" stainless steel storage cupboard with 2 sliding doors full view"
           },
           "href": "commerce:/product/reconditioned-48x30-stainless-steel-sliding-door-cupboard/"
@@ -492,7 +492,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/89dcc0a224a73b-Wasserstrom-48x14-Stainless-Steel-Wall-Mounted-Shelf-wi.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/89dcc0a224a73bdd10dab04100807009bf9114f8d83c0c5d022a5251672c4233.webp",
             "alt": "Wasserstrom 48\" x 14\" stainless steel wall-mounted shelf with integrated roll bar"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-48x14-stainless-wall-shelf-roll-bar-2/"
@@ -505,7 +505,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/35516faccd0f0d-Wasserstrom-48x14-Stainless-Steel-Wall-Mounted-Shelf.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/35516faccd0f0dbd08340128c513c5f42d764807839481d366c6373e0428e56f.webp",
             "alt": "Wasserstrom 48\" x 14\" stainless steel wall-mounted shelf full view"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-48x14-stainless-wall-shelf-roll-bar/"
@@ -518,7 +518,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/6ba70ccd19447a-Wasserstrom-36x14-Stainless-Steel-Wall-Mounted-Shelf-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/6ba70ccd19447aec26b7017e74736834a7321744abaa5b6eb9c94867bc6f6d3a.webp",
             "alt": "Wasserstrom 36\" x 14\" stainless steel wall-mounted shelf full view"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-36x14-stainless-wall-shelf/"
@@ -531,7 +531,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1ce8aee0de312e-Atosa-MSF8302GR-48-2-Door-Sandwich-Salad-Prep-Table-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1ce8aee0de312e7bcfb004205fc975cd24c2ea0eab8fd94d598c952e8e777d13.webp",
             "alt": "Professionally reconditioned Atosa MSF8302GR 48-inch 2-door sandwich prep table."
           },
           "href": "commerce:/product/reconditioned-atosa-msf8302gr-48-inch-prep-table/"
@@ -544,7 +544,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/667592ed2c56e5-Delfield-406CA-A33-Under-Counter-Refrigerator-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/667592ed2c56e5b626bd1a17caa27d50230a1d744bd1ada8bcf4e4789673cc63.webp",
             "alt": "Delfield 406CA-A33 Under Counter Refrigerator (2-Door)"
           },
           "href": "commerce:/product/reconditioned-delfield-406ca-a33-2-door-under-counter-refrigerator/"
@@ -557,7 +557,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/83ed83a87a3357-Commercial-Stainless-Steel-Expo-Hot-Food-Serving-Counte.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/83ed83a87a33574a3e461725018add13fa9b1ee82dd8b30344ecb56970aad2ea.webp",
             "alt": "Commercial Stainless Steel Expo / Hot Food Serving Counter"
           },
           "href": "commerce:/product/reconditioned-commercial-stainless-steel-expo-hot-food-serving-counter/"
@@ -570,7 +570,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/3be52c74cee168-Vulcan-VC4GD-11D150K-Double-Stacked-Gas-Convection-Oven.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/3be52c74cee168902a8d5fd8b1663a7719f87cb768b06c46f6e2c899ea294507.webp",
             "alt": "Vulcan VC4GD-11D150K double stacked gas convection oven full front view"
           },
           "href": "commerce:/product/reconditioned-vulcan-vc4gd-double-stacked-gas-oven/"
@@ -588,7 +588,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4c5aa9b11b8340-Victory-RS-2D-S7-EW-UltraSpec-58-Extra-Wide-Two-Door-Re.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4c5aa9b11b83404a5825d94945975d4281847dee1c2734255265a0dc34908372.webp",
             "alt": "Victory RS-2D-S7-EW UltraSpec 58\" extra-wide two-door reach-in refrigerator full exterior view"
           },
           "href": "commerce:/product/reconditioned-victory-extra-wide-refrigerator-pan-slides/"
@@ -606,7 +606,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b4c0ba38567cc7-Turbo-Air-TUR-28SD-N-27.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b4c0ba38567cc7b29cc9893c4c8911cc80df6a0106be02b655d02a0c281b7aad.webp",
             "alt": "Turbo Air TUR-28SD-N 27.5\" stainless steel under-counter refrigerator full exterior view"
           },
           "href": "commerce:/product/reconditioned-turbo-air-tur-28sd-n-refrigerator/"
@@ -619,7 +619,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b8bd57d3b4d6f5-True-TFM-29FL-29-White-Horizontal-Freezer-with-Flat-Gla.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b8bd57d3b4d6f5e0a814c7d47472d77a2afe11d4dc1f865cbfed2f35969cb8fc.webp",
             "alt": "True horizontal chest freezer showing colorful Ice Cream graphic on front"
           },
           "href": "commerce:/product/reconditioned-true-tfm-29fl-glass-top-freezer/"
@@ -632,7 +632,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/9c5cb1e18cada0-True-TAC-30-HC-LD-30-Black-Vertical-Open-Air-Merchandis.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/9c5cb1e18cada09c084d7c8c71964ce213aee54aa04c9efd16335b7b912d2385.webp",
             "alt": "True TAC-30-HC-LD 30\" black vertical open air merchandiser refrigerator full view"
           },
           "href": "commerce:/product/reconditioned-true-tac-30-open-air-cooler/"
@@ -650,7 +650,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/916fb7da432cb0-True-GDM-41SL-54-HC-LD-47-Black-Slim-Line-Glass-Door-Me.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/916fb7da432cb0e022bee6fb736eea35de4b4f5aeaea13329a6465b1d89101c5.webp",
             "alt": "True GDM-41SL-54-HC-LD 47\" black slim-line glass door merchandiser refrigerator full view"
           },
           "href": "commerce:/product/reconditioned-true-gdm-41sl-54-slim-merchandiser/"
@@ -663,7 +663,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/d659e0030e068c-True-TRCB-72-72-Four-Drawer-Refrigerated-Chef-Base-with.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/d659e0030e068cd489f0429aa426561d8d4549f2318345fd28be2cd2ad5a5a01.webp",
             "alt": "True TRCB-72 72\" four-drawer refrigerated chef base with reinforced top full view"
           },
           "href": "commerce:/product/reconditioned-true-trcb-72-chef-base/"
@@ -676,7 +676,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c4dfa46b37ca6f-True-TBC-65-S-B-65-Black-Vinyl-Horizontal-Bottle-Cooler.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/c4dfa46b37ca6fdb68ceec44bf0d95c4b37871389cea30c637bb74a75cc9c513.webp",
             "alt": "True TBC-65-S-B 65\" horizontal bottle cooler full view in parking lot"
           },
           "href": "commerce:/product/reconditioned-true-tbc-65-bottle-cooler/"
@@ -694,7 +694,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4925f77fe9f6ec-Imperial-28-x-28-Stainless-Steel-Commercial-Tandoor-Cla.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4925f77fe9f6ec746ee62868da7bd8ad68785c34f4f3b6e371e0fec90188ef43.webp",
             "alt": "Imperial 28\" x 28\" stainless steel commercial tandoor clay oven full view on casters"
           },
           "href": "commerce:/product/reconditioned-imperial-28x28-stainless-tandoor-clay-oven-gas/"
@@ -707,7 +707,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/728ebddda5c0d6-Sysco-Hold-n-Serve-Single-Drawer-Freestanding-Commercia.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/728ebddda5c0d6cd1ca3e74a32f7b2bc7a6afad18e34bec20baf4c3de8a10820.webp",
             "alt": "Sysco Hold ‘n Serve single drawer freestanding commercial food warmer full view"
           },
           "href": "commerce:/product/reconditioned-sysco-hold-n-serve-drawer-warmer/"
@@ -725,7 +725,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/a2b998c1e16cf4-Regency-72-Stainless-Steel-Enclosed-Base-Work-Table-wit.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/a2b998c1e16cf4e7a58b754645fddb90c7b01133611ea3a8392fb79971ebae8b.webp",
             "alt": "Regency 72\" stainless steel enclosed base work table with 4\" backsplash and 3 hinged doors full view"
           },
           "href": "commerce:/product/reconditioned-regency-72-hinged-door-enclosed-table/"
@@ -738,7 +738,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/60fc5851b1d2b7-Regency-72-Stainless-Steel-Enclosed-Work-Table-with-Sli.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/60fc5851b1d2b72e8767accd668409f9f5e43042a858f60cd8c08c00bb005032.webp",
             "alt": "Regency 72\" stainless steel enclosed work table with sliding doors and open center compartment full view"
           },
           "href": "commerce:/product/reconditioned-regency-72-enclosed-work-table/"
@@ -751,7 +751,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/54f9c39dc6decc-BK-Resources-48-Stainless-Steel-Storage-Cabinet-with-In.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/54f9c39dc6decc77e118d559165c8f30f48166d399ab8ccc699e79915c44814e.webp",
             "alt": "BK Resources 48\" stainless steel storage cabinet with integrated hand sink and waste chute full view"
           },
           "href": "commerce:/product/reconditioned-bk-resources-48-sink-waste-cabinet/"
@@ -764,7 +764,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/7fd0e1508ccd2a-Regency-144-12-ft-Three-Compartment-Stainless-Steel-Com.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/7fd0e1508ccd2a7516acaee2dad0bf11a508a4a61e6184e363c4f230f49c0106.webp",
             "alt": "Regency 144\" 12 ft three-compartment stainless steel sink with dual drainboards full view"
           },
           "href": "commerce:/product/reconditioned-regency-144-inch-3-compartment-sink/"
@@ -777,7 +777,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f443c0b1b8ef4a-Regency-3-Compartment-Stainless-Steel-Commercial-Sink-w.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f443c0b1b8ef4adc5a4a915d4176537e03e88b9949bb53adfcd3741a8c0b461c.webp",
             "alt": "Regency 3-compartment stainless steel commercial sink with Sink Point chemical dispenser full view"
           },
           "href": "commerce:/product/reconditioned-regency-3-compartment-sink-chemical-dispenser/"
@@ -790,7 +790,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/502b719f42b285-BK-Resources-72-2-Compartment-Stainless-Steel-Sink-with.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/502b719f42b2859ec68d01548c4e0503b34867be9bba06756e8441429a95b13f.webp",
             "alt": "BK Resources 72\" 2-compartment stainless steel sink with integrated hand sink full view"
           },
           "href": "commerce:/product/reconditioned-bk-resources-72-multi-bowl-sink/"
@@ -803,7 +803,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b97d8934dc7e4e-AM-Manufacturing-Scale-O-Matic-S300-Automatic-Dough-Div.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b97d8934dc7e4e523de42ae641fd1746db1d567c94f5aa1aa3fd3e2fa08f510f.webp",
             "alt": "AM Manufacturing Scale-O-Matic S300 automatic dough divider and rounder full view on casters"
           },
           "href": "commerce:/product/reconditioned-am-manufacturing-s300-dough-divider/"
@@ -821,7 +821,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/a73ab2bd0ed016-Main-Street-Equipment-48-x-30-Stainless-Steel-Work-Tabl.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/a73ab2bd0ed0163596be87d1c2ab4f6a3738ef37f979ada7ded06c40096cd497.webp",
             "alt": "Main Street Equipment 48\" x 30\" stainless steel work table with 4\" backsplash and right-side sink cutout full view"
           },
           "href": "commerce:/product/reconditioned-main-street-48x30-sink-cutout-table/"
@@ -839,7 +839,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/6a229f7a36752d-Main-Street-Equipment-60-x-30-Stainless-Steel-Work-Tabl.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/6a229f7a36752d8275338cdbd00c8878e8bf659650ff65942761f90c0845a7f4.webp",
             "alt": "Main Street Equipment 60\" x 30\" stainless steel work table with 4\" backsplash and undershelf full view"
           },
           "href": "commerce:/product/reconditioned-main-street-60x30-stainless-work-table/"
@@ -852,7 +852,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/9a66b3b33e1655-Sunfire-36-Two-Compartment-Stainless-Steel-Scullery-Sin.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/9a66b3b33e16552db4c0b360c9395f7a367e847de343ad3d96b09bd560dda360.webp",
             "alt": "Sunfire 36\" two-compartment stainless steel scullery sink full front view"
           },
           "href": "commerce:/product/reconditioned-sunfire-36-inch-two-compartment-sink/"
@@ -865,7 +865,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/df36eca67197ed-Micro-Matic-MDD23W-Pro-Line-E-Series-25-Dual-Zone-Wine-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/df36eca67197ed6ca68eea1a2d915b9aff9271a61f29d596c85827cfa4d1fce8.webp",
             "alt": "Micro Matic MDD23W Pro-Line E-Series 25\" Dual-Zone Wine Dispenser full front view"
           },
           "href": "commerce:/product/reconditioned-micro-matic-mdd23w-wine-dispenser/"
@@ -878,7 +878,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/cdf1c6708c5093-LoLo-ST-6E-6-Pan-Electric-Countertop-Boilerless-Food-St.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/cdf1c6708c5093215ef8ca397c6e5dd22d5016a31edae88593f47145380d30f1.webp",
             "alt": "LoLo ST-6E 6-Pan Electric Countertop Boilerless Food Steamer full front view"
           },
           "href": "commerce:/product/reconditioned-lolo-st-6e-boilerless-food-steamer/"
@@ -891,7 +891,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/0aead8f8d9cd30-KitchenAid-KSM50P-Professional-5-Plus-5-Quart-Bowl-Lift.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/0aead8f8d9cd3000f753f5deed6726c74d1f608e536ba92c678c4bb1b54f3069.webp",
             "alt": "KitchenAid KSM50P Professional 5 Plus 5-Quart Bowl-Lift Stand Mixer full side view in White"
           },
           "href": "commerce:/product/reconditioned-kitchenaid-professional-5-plus-white/"
@@ -904,7 +904,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c013569896223d-KitchenAid-Professional-600-Series-6-Quart-Bowl-Lift-St.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/c013569896223dab6fcfa005f0bcef372eb7faf92c6cac7439641f0a0543f0e1.webp",
             "alt": "KitchenAid Professional 600 Series 6-Quart Bowl-Lift Stand Mixer full side view in Contour Silver"
           },
           "href": "commerce:/product/reconditioned-kitchenaid-pro-600-bowl-lift-mixer/"
@@ -917,7 +917,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/35f053f7fc1c6e-Imperial-IMGA-3628-36-Countertop-Gas-Griddle-3_4-Polish.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/35f053f7fc1c6eae271a7f32c0f15097362196137666333c06317ddc122b7c99.webp",
             "alt": "Imperial IMGA-3628 36\" countertop gas griddle full front view"
           },
           "href": "commerce:/product/reconditioned-imperial-imga-3628-gas-griddle/"
@@ -930,7 +930,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/aba4ea26ade580-Imperial-IFS-40-40-lb.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/aba4ea26ade580d5bd52e2212cde811ce97284d070436d1596e8c4eba81079df.webp",
             "alt": "Professionally reconditioned Imperial IFS-40 40lb floor model propane gas fryer."
           },
           "href": "commerce:/product/reconditioned-imperial-ifs-40-propane-fryer/"
@@ -948,7 +948,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/bd924c9b8ab5a3-Imperial-IR-4-24-Gas-Restaurant-Range-4-Open-Burners-wi.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/bd924c9b8ab5a338e3a6f4f0c71e4d08018cb065377adcb8543adbd4aac853bb.webp",
             "alt": "Professionally reconditioned Imperial IR-4 24-inch gas 4-burner restaurant range."
           },
           "href": "commerce:/product/reconditioned-imperial-ir-4-24-inch-gas-range/"
@@ -961,7 +961,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/bc0aee7739bb31-Imperial-ITG-36-36-Gas-Countertop-Griddle-1-Thick-Polis.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/bc0aee7739bb31faaf9ad80b6696c0c697d487c70fb31acc96b59bf7fa93b5b0.webp",
             "alt": "Professionally reconditioned Imperial ITG-36 36-inch gas countertop griddle with 1-inch thick plate."
           },
           "href": "commerce:/product/reconditioned-imperial-itg-36-gas-countertop-griddle/"
@@ -979,7 +979,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ae781ae66ce095-Hoshizaki-CRMR27-12M-D-27-Steelheart-Series-2-Drawer-Un.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ae781ae66ce0950686a82ae3690591e1cbf507fa55b6027169f2cbe0db140c93.webp",
             "alt": "Professionally reconditioned Hoshizaki CRMR27-12M-D 27-inch 2-drawer undercounter refrigerator."
           },
           "href": "commerce:/product/reconditioned-hoshizaki-crmr27-12m-d-drawer-refrigerator/"
@@ -992,7 +992,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4f85a7e4322a5e-Hoshizaki-PTR1SSB-01-10-Steelheart-Series-27-Single-Sec.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4f85a7e4322a5e38ce17fb51339115bbf5d8999741f0d385e591985a24a29de7.webp",
             "alt": "Professionally reconditioned Hoshizaki PTR1SSB-01-10 27-inch pass-thru refrigerator."
           },
           "href": "commerce:/product/hoshizaki-ptr1ssb-01-10-pass-thru-refrigerator/"
@@ -1005,7 +1005,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/9fc9708483545a-Hatco-HDW-1-Single-Built-In-Drawer-Warmer-Stainless-Ste.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/9fc9708483545a036934212e75fc476f1ae264d3c53448981e1fda497179046a.webp",
             "alt": "Professionally reconditioned Hatco HDW-1 single built-in drawer warmer with polished stainless steel finish."
           },
           "href": "commerce:/product/hatco-hdw-1-single-built-in-drawer-warmer/"
@@ -1018,7 +1018,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/259f11901e70c6-BK-Resources-Stainless-Steel-Wall-Mount-Hand-Sink-with-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/259f11901e70c6279283f966001ecb09b918554198a8e82e6f62bc8be5a2da28.webp",
             "alt": "Professionally reconditioned BK Resources wall-mount hand sink with dual side splashes."
           },
           "href": "commerce:/product/reconditioned-bk-resources-hand-sink-side-splashes/"
@@ -1031,7 +1031,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b0d6799b83a903-Groen-DHT-1-40-40-Gallon-Self-Contained-Gas-Tilting-Ste.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b0d6799b83a9032184d95eccc3ad3de6b49ddb96592ee5a552ccef0f6719e1c9.webp",
             "alt": "Professionally reconditioned Groen DHT/1-40 40-gallon gas tilting kettle."
           },
           "href": "commerce:/product/reconditioned-groen-40-gallon-gas-tilting-kettle/"
@@ -1044,7 +1044,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b3c1b7376ce900-Garland-Starfire-Series-36-Gas-6-Burner-Countertop-Rang.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b3c1b7376ce90087e31fe963465141c906e88f1c5506fd772add7af883641ba4.webp",
             "alt": "Professionally reconditioned Garland Starfire Series 36-inch gas 6-burner countertop range."
           },
           "href": "commerce:/product/reconditioned-garland-starfire-36-inch-6-burner-range/"
@@ -1057,7 +1057,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4bc559d95f0f84-Commercial-36-Gas-Range-with-Full-Griddle-Top-and-Stand.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4bc559d95f0f8401e5c0e9bb4af0f3727d7823e84776d3ae614acc666aab8745.webp",
             "alt": "Professionally reconditioned 36-inch commercial gas range with full griddle top."
           },
           "href": "commerce:/product/reconditioned-36-gas-range-full-griddle-oven-base/"
@@ -1070,7 +1070,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/fc62dec99704a9-15-Foot-Custom-Stainless-Steel-Beverage-Food-Prep-Stati.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/fc62dec99704a983646b7700bc5f6a8e97993a89a8df273779c30381e4b61768.webp",
             "alt": "Professionally reconditioned 15-foot custom stainless steel beverage and food prep station."
           },
           "href": "commerce:/product/reconditioned-15-foot-custom-stainless-beverage-prep-station/"
@@ -1083,7 +1083,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/46cb35c76b4f5a-CMA-Dishmachines-Energy-Mizer-Model-B-Double-Rack-Low-T.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/46cb35c76b4f5a88488f161b99f7a1b5af6e21999c087c07826366d7fad861e9.webp",
             "alt": "Professionally reconditioned CMA Energy Mizer Model B double rack low-temp dishwasher."
           },
           "href": "commerce:/product/reconditioned-cma-energy-mizer-model-b-double-rack-dishwasher/"
@@ -1101,7 +1101,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/2d2f84a0a913a6-Commercial-72-Stainless-Steel-Soiled-Dishtable-Right-to.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2d2f84a0a913a68a6af14294cd60f94eed1ae0654ec577880ccb119f5c7243a3.webp",
             "alt": "Professionally reconditioned 72-inch stainless steel soiled dishtable with right-to-left flow."
           },
           "href": "commerce:/product/reconditioned-72-inch-soiled-dishtable-right-to-left/"
@@ -1114,7 +1114,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1052f0b83ae2a4-Delfield-D4032N-32-Two-Drawer-Undercounter-Refrigerator.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1052f0b83ae2a47f631de1b1ee5e0b08345ad6575edc12dcef0e63b8189b41cd.webp",
             "alt": "Professionally reconditioned Delfield D4032N 32-inch two-drawer undercounter refrigerator."
           },
           "href": "commerce:/product/reconditioned-delfield-d4032n-two-drawer-undercounter-refrigerator/"
@@ -1127,7 +1127,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c5837471c3eeca-Delfield-4048-12-48-Two-Door-Sandwich-Salad-Prep-Table-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/c5837471c3eeca4461acdc04799f4bf834ad4b663465a85b484694701f97f10b.webp",
             "alt": "Professionally reconditioned Delfield 4048-12 48-inch two-door sandwich prep table."
           },
           "href": "commerce:/product/reconditioned-delfield-4048-12-two-door-sandwich-prep-table/"
@@ -1140,7 +1140,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/04333e5f2c6f34-Dean-SR42GN-Super-Runner-Series-43-lb.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/04333e5f2c6f34decf6faa0de30fa9f55151953428691633628d456e671c23ef.webp",
             "alt": "Professionally reconditioned Dean SR42GN Super Runner 43 lb. natural gas floor fryer."
           },
           "href": "commerce:/product/reconditioned-dean-sr42gn-super-runner-natural-gas-fryer-43lb/"
@@ -1153,7 +1153,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b49ddc43a78d6a-International-Carbonic-Premier-2000-Remote-Chiller-Pre-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b49ddc43a78d6abcfed4e59626875abbd10345637866222f060d8e2c2c520cf3.webp",
             "alt": "Professionally reconditioned International Carbonic CUBE-PRE remote water chiller pre-cooler."
           },
           "href": "commerce:/product/reconditioned-international-carbonic-cube-pre-remote-chiller/"
@@ -1171,7 +1171,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/72a1e946082d23-CaptiveAire-DCV-1111-Demand-Control-Ventilation-VFD-Con.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/72a1e946082d23dd19a2782ca64428c8f8cd091083f9025a6400c8474090441f.webp",
             "alt": "Professionally reconditioned CaptiveAire DCV-1111 demand control ventilation panel."
           },
           "href": "commerce:/product/reconditioned-captiveaire-dcv-1111-vfd-ventilation-control-panel/"
@@ -1184,7 +1184,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/742c586612d560-Beverage-Air-DW49-B-50-Black-Horizontal-Deep-Well-Bottl.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/742c586612d5609e87fc880dd74635fffaa87cc39b396d821e7194cedd7dcc94.webp",
             "alt": "Professionally reconditioned Beverage-Air DW49-B 50-inch black horizontal bottle cooler."
           },
           "href": "commerce:/product/reconditioned-beverage-air-dw49-b-50-bottle-cooler/"
@@ -1197,7 +1197,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/a46787073cea35-Krowne-KR21-43R-Royal-Series-48-Underbar-3-Compartment-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/a46787073cea350f53cf9a59ab8cc5f793795b3e76eff19b2e04a4346ff4077a.webp",
             "alt": "Professionally reconditioned Krowne KR21-43R Royal Series 48-inch underbar 3-compartment sink."
           },
           "href": "commerce:/product/reconditioned-krowne-kr21-43r-royal-underbar-sink/"
@@ -1210,7 +1210,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4c558874ad15f5-Adcraft-RDFW-1200NP-Qualite-Full-Size-Countertop-Electr.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4c558874ad15f571664d815fcbfca45aba3f0e6ecf9d94994e3cfcc75841bb21.webp",
             "alt": "Professionally reconditioned Adcraft RDFW-1200NP Qualité full-size countertop food warmer."
           },
           "href": "commerce:/product/reconditioned-adcraft-rdfw-1200np-full-size-food-warmer/"
@@ -1223,7 +1223,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f5fd3ef4af5392-Walk-in-Combo-Cooler-Freezer-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f5fd3ef4af53925b4218326176cf03c8728d85b626cc458b05d844be184ab158.webp",
             "alt": "ICS combo walk-in cooler freezer exterior full view"
           },
           "href": "commerce:/product/reconditioned-ics-idt927-walk-in-combo-cooler-freezer/"
@@ -1236,7 +1236,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ef8a37f2fb278a-Commercial-Stainless-Steel-3-Compartment-Sink-with-Dual.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ef8a37f2fb278a63fae97f1bca4687d6d95e0e9b46a1d21a77b77073152153e6.webp",
             "alt": "90\" 3-compartment sink with dual drainboards full view"
           },
           "href": "commerce:/product/90-3-compartment-sink-with-dual-drainboards-used-reconditioned/"
@@ -1249,7 +1249,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b94deb65c5f2fc-Multi-Well-Refrigerated-Buffet-Service-Counter-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b94deb65c5f2fc4d23e26b1ae5367653adae0cab3942be1bea3bfe84cd8860f1.webp",
             "alt": "Multi-well refrigerated buffet service counter full view"
           },
           "href": "commerce:/product/multi-well-refrigerated-buffet-counter-for-sale/"
@@ -1267,7 +1267,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/7afafc4b64d74d-Advance-Tabco-Wall-Mounted-Stainless-Steel-Hand-Sink-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/7afafc4b64d74db6b992a3fe79601e25d2dbc072c6834af6028471bd08be6ad1.webp",
             "alt": "Advance Tabco wall-mounted hand sink full view"
           },
           "href": "commerce:/product/advance-tabco-wall-mount-hand-sink-used-reconditioned/"
@@ -1280,7 +1280,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/8f4b7f57735f44-60x30-Mobile-Stainless-Work-Table-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/8f4b7f57735f444a2c3a20f15c89ce86d7700a65257a3ad1babc4e726cd344ef.webp",
             "alt": "60x30 mobile stainless work table full view"
           },
           "href": "commerce:/product/60x30-mobile-stainless-work-table-used-reconditioned/"
@@ -1293,7 +1293,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/e4e9d0e3f990b8-84-2-Compartment-Sink-w-Dual-Drainboards-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/e4e9d0e3f990b8a4d318a9f00a22a402da25a5a799516efa4ed4546443f17d0c.webp",
             "alt": "84\" 2-compartment sink with dual drainboards full view"
           },
           "href": "commerce:/product/84-2-compartment-sink-with-dual-drainboards-used-reconditioned/"
@@ -1306,7 +1306,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/6258b52331f373-Blodgett-Zephaire-100-G-Full-Size-Gas-Convection-Oven-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/6258b52331f37322302a3a7970fd59617cb8fd0108bbd70b76fa4276dbab16f6.webp",
             "alt": "Blodgett Zephaire-100-G full-size gas convection oven full view"
           },
           "href": "commerce:/product/blodgett-zephaire-100-g-convection-oven-for-sale/"
@@ -1319,7 +1319,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/74fd80ee717cdf-Stainless-Work-Table-w-MOD-100D-Hot-Food-Warmer-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/74fd80ee717cdf1c0aeccc25b94ba5b58a8ea5a6f1c5c515dd9ff8b45ba2bd39.webp",
             "alt": "Stainless work table with built-in hot food warmer full view"
           },
           "href": "commerce:/product/stainless-work-table-with-mod-100d-hot-food-warmer-used-reconditioned/"
@@ -1332,7 +1332,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/aaab60073b66b4-Delfield-6125XL-SH-25-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/aaab60073b66b401032b7c11c7f7183f2ab134e107434ee7a5d90d243eb34a3a.webp",
             "alt": "Delfield 6025XL reach-in refrigerator full view"
           },
           "href": "commerce:/product/delfield-6025xl-sh-25-reach-in-refrigerator-for-sale/"
@@ -1345,7 +1345,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/5d7e5b9aebdcf5-Delfield-6125XL-25-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/5d7e5b9aebdcf5dd28142077a86b7afec39c715c935f8cde82184b4192efd3fa.webp",
             "alt": "Delfield 6125XL reach-in freezer full view"
           },
           "href": "commerce:/product/delfield-6125xl-reach-in-freezer-used-reconditioned/"
@@ -1358,7 +1358,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/d947ada8c2f8ac-Delfield-F18SC85-85-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/d947ada8c2f8ac7cfdf7facfc932dfbb8850b3a9723b7a1b901a5f1ef9c7c680.webp",
             "alt": "Delfield F18SC85 85\" mega top prep table full view"
           },
           "href": "commerce:/product/reconditioned-delfield-f18sc85-85-inch-6-drawer-prep-table/"
@@ -1371,7 +1371,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/d74782ef342be6-Hoshizaki-SR27A-D2-27-2-Drawer-Refrigerated-Sandwich-Pr.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/d74782ef342be63acd8875b7eb2123a2feff37eba74fe7439ceb4b4fbdbd884b.webp",
             "alt": "Professionally reconditioned Hoshizaki SR27A-D2 27-inch two-drawer refrigerated sandwich/salad prep table."
           },
           "href": "commerce:/product/hoshizaki-sr27a-d2-prep-table-used-reconditioned/"
@@ -1384,7 +1384,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b9554db39aa51a-Hatco-HDW-1-Standard-Freestanding-Single-Drawer-Warmer-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b9554db39aa51af19f87487082f9db340272303b3b6472d95874b4b8e94f820e.webp",
             "alt": "Hatco HDW-1 single drawer warmer full view"
           },
           "href": "commerce:/product/reconditioned-hatco-hdw-1-freestanding-drawer-warmer/"
@@ -1402,7 +1402,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/32695e0be14cda-Full-Size-Electric-Countertop-Food-Warmer-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/32695e0be14cda7519b28264ef01261d07ee2d09ded2452b1e40c29bcfbc25e0.webp",
             "alt": "Full-size electric countertop food warmer full view"
           },
           "href": "commerce:/product/reconditioned-full-size-electric-countertop-food-warmer/"
@@ -1415,7 +1415,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/be275aa8d79ebd-Stainless-Steel-Work-Table-with-Integrated-Hand-Sink-Cu.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/be275aa8d79ebdc2233bb8a4b61d14b6676ed8c3ba248b9c62e928b99521b5f9.webp",
             "alt": "60\" stainless work table with sink cutout full view"
           },
           "href": "commerce:/product/reconditioned-stainless-work-table-sink-cutout/"
@@ -1428,7 +1428,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/a64d8c1b4ed174-Pitco-SG14-Solstice-Series-Gas-Floor-Fryer-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/a64d8c1b4ed174efc794eb6b87aaf41ca30fc6acc808a71e6f6a14edb0139888.webp",
             "alt": "Pitco SG14 Solstice double gas floor fryer full view"
           },
           "href": "commerce:/product/pitco-sg14-solstice-double-gas-floor-fryer-for-sale/"
@@ -1441,7 +1441,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/6d1c93b8301503-Delfield-F18SC82-72-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/6d1c93b83015036a95fcdc7d637f2818a76718b88aa9664bd2fad98dbd00e0f2.webp",
             "alt": "Delfield F18SC82 mega top prep table full view"
           },
           "href": "commerce:/product/delfield-f18sc82-mega-top-prep-table-used-reconditioned/"
@@ -1454,7 +1454,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/2cb160b76c61c6-Wall-Mount-Stainless-Steel-Hand-Sink-with-Side-Splash-a.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2cb160b76c61c693d1938e7aa5c9416bbdbb2a3816126ef9aa0b52ba651ee3d2.webp",
             "alt": "Wall-mount stainless steel hand sink full view"
           },
           "href": "commerce:/product/reconditioned-wall-mount-hand-sink-side-splashes/"
@@ -1467,7 +1467,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/9bb85a26c5d163-48-Stainless-Equipment-Stand-w-Undershelf-Casters-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/9bb85a26c5d163ea0da485663518c2ac009e580e039f40dc91dd474ad7b718ef.webp",
             "alt": "48\" stainless equipment stand full view"
           },
           "href": "commerce:/product/48-stainless-equipment-stand-used-reconditioned/"
@@ -1480,7 +1480,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b7fbf4b5e42bc7-48-Gas-Countertop-Griddle-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b7fbf4b5e42bc7d5831bce4cfe9ceb16c742e316277dd709cb227b9593c83716.webp",
             "alt": "48\" commercial gas countertop griddle full view"
           },
           "href": "commerce:/product/48-commercial-gas-countertop-griddle-used-reconditioned/"
@@ -1493,7 +1493,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/3c1ca20beeafd1-Delfield-GBR1-S-G-Series-1-Section-Stainless-Steel-Reac.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/3c1ca20beeafd1a941a4f910ddaa6f685e1642e3d1dcdaec3c1426e27e48bfb5.webp",
             "alt": "Delfield GBR1-S reach-in refrigerator full view"
           },
           "href": "commerce:/product/delfield-gbr1-s-reach-in-refrigerator-used-reconditioned/"
@@ -1506,7 +1506,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/353d69e3f99c88-Manitowoc-IY1894N-Indigo-NXT-30-QuietQube-Ice-Machine-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/353d69e3f99c881e5581373bdfa074e0679df30f86ac478afba938684a3d737e.webp",
             "alt": "Manitowoc IY1894N Indigo NXT ice machine full view"
           },
           "href": "commerce:/product/reconditioned-manitowoc-iy1894n-3-quietqube-ice-machine/"
@@ -1519,7 +1519,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/fd18cd4016175c-Manitowoc-Indigo-NXT-Series-Ice-Machine-with-F-Style-La.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/fd18cd4016175cf9c715cb6a2c159a74d4cee649c57a0c1ad7a3e0a80c967350.webp",
             "alt": "Manitowoc Indigo NXT ice machine full view"
           },
           "href": "commerce:/product/manitowoc-indigo-nxt-ice-machine-used-reconditioned/"
@@ -1532,7 +1532,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/a0b49bf93a0564-48-Stainless-Steel-Work-Table-with-Two-Adjustable-Under.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/a0b49bf93a0564daad7f490bb2addbfa068d6e5c25d0fcf925fe0bb8eb7306e9.webp",
             "alt": "48\" stainless work table with two undershelves full view"
           },
           "href": "commerce:/product/reconditioned-48-inch-stainless-work-table-dual-undershelves/"
@@ -1545,7 +1545,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ca766aa45e5421-Advance-Tabco-7-PS-20-Wall-Mount-Hand-Sink-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ca766aa45e5421fa40d7024c70d706346def28c10c703a6bf7a52c7fbb2351e8.webp",
             "alt": "Advance Tabco 7-PS-20 wall-mount hand sink full view"
           },
           "href": "commerce:/product/advance-tabco-7-ps-20-wall-mount-hand-sink-used-reconditioned/"
@@ -1558,7 +1558,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4632579948e32a-Perlick-60-Beverage-Center-w-Ice-Bin-Soda-Manifold-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4632579948e32a35d7460caf199c5bdc77ab705fe4e196b93dc47cf8254164b3.webp",
             "alt": "Perlick 60\" beverage center full view"
           },
           "href": "commerce:/product/perlick-60-stainless-beverage-center-with-ice-bin-for-sale/"
@@ -1576,7 +1576,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4e53336ec9c93c-60-Stainless-Steel-Work-Table-with-Right-Side-Integrate.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4e53336ec9c93c13e69965f3d9ac05e4ad614e3886d51e99710b4ebb18af6399.webp",
             "alt": "60\" stainless work table with integrated sink full view"
           },
           "href": "commerce:/product/60-stainless-work-table-with-sink-used-reconditioned/"
@@ -1589,7 +1589,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/a0fec85cb3909f-BK-Resources-12-x-14-Wall-Mount-Hand-Sink-with-Integrat.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/a0fec85cb3909fb9ef053e362d3545282c8acc7225e1141c6e422d410c9a8ed7.webp",
             "alt": "BK Resources 12x14 wall-mount hand sink full view"
           },
           "href": "commerce:/product/bk-resources-12x14-wall-mount-hand-sink-for-sale/"
@@ -1607,7 +1607,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/510fe9e350b555-Perlick-24-Stainless-Steel-Underbar-Ice-Bin-with-Bottle.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/510fe9e350b5554a44651b40aee085e731cffa6d96a4292c6a2c9d2129200497.webp",
             "alt": "Perlick 24\" underbar ice bin with bottle wells full view"
           },
           "href": "commerce:/product/perlick-24-stainless-underbar-ice-bin-for-sale/"
@@ -1620,7 +1620,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/602d9b5aaab51b-Perlick-24-Stainless-Steel-Underbar-Drainboard-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/602d9b5aaab51b3f890facefc91f131c8bcb22d865c0a007283d6af9bea54cb1.webp",
             "alt": "Perlick 24\" stainless underbar drainboard full view"
           },
           "href": "commerce:/product/reconditioned-perlick-24-inch-underbar-drainboard/"
@@ -1633,7 +1633,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/3be9a05d5611be-Delfield-UC4048-STAR-48-Two-Door-Stainless-Steel-Underc.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/3be9a05d5611bedf0e8edf339b4024621c644b543927307634f512d994515682.webp",
             "alt": "Delfield UC4048 48\" undercounter refrigerator full view"
           },
           "href": "commerce:/product/delfield-uc4048-undercounter-refrigerator-used-reconditioned/"
@@ -1646,7 +1646,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/7b27b632ea64ab-Perlick-60-Stainless-Steel-Beverage-Dispensing-Cabinet-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/7b27b632ea64aba111890e2b65f71c4290a30d5745627484f931f7bcec04b181.webp",
             "alt": "Perlick 60\" beverage dispensing cabinet full view"
           },
           "href": "commerce:/product/perlick-60-stainless-beverage-dispensing-cabinet-for-sale/"
@@ -1659,7 +1659,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b6afd1b6c93be7-Regency-22-Single-Tier-Stainless-Steel-Speed-Rail-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b6afd1b6c93be751dfbb07b0f4a833755a2090bc3f21208422886e5ef5b4faf3.webp",
             "alt": "22\" stainless steel speed rail full view"
           },
           "href": "commerce:/product/22-stainless-steel-speed-rail-for-sale/"
@@ -1672,7 +1672,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/eb5b1e26f8f08e-Perlick-60-3-Compartment-Stainless-Steel-Underbar-Sink-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/eb5b1e26f8f08ec945f90ed7e62e84a8c076f3ff69c7b90697b85813bbc75300.webp",
             "alt": "Perlick 60\" 3-compartment underbar sink full view"
           },
           "href": "commerce:/product/perlick-60-3-compartment-underbar-sink-for-sale/"
@@ -1685,7 +1685,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/584c453780a1c6-Perlick-12-Wall-Mount-Stainless-Steel-Hand-Sink-with-Fa.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/584c453780a1c6640484014b692c831b76821afc59e12409813c0b93448ce889.webp",
             "alt": "Perlick 12\" wall-mount hand sink full view"
           },
           "href": "commerce:/product/reconditioned-perlick-12-inch-wall-mount-hand-sink/"
@@ -1698,7 +1698,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/8757e25ff7bcd3-Compartment-22-x-22-x-13.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/8757e25ff7bcd37883132fd84e88952739590c28db1f75b7c687a201ea9497bf.webp",
             "alt": "120\" three compartment sink with drainboards full view"
           },
           "href": "commerce:/product/120-three-compartment-sink-with-drainboards-for-sale/"
@@ -1711,7 +1711,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b39bf2c1031311-SS-table-with-dish-dispenser-48-x-37-x-35.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b39bf2c1031311be6c6cd6a58cbf7e98d23c0b3da54f97515a35fd25308946a7.webp",
             "alt": "SS table with dish dispenser and cup dispenser full view"
           },
           "href": "commerce:/product/ss-table-with-dish-dispenser-for-sale/"
@@ -1724,7 +1724,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/94e6d5005f12dc-Proofing-boxes-27-x20-x-68-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/94e6d5005f12dc073ec117d0b8eefeb1840ba209bb441fe583fa59d32c0c6d2c.webp",
             "alt": "Mobile insulated heated holding cabinet full view"
           },
           "href": "commerce:/product/mobile-insulated-heated-holding-cabinet-for-sale/"
@@ -1737,7 +1737,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/0855dc5bc5e7b4-Bunn-coffee-maker-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/0855dc5bc5e7b42de2dcb3d1abb0c930e017fba6eaab6f1efac7bcb6ad8ea293.webp",
             "alt": "Bunn ITCB-DV tea and coffee brewer full view"
           },
           "href": "commerce:/product/bunn-itcb-dv-tea-coffee-brewer-for-sale/"
@@ -1750,7 +1750,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f782c2cd313cf0-Curtiss-2-pot-coffee-maker-G4TP1T9A3131-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f782c2cd313cf066a8dac054a4a96ec047ffdb843d44c0f00e4794764ceade12.webp",
             "alt": "Wilbur Curtis G4 ThermoPro coffee brewer full view"
           },
           "href": "commerce:/product/wilbur-curtis-g4-thermopro-coffee-brewer-for-sale/"
@@ -1763,7 +1763,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/dd4141b872d483-Captiveaire-hood-76-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/dd4141b872d483ccc1e9ab859fdef5328b954ba29df0a674c614fb3559dca0cd.webp",
             "alt": "CaptiveAire 76x48 stainless steel wall canopy hood full view"
           },
           "href": "commerce:/product/captiveaire-76x48-wall-canopy-hood-for-sale/"
@@ -1776,7 +1776,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/044332279e4a9b-Adamatic-Proofer-70-x-64-x-82-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/044332279e4a9b391f424d40a7b08f796b86b4357f00da6c7b03bdee0e98c514.webp",
             "alt": "Adamatic proofer 70 x 64 x 82 full view"
           },
           "href": "commerce:/product/adamatic-proofer-70x64x82-for-sale/"
@@ -1789,7 +1789,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/d49150e8e2855f-SOLD1-Mono-FG247-G28S01-Electric-3-Deck-Oven.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/d49150e8e2855f29f65c3a70be527289f2297e38a93366c5063ac0176f4d86ad.webp",
             "alt": "Mono FG247-G28S01 Electric 3 Deck Oven 74.5” x 50” x 80.5” – From a premier American bakery-café fast-casual restaurant chain."
           },
           "href": "commerce:/product/reconditioned-mono-fg247-3-deck-electric-oven/"
@@ -1802,7 +1802,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/37ecd117c5a74e-Baxter-Oven-54-x-54-x74-2-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/37ecd117c5a74e10d5e81d17083e3c0ea8ff1b424298b2b6ab687b3353f2a6e3.webp",
             "alt": "Baxter oven 54x54x74 full view"
           },
           "href": "commerce:/product/baxter-oven-54x54x74-for-sale/"
@@ -1815,7 +1815,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4e9e2e89138a65-Steamer-30-W-14-bays-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4e9e2e89138a65699ff24f048af0087352d0f28fda1f786fbd98796a2a4fec16.webp",
             "alt": "30\" steamer with 14 bays full view"
           },
           "href": "commerce:/product/30-steamer-14-bays-for-sale/"
@@ -1828,7 +1828,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/8d35c103c9daeb-Randell-3-pan-steamer-3513-240M-1-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/8d35c103c9daeb429ebc54adb936b222459929b8317cdf0cf083fe847d92386c.webp",
             "alt": "Professionally reconditioned Randell 3513-240 48-inch 3-well electric hot food table with undershelf."
           },
           "href": "commerce:/product/randell-3513-240-48-hot-food-table-for-sale/"
@@ -1841,7 +1841,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/49d2445af9aeb4-Turbo-Chef-Pizza-Oven-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/49d2445af9aeb45d325f7771021b6ac52743ac889259888036510d90aa429aea.webp",
             "alt": "Turbo Chef HHD-9500-1 pizza oven full view"
           },
           "href": "commerce:/product/turbo-chef-hhd-9500-1-pizza-oven-for-sale/"
@@ -1854,7 +1854,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/e46dd7c90421e5-Panasonic-Microwave-NE-5723-Microwaves-2-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/e46dd7c90421e5435aa7626d5bf4d58e391415b51b6a0349d23fadf185c5d556.webp",
             "alt": "Panasonic NE-17523 commercial microwave full view"
           },
           "href": "commerce:/product/reconditioned-panasonic-ne-17523-commercial-microwave/"
@@ -1867,7 +1867,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/2f96da9e82226d-Schaerer-Ambiente-Automatic-Commercial-Espresso-Machine.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2f96da9e82226d290b782778ae8b01f2300b8d33315db07caa0b78e1d60d4e88.webp",
             "alt": "Schaerer Ambiente commercial espresso machine full view"
           },
           "href": "commerce:/product/schaerer-ambiente-commercial-espresso-machine-for-sale/"
@@ -1880,7 +1880,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ac703ee8dfbb70-Hatco-Toaster-TQ3-900H-Tabletop-toasting-machine-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ac703ee8dfbb70f1e78632e3cb7b662862c60deb35221a836f5becb8fc988653.webp",
             "alt": "Hatco TQ3-900 conveyor toaster full view"
           },
           "href": "commerce:/product/hatco-tq3-900-conveyor-toaster-for-sale/"
@@ -1893,7 +1893,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1656b99d24c8e6-Crathco-Cold-Beverage-Dispenser-Drink-dispensers-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1656b99d24c8e6479fcede4af036471a79e7bd82d56574e1460ef16608ae1ec3.webp",
             "alt": "Crathco cold beverage dispenser full view"
           },
           "href": "commerce:/product/crathco-cold-beverage-dispenser-for-sale/"
@@ -1906,7 +1906,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/2580ab63d20bdc-Randell-11360PR-290-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2580ab63d20bdc02661bd2fee9a6b25977af826631237613e7a25233a4d75b61.webp",
             "alt": "Randell 11360PR-290 sandwich prep station full view"
           },
           "href": "commerce:/product/randell-11360pr-290-sandwich-prep-station-for-sale/"
@@ -1919,7 +1919,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/19a51fa1ee5a3a-True-1-door-TUC-27-1-Single-door-work-top-refrigerator-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/19a51fa1ee5a3a6c4a8035ca15b85e813b4b3ebc5d0dc5563f2c901ee0061297.webp",
             "alt": "True TUC-27 1-door work top refrigerator full view"
           },
           "href": "commerce:/product/true-tuc-27-1-door-work-top-refrigerator-for-sale/"
@@ -1932,7 +1932,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/abe99436efd929-True-1-door-TWT-27-1A-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/abe99436efd929526e5c78007a7239be8d388eb9a277d3a982dab9626f6424d0.webp",
             "alt": "True TWT-27 1-door undercounter refrigerator full view"
           },
           "href": "commerce:/product/true-twt-27-1-door-undercounter-refrigerator-for-sale/"
@@ -1945,7 +1945,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/5394e6024c89a3-True-2-door-TUC-48-1AA.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/5394e6024c89a31522567c2a69c379054e08c5d41441a5e501832c6d010ccf61.webp",
             "alt": "True TUC-48 2-door undercounter refrigerator full view"
           },
           "href": "commerce:/product/true-tuc-48-2-door-undercounter-refrigerator-for-sale/"
@@ -1958,7 +1958,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/0f836dde79ee45-Wood-top-SS-work-table-wheels-drawer-72-x-36-x-37.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/0f836dde79ee45dd46734ac26828ba953ca69f156a9b8740dd0dd72219c629af.webp",
             "alt": "Large baker table with wheels and drawer full view"
           },
           "href": "commerce:/product/72x36-baker-table-with-wheels-and-drawer-for-sale/"
@@ -1971,7 +1971,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/d2d987dad5f4e9-Wood-top-SS-work-table-wheels-drawer-48-x-24x-34-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/d2d987dad5f4e94daa81c443f9e52ebe2c289d14cb2a3adc7c11d4eeae4f4e4e.webp",
             "alt": "48\" commercial baker's table with drawer and wheels full view"
           },
           "href": "commerce:/product/48-commercial-bakers-table-with-drawer-wheels-for-sale/"
@@ -1984,7 +1984,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/2906a18b7d4753-SS-worktable-with-backsplash-4.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2906a18b7d4753608a42501e7ac07fe2845966c24ebce10282ff9fef27051e1c.webp",
             "alt": "Professionally reconditioned 72-inch x 30-inch stainless steel work table with integrated small prep sink and backsplash."
           },
           "href": "commerce:/product/72x30-stainless-work-table-with-sink-for-sale/"
@@ -1997,7 +1997,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/0cdc00f790149b-SS-metro-style-rack-2-shelves-wheels-24-24-x-34-2-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/0cdc00f790149bb2aab72e67547594eb7fd8a1cdb940a962d44d56976e051415.webp",
             "alt": "Square top stainless work cart on wheels full view"
           },
           "href": "commerce:/product/square-top-stainless-work-cart-on-wheels-24-24-x-34/"
@@ -2010,7 +2010,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c1df6cd665c356-SS-worktable-bread-slicer-on-top-23-x-21-x-26-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/c1df6cd665c356b6a43b40f89842adb8687ff4aad4ef0fb553f465aed0ade0b0.webp",
             "alt": "Stainless work table on wheels 23x21x26 full view"
           },
           "href": "commerce:/product/23x21-stainless-work-table-on-wheels-for-sale/"
@@ -2023,7 +2023,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f7303b0c30fde1-Oliver-732-N-Front-Load-Bread-Slicer.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f7303b0c30fde1d5146f8efe2aaab0a862ab6abce07f7e09a169a0731d98f07b.webp",
             "alt": "SOLD Oliver 732-N Front-Load Bread Slicer"
           },
           "href": "commerce:/product/front-load-bread-slicer/"
@@ -2046,7 +2046,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b99e86f9d584e0-SS-metro-style-rack-3-shelves-wheels-48-x-18-41.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b99e86f9d584e0b018d232f1399b0754fb849673ff1d7d312b7ea98c3c527c15.webp",
             "alt": "SS metro-style rack 3 shelves with wheels full view"
           },
           "href": "commerce:/product/ss-metro-style-rack-3-shelves-wheels-48-x-18-41-5/"
@@ -2064,7 +2064,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/cd73a18c254892-SS-worktable-with-wheels-backsplash-4.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/cd73a18c2548928f127d344967ee1ec32bae9e8c5b35ed4cd795f6b46f87d96e.webp",
             "alt": "Small stainless work cart with wheels and backsplash full view"
           },
           "href": "commerce:/product/small-stainless-work-cart-with-wheels-backsplash-4-5-18-x-30-x-35/"
@@ -2077,7 +2077,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/894adb6c96a2bc-SS-worktable-with-wheels-backsplash-4.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/894adb6c96a2bc64ac455e8ef7ff5b14ffc273e8f48f507c0eef2fdfc24a3170.webp",
             "alt": "SS worktable with wheels and backsplash full view"
           },
           "href": "commerce:/product/ss-worktable-with-wheels-backsplash-4-5-48-x-30-x-35/"
@@ -2090,7 +2090,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/2e80c860e36046-SS-worktable-with-wheels-back-4.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2e80c860e36046fd23e9ce6d52635ed9a47f5ed0cf2dfa6947e103a3d55d27e9.webp",
             "alt": "SS worktable with wheels and splashes full view"
           },
           "href": "commerce:/product/ss-worktable-with-wheels-back-4-5-and-side-splash-12-75-18-x-30-x-35/"
@@ -2103,7 +2103,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/521d7a24b03dec-Work-table-with-wheels-and-backsplash-4.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/521d7a24b03dec87111ac9e7581b1ba8a7041288869d3f731ebd04f1904fc71d.webp",
             "alt": "Stainless work table with wheels and backsplash full view"
           },
           "href": "commerce:/product/reconditioned-60x36-mobile-stainless-work-table-backsplash/"
@@ -2116,7 +2116,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/d8803d9ba6fba2-Work-table-with-wheels-30-x-36-x-34.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/d8803d9ba6fba2b18f69d67b2062fb24965b95760a800365403596301bd46d1c.webp",
             "alt": "Small 2-shelf stainless work table with wheels full view"
           },
           "href": "commerce:/product/30x36-stainless-work-table-with-wheels-for-sale/"

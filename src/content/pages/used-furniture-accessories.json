@@ -6,7 +6,7 @@
   "seo": {
     "title": "Used Commercial Restaurant Furniture & Accessories | RestGro",
     "description": "Shop quality reconditioned restaurant furniture. From solid wood seating and metal barstools to stainless smallwares, get durable front-of-house gear at warehouse prices.",
-    "image": "/assets/a92df0b2633c97-John-Boos-96-Maple-Wood-Top-Bakers-Work-Table-with-Stai.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/a92df0b2633c97e6d0cb4d2f2e68eea97ea86189652925bb4ecb5faee6e6e82b.webp",
     "canonical": "https://restgro.com/used-furniture-accessories/"
   },
   "sections": [
@@ -39,7 +39,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1df5aeea4f3cb0-Commercial-Aluminum-Rolling-Sheet-Pan-Rack-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1df5aeea4f3cb07c6b1e01ee0a6159f5ee4121f9862bd6429396780ee3d344e4.webp",
             "alt": "Commercial aluminum rolling sheet pan rack full front view"
           },
           "href": "commerce:/product/commercial-aluminum-rolling-sheet-pan-rack/"
@@ -57,7 +57,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ce4e0ad1187f68-36_-x-18_-x-29_-Green-Epoxy-5-Shelf-Wire-Shelving-Unit-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ce4e0ad1187f68b60cb816c5e73eb7b21d5635be92c5b5267a6d8160f182e862.webp",
             "alt": "36\" x 18\" x 29\" green epoxy 5 shelf storage unit"
           },
           "href": "commerce:/product/green-epoxy-5-shelf-wire-shelving-units-for-sale/"
@@ -79,7 +79,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/2095fb79290d68-36-x-15-Green-Epoxy-Wall-Mounted-Wire-Shelf.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2095fb79290d687efe712c6928e2260859aa10b163b869ddd0f7e17f0cc01e9e.webp",
             "alt": "36\" x 15\" green epoxy wall-mounted wire shelf full view"
           },
           "href": "commerce:/product/36-x-15-green-epoxy-wall-mounted-wire-shelf-for-sale/"
@@ -97,7 +97,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/45d2d8b2539b14-36-x-16-x-72-Chrome-5-Shelf-Wire-Shelving-Unit.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/45d2d8b2539b149f5f3f1e6c50f75339545f5d6a029ae860a6b097fd239b7f4b.webp",
             "alt": "36\" x 16\" x 72\" chrome 5-shelf wire shelving unit full view"
           },
           "href": "commerce:/product/36-x-16-x-72-chrome-5-shelf-wire-shelving-unit-for-sale/"
@@ -110,7 +110,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/cb9125dd02e4de-44-x-20-Green-Epoxy-Wall-Mounted-Wire-Shelf.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/cb9125dd02e4de1d36fe81ae52969a3c98ea73c63905c9c54713548597b15768.webp",
             "alt": "Commercial green epoxy coated wire shelving system"
           },
           "href": "commerce:/product/green-epoxy-wall-mounted-wire-shelves-for-sale/"
@@ -123,7 +123,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/6a70776b3fa9b1-14-x-50-Custom-Multi-Section-Commercial-Menu-Board.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/6a70776b3fa9b1145e9843890104a8e1be3a484c591c3a0bc073e3acb51cd375.webp",
             "alt": "14' x 50\" custom multi-section commercial menu board full view"
           },
           "href": "commerce:/product/14-x-50-custom-multi-section-commercial-menu-board-for-sale/"
@@ -141,7 +141,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4d9ef66069a704-Slimline-Commercial-Iced-Tea-Dispensers.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4d9ef66069a704dc994aaffded817d3aa2fa1d265776eb507edc1c1f5ceee4f7.webp",
             "alt": "Slimline commercial iced tea dispensers full set in yellow teal and orange"
           },
           "href": "commerce:/product/slimline-commercial-iced-tea-dispensers-for-sale/"
@@ -159,7 +159,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c89cb69ccae995-Tiered-Condiment-and-Napkin-Organizer-Station.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/c89cb69ccae995b9e037de63dfd6c8bd7df6fd302ae3e8afa681c84229d53bb4.webp",
             "alt": "Tiered condiment and napkin organizer station full view on countertop"
           },
           "href": "commerce:/product/tiered-condiment-and-napkin-organizer-station-for-sale/"
@@ -177,7 +177,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/2a07efc7f4e8a7-Tiered-Beverage-Accessory-Organizer.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2a07efc7f4e8a773c85e6369327b5d441c55ee8e7e96defce2c23bc5ae4853e8.webp",
             "alt": "Tiered beverage accessory organizer full view on countertop"
           },
           "href": "commerce:/product/tiered-beverage-organizer-for-sale/"
@@ -190,7 +190,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/69f03441abfcff-Decorative-Pendant-Heat-Lamps-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/69f03441abfcffe8304dcd44d8bc71f57447357a238d39763a90adf9293be603.webp",
             "alt": "Commercial stainless steel pendant food warmer lamps"
           },
           "href": "commerce:/product/reconditioned-decorative-pendant-heat-lamps/"
@@ -208,7 +208,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/9aa855fd077db0-2-Slice-Wide-Slot-Toaster.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/9aa855fd077db0645d63771f788df12bc94e1515436357eec72783e56138925e.webp",
             "alt": "Commercial 2-slice wide-slot toaster full view on countertop"
           },
           "href": "commerce:/product/reconditioned-2-slice-wide-slot-toaster/"
@@ -221,7 +221,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/d39f76a4dd36db-41-x-30-x-24-Chrome-Wire-Storage-Shelf.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/d39f76a4dd36dbf046507b280969938615a5ce3041b2be89075c11c6a1cb45b4.webp",
             "alt": "Commercial chrome wire shelving unit 41\" x 30\" x 24\" with spice racks"
           },
           "href": "commerce:/product/reconditioned-chrome-wire-storage-shelves/"
@@ -234,7 +234,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f8779223a4b167-63-Architectural-Wood-Frame-Bakery-Display-Case-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f8779223a4b167c514d5b4bf50e837f14a0af3aaa15fac944fba041db9368ec2.webp",
             "alt": "63\" architectural wood-frame bakery display case full front view"
           },
           "href": "commerce:/product/reconditioned-63-architectural-wood-frame-bakery-display-case/"
@@ -252,7 +252,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ed37437964ef88-Commercial-Plastic-and-Paper-Ware-Collection.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ed37437964ef880914938b45862133ba014a00b002fa9e298266bc7f313fca3d.webp",
             "alt": "Commercial plastic and paper ware collection on green wire shelving"
           },
           "href": "commerce:/product/reconditioned-commercial-plastic-and-paper-ware-collection/"
@@ -270,7 +270,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/7d595650ce077f-Commercial-Bakeware-and-Smallwares-Collection-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/7d595650ce077f6ee202e3b6259a2361f63222542fc14d1923ecbd2ae794764a.webp",
             "alt": "Restaurant kitchen bakeware lot with sheet pans and hotel pans"
           },
           "href": "commerce:/product/reconditioned-commercial-bakeware-and-smallwares-collection/"
@@ -288,7 +288,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/eabb20f54c0cd5-Wall-Mounted-Manual-Soap-Dispenser.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/eabb20f54c0cd57ff9b6c93a2bd91dff45bfaeb8c8885e62fddc7fe5a3119ffa.webp",
             "alt": "Wall-mounted manual soap dispenser full front view"
           },
           "href": "commerce:/product/reconditioned-wall-mounted-manual-soap-dispenser/"
@@ -301,7 +301,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ee934e6bbd72e3-enMotion-Automated-Touchless-Paper-Towel-Dispenser.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ee934e6bbd72e3f6b248d148f835cbae0cfe7ffdfeb93fd004238e168f5b32e7.webp",
             "alt": "enMotion automated touchless paper towel dispenser full front view"
           },
           "href": "commerce:/product/reconditioned-enmotion-automated-touchless-paper-towel-dispenser/"
@@ -314,7 +314,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4e67acc75eeac1-Multi-Line-Digital-Business-Office-Phones-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4e67acc75eeac185ef4e0177fd5f546e133b81a528362d2740f59bf3b5201982.webp",
             "alt": "Avaya multi-line digital business office phone full studio view"
           },
           "href": "commerce:/product/reconditioned-multi-line-digital-business-office-phones/"
@@ -332,7 +332,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1a935cb2c1f7a1-DTT-Surveillance-Dome-Security-Cameras-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1a935cb2c1f7a1133a327d77f9cfdfe8cad44e3cd1acf962e8f9789115c45998.webp",
             "alt": "DTT surveillance dome security camera full studio view"
           },
           "href": "commerce:/product/reconditioned-dtt-surveillance-dome-security-cameras/"
@@ -350,7 +350,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/e3fc4363c99eff-Dell-Commercial-LCD-Monitor.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/e3fc4363c99eff09b68b0d96f4feaca16fe2576d092765986169f58fda75b431.webp",
             "alt": "Dell commercial LCD monitor full front view in restaurant kitchen"
           },
           "href": "commerce:/product/reconditioned-dell-commercial-lcd-monitor/"
@@ -368,7 +368,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/7aff3994166678-Panasonic-POS-All-in-One-Cash-Register-Systems.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/7aff3994166678460d084d22cbb41a6a658ff6c8fdb4061f8ce44035ee63c4cd.webp",
             "alt": "Panasonic POS all-in-one cash register system full view on countertop"
           },
           "href": "commerce:/product/reconditioned-panasonic-pos-all-in-one-cash-register-systems/"
@@ -386,7 +386,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/d4afa5cfd49cb3-Verifone-POS-Multimedia-Payment-Terminal-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/d4afa5cfd49cb33983bbf988892dc8dd7ade2c1c9f7aa17755762de8f7814972.webp",
             "alt": "Verifone POS multimedia payment terminal full front view"
           },
           "href": "commerce:/product/reconditioned-verifone-pos-multimedia-payment-terminal/"
@@ -399,7 +399,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/5ea2bb2d3fea94-84-x-60-Architectural-Frame-Partition-Decor.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/5ea2bb2d3fea94fd46f9f28847885a024516b29c1947ffe8e91f8b39c72adb32.webp",
             "alt": "84\" x 60\" architectural frame partition décor full view in restaurant"
           },
           "href": "commerce:/product/reconditioned-84-60-architectural-frame-partition-decor/"
@@ -412,7 +412,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/8b75b326da0a20-58-x-60-Architectural-Frame-Partition-Decor.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/8b75b326da0a20cfb18a7521a0e487ce7922668b1c75b2956c78634e06955335.webp",
             "alt": "58\" x 60\" architectural frame partition décor full view in restaurant"
           },
           "href": "commerce:/product/reconditioned-58-x-60-architectural-frame-partition-decor/"
@@ -425,7 +425,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/67ba425e160ffa-Small-Round-Spotlight-Light-Fixtures-with-Clamp-Mounts-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/67ba425e160ffabc956b92e1f1e5acaf3d395f493712adb7b4bfc67518b98ac8.webp",
             "alt": "Small round spotlight light fixture with clamp mount full view"
           },
           "href": "commerce:/product/reconditioned-small-round-spotlight-light-fixtures-with-clamp-mounts/"
@@ -438,7 +438,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/78180d7eae5f26-Hanging-Clear-Prismatic-Ribbed-Glass-Pendant-Light-Fixt.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/78180d7eae5f2671082af28a459f06f1bdcff8d3b5d7aedac090677e83801c58.webp",
             "alt": "Hanging clear prismatic ribbed glass pendant light fixture full view"
           },
           "href": "commerce:/product/reconditioned-hanging-clear-prismatic-ribbed-glass-pendant-light-2/"
@@ -451,7 +451,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4f22ef61d0f171-Hanging-White-Milk-Glass-Schoolhouse-Pendant-Light-Fixt.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4f22ef61d0f1710fe9ad1fc4ba37b2d33aea6f4c62be116beba1721255832f2d.webp",
             "alt": "Hanging white milk glass schoolhouse pendant light fixture full view"
           },
           "href": "commerce:/product/reconditioned-hanging-clear-prismatic-ribbed-glass-pendant-light/"
@@ -464,7 +464,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/7946095274331d-10-Wall-Mounted-Decorative-Sconce-Light-Fixture.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/7946095274331d7a3d680db075f4f22ee6e893b95687bfb2eb471f9ae5bd2af4.webp",
             "alt": "10\" wall-mounted decorative sconce light fixture full view"
           },
           "href": "commerce:/product/reconditioned-10-wall-mounted-decorative-sconce-light-fixture/"
@@ -477,7 +477,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/8fb74135ed1ada-20.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/8fb74135ed1ada8552ae961b9f58b594a4dbdfbce87da2e1eb2fa0e274fb25ab.webp",
             "alt": "20.5\" round decorative drum pendant light fixture full view"
           },
           "href": "commerce:/product/reconditioned-20-5-round-decorative-drum-pendant-light-fixture/"
@@ -490,7 +490,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c93a4b917f1681-12-11-x-16-Wall-Mounted-Wood-Shelf.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/c93a4b917f1681ae0f8eecfb8f7eddf4b940f42e3b9a2f883edaaaad4483d9ee.webp",
             "alt": "12' 11\" x 16\" wall-mounted wood shelf full view"
           },
           "href": "commerce:/product/reconditioned-12-ft-11-x-16-wall-mounted-wood-shelf/"
@@ -503,7 +503,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/856df37ee62ee3-30-x-12-Wall-Mounted-Wood-Shelf-with-Radius-Edges.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/856df37ee62ee32df754aab6e4dd3004d7b73a80bd8a5e5d8b0c0d64669e77ce.webp",
             "alt": "Professionally reconditioned 30\" x 12\" commercial wall-mounted wood shelf ledge."
           },
           "href": "commerce:/product/reconditioned-wall-mounted-wood-shelf-radius-edges/"
@@ -516,7 +516,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c3faa2ef9ea5aa-84-x-12-Wall-Mounted-Wood-Shelving-with-Radius-Edges.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/c3faa2ef9ea5aa4d2e35382dff9772241cf2e5f20e28a931c922b893ad29681c.webp",
             "alt": "84\" x 12\" wall-mounted wood shelving with radius edges full view"
           },
           "href": "commerce:/product/reconditioned-84x12-wall-mounted-wood-shelving-radius/"
@@ -529,7 +529,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/20146cd2760606-36-Round-Outdoor-Dining-Table.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/20146cd2760606277accb0629d039308119cbcc5b4c039124194d0ddf6914e7d.webp",
             "alt": "36\" round outdoor dining table full view"
           },
           "href": "commerce:/product/reconditioned-36-round-outdoor-dining-table/"
@@ -542,7 +542,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/daec141c216cec-27-x-27-Outdoor-Square-Dining-Tables.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/daec141c216cec18f42facb148a524226ecc43441a14dceaea70074ca69ac0b1.webp",
             "alt": "27\" x 27\" outdoor square dining table full view"
           },
           "href": "commerce:/product/reconditioned-27-x-27-outdoor-square-dining-table/"
@@ -555,7 +555,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c3f979022291c4-30-x-30-Solid-Oak-Square-Dining-Tables.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/c3f979022291c48ee46d6b2e9a3f470200040cd11d6aaefef6e1a4c068ca9a28.webp",
             "alt": "30\" x 30\" solid oak square dining table full view"
           },
           "href": "commerce:/product/reconditioned-30-x-30-solid-oak-square-dining-table/"
@@ -568,7 +568,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/2cd15046b619ac-24-x-30-Solid-Oak-Rectangular-Dining-Tables.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2cd15046b619acecd1eb6d32cf42e6bbb2e476cc687accfd097170d9504527cb.webp",
             "alt": "24\" x 30\" solid oak rectangular dining table full view"
           },
           "href": "commerce:/product/reconditioned-24-x-30-solid-oak-rectangular-dining-table/"
@@ -586,7 +586,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/57b221ad5a79f6-24-x-30-Laminate-Dining-Table-with-Mounting-Bracket.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/57b221ad5a79f65f126eed256212aa367e1fc5e0f91730aab31625659d404c34.webp",
             "alt": "24\" x 30\" laminate dining table with mounting bracket full view"
           },
           "href": "commerce:/product/reconditioned-24-x-30-laminate-dining-table-with-mounting-bracket/"
@@ -599,7 +599,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/7c0ab830e00f9a-24-x-30-Solid-Oak-Dining-Table-with-Wall-Mounting-Brack.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/7c0ab830e00f9a5bf35d8e3d9c969e7c3485e2bb95af8a3239f429a66a6e0a75.webp",
             "alt": "24\" x 30\" solid oak dining table with wall mounting bracket full view"
           },
           "href": "commerce:/product/reconditioned-24-x-30-solid-oak-dining-table-with-wall-mounting-bracket/"
@@ -612,7 +612,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/5e4852cc0d6550-42-x-42-Clipped-Corner-Solid-Wood-Dining-Table.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/5e4852cc0d655076ea6d2472c1317c94fe1b367764fd170a0c8aa57f78be3763.webp",
             "alt": "42\" x 42\" clipped corner solid wood dining table full view"
           },
           "href": "commerce:/product/reconditioned-42-x-42-clipped-corner-solid-wood-dining-table/"
@@ -625,7 +625,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/04c651267ed103-30-x-48-Laminate-Rectangular-Dining-Table.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/04c651267ed103c44fe8b3b7b28654f5ed37663c171b6f1136c0bcf570cee50a.webp",
             "alt": "30\" x 48\" laminate rectangular dining table full view"
           },
           "href": "commerce:/product/reconditioned-30-x-48-laminate-rectangular-dining-table/"
@@ -638,7 +638,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/db628fdec135ac-24-x-48-Solid-Oak-Rectangular-Dining-Tables-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/db628fdec135ac10f3e7f41bc44c98142a3447de4b873a5b1f8315194e56fa3d.webp",
             "alt": "24\" x 48\" solid oak rectangular dining table full view"
           },
           "href": "commerce:/product/reconditioned-24-x-48-solid-oak-rectangular-dining-table/"
@@ -651,7 +651,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/15cc77b19b8a03-30-Double-Back-to-Back-Dining-Booths-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/15cc77b19b8a035b579bb13c054ccb7faebf6d88fd3bfc8943d3bb2110fa3f11.webp",
             "alt": "30\" double back-to-back dining booths full view"
           },
           "href": "commerce:/product/30-double-back-to-back-dining-booths-used-reconditioned/"
@@ -669,7 +669,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/87661bf8e74a7b-30-Single-Dining-Booths.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/87661bf8e74a7b3fc920f38a3c48b71fd673ab541b15b85ffc6c07580602019d.webp",
             "alt": "30\" single dining booth full view in restaurant setting"
           },
           "href": "commerce:/product/reconditioned-30-single-dining-booth/"
@@ -682,7 +682,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/cb0ea6dca7b93f-48-Double-Back-to-Back-Dining-Booths-2A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/cb0ea6dca7b93f147a85683815bbc21d1d974d2f701c5e4440b1e23a5e68e3ae.webp",
             "alt": "48\" double back-to-back dining booths full view"
           },
           "href": "commerce:/product/reconditioned-48-double-back-to-back-dining-booths/"
@@ -695,7 +695,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/136d5523a446b8-48-Single-Dining-Booths.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/136d5523a446b8824a56d377db30eace053bf3495c8685f020504ff2f68809f0.webp",
             "alt": "48\" single dining booth full view in restaurant setting"
           },
           "href": "commerce:/product/reconditioned-48-inch-single-dining-booth-channel-back/"
@@ -708,7 +708,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c52b93e49b041d-84-x-84-L-Shaped-Corner-Dining-Booth.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/c52b93e49b041d575f76e3f3909c948c821ec130d5c482fc2686abe98fff6bd4.webp",
             "alt": "84\" x 84\" L-shaped corner dining booth full view"
           },
           "href": "commerce:/product/reconditioned-84-x-84-l-shaped-corner-dining-booth/"
@@ -721,7 +721,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1431cfe5404343-Wasserstrom-Stainless-Steel-Wall-Mount-Hand-Sink-with-S.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1431cfe54043430123709ee805a884b34574ed246e6dff204d8f2c4711f70630.webp",
             "alt": "Wasserstrom stainless steel wall-mount hand sink with side splashes full view"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-wall-mount-hand-sink-side-splashes/"
@@ -739,7 +739,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f1b388f97a4a8c-Wasserstrom-30x14-Stainless-Steel-Wall-Mounted-Shelf.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f1b388f97a4a8c92ac387e786844b2c13d36071d9d428b3d69f3fde2d278bf03.webp",
             "alt": "Wasserstrom 30\" x 14\" stainless steel wall-mounted shelf full view"
           },
           "href": "commerce:/product/reconditioned-wasserstrom-30x14-stainless-wall-shelf/"
@@ -757,7 +757,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/a92df0b2633c97-John-Boos-96-Maple-Wood-Top-Bakers-Work-Table-with-Stai.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/a92df0b2633c97e6d0cb4d2f2e68eea97ea86189652925bb4ecb5faee6e6e82b.webp",
             "alt": "John Boos 96\" maple wood top baker's work table full view in warehouse"
           },
           "href": "commerce:/product/reconditioned-john-boos-96-maple-bakers-table/"
@@ -770,7 +770,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/aa4fc293d2f79d-Premium-44-Button-Tufted-Deuce-Dining-Booths.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/aa4fc293d2f79dd0b06f4b89477566d461731f0c8c4b6325f6d2c1e1bc5c1506.webp",
             "alt": "Professionally reconditioned 44-inch premium button-tufted back deuce dining booth set."
           },
           "href": "commerce:/product/reconditioned-premium-44-inch-button-tufted-deuce-booth-set/"
@@ -788,7 +788,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b7e4bb2012f3b1-Premium-30-Button-Tufted-Dining-Booths-Single-Double-Se.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b7e4bb2012f3b11c66af1bd8563e288fa0baf3bee4cbe0e59af9c14dab39c531.webp",
             "alt": "Professionally reconditioned 30-inch premium button-tufted back dining booth set."
           },
           "href": "commerce:/product/reconditioned-premium-30-inch-button-tufted-booth-set/"
@@ -801,7 +801,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/8a0879339bb2f9-Premium-Button-Tufted-Back-Dining-Booths--67-1-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/8a0879339bb2f929f7dc6dd0d7ce8906c21c26492a1315d892856f947dda9f4b.webp",
             "alt": "Professionally reconditioned 67.5-inch premium button-tufted back dining booth set."
           },
           "href": "commerce:/product/reconditioned-premium-button-tufted-back-dining-booth-set/"
@@ -814,7 +814,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c289454b37c5bc-Commercial-Wood-Ladder-Back-Dining-Chair-with-Padded-Vi.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/c289454b37c5bc25f609d4c17b71334641a9b05739127fe91e017fd3a74a41ed.webp",
             "alt": "Professionally reconditioned commercial wood ladder-back dining chairs with beige padded vinyl seats."
           },
           "href": "commerce:/product/reconditioned-wood-ladder-back-dining-chair-padded-vinyl/"
@@ -832,7 +832,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c975d14972a32f-Commercial-Backless-Chrome-Bar-Stool-with-Black-Swivel-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/c975d14972a32f19d2209bf6e5b00dff3d608c44b8c04b4872e32565cb0541a1.webp",
             "alt": "Professionally reconditioned commercial backless chrome bar stools with black swivel seats."
           },
           "href": "commerce:/product/reconditioned-chrome-backless-swivel-bar-stool-black-vinyl/"
@@ -845,7 +845,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/fcbcfbad99b8e8-Commercial-Solid-Wood-Schoolhouse-Dining-Chair-Cherry-W.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/fcbcfbad99b8e89ef2021c4cd6e88dbf81c55bda3be05e890b65dbdca0186e4e.webp",
             "alt": "Professionally reconditioned commercial solid wood schoolhouse dining chairs in a cherry-walnut finish."
           },
           "href": "commerce:/product/reconditioned-solid-wood-schoolhouse-dining-chair-cherry-walnut/"
@@ -858,7 +858,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f79cfd8e295425-Industrial-Metal-Ladder-Back-Bar-Stool-with-Wood-Seat-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f79cfd8e295425f6393138455163fb8ac1d9a269f1b43da65a5d7de07b23f1a5.webp",
             "alt": "Professionally reconditioned industrial metal ladder-back bar stools with solid wood seats."
           },
           "href": "commerce:/product/reconditioned-industrial-metal-ladder-back-bar-stool-wood-seat/"
@@ -871,7 +871,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/3a464fca772eb3-30-x-27-Rectangular-Booth-Table-with-X-Base-Pedestal-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/3a464fca772eb3997e035000a1c1ac8e384c09a7d19191f70bfaf0a58885cdd7.webp",
             "alt": "30x27 rectangular booth table full view"
           },
           "href": "commerce:/product/reconditioned-30-x-27-rectangular-booth-table-x-base/"
@@ -884,7 +884,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/62e467b54f69f4-30-Double-Back-to-Back-Dining-Booth-with-Button-Tufted-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/62e467b54f69f4488a13ed8134d4a74f2d60aa2d89520ebf99ae486a476010cf.webp",
             "alt": "30\" double back-to-back dining booth full view"
           },
           "href": "commerce:/product/reconditioned-30-inch-double-green-back-to-back-dining-booth/"
@@ -897,7 +897,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/41089dca64fa0c-30-Single-Dining-Booth-with-Button-Tufted-Back-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/41089dca64fa0c71d64793d59bab8cb00389096a484e862ae9e7513f929b4dc9.webp",
             "alt": "30\" single dining booth full view"
           },
           "href": "commerce:/product/reconditioned-30-inch-single-green-button-tufted-dining-booth/"
@@ -910,7 +910,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/17a1a17b609b2e-66-x-27-Rectangular-Booth-Table-with-Dual-X-Base-Pedest.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/17a1a17b609b2e566cd4ea95e5b8e057763057c0089c003b2e7a252acd88a7a4.webp",
             "alt": "66x27 rectangular booth table full view"
           },
           "href": "commerce:/product/reconditioned-66-x-27-rectangular-booth-table-dual-pedestal/"
@@ -923,7 +923,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f8bad60ad25331-44-1_4-x-27-Rectangular-Booth-Table-with-T-Style-Pedest.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f8bad60ad2533151c0760ef69f20417e2fef6fd3d1e19d0d93ab43c85edcf002.webp",
             "alt": "44x27 rectangular booth table full view"
           },
           "href": "commerce:/product/44x27-rectangular-booth-table-with-t-style-pedestal-base-used-reconditioned/"
@@ -936,7 +936,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/795ba7156b7390-36-x-36-Square-Bar-Height-Pedestal-Table-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/795ba7156b7390c9ae605aed7b96b1c91aca64d12c7da813e67b1630e9a7df01.webp",
             "alt": "Professionally reconditioned 36-inch square bar-height table with a heavy-duty black cast iron pedestal base."
           },
           "href": "commerce:/product/36x36-square-bar-height-pedestal-table-used-reconditioned/"
@@ -949,7 +949,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/21d82c3cb51f22-A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/21d82c3cb51f22e78064f6f43d8dd89231d4007765f110e6b6c39f99ef8a0048.webp",
             "alt": "Group view of reconditioned A.C. Furniture stools ready for bar or restaurant install."
           },
           "href": "commerce:/product/reconditioned-ac-furniture-brown-upholstered-commercial-barstool/"
@@ -962,7 +962,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ea3adb237fbd1a-60-Round-Laminate-Dining-Table-with-Pedestal-Base-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ea3adb237fbd1a96f8d032dfb9e44235f30166be9c3b63748d91df7d5c9468cb.webp",
             "alt": "60\" round laminate dining table full view"
           },
           "href": "commerce:/product/reconditioned-60-inch-round-laminate-pedestal-dining-table/"
@@ -975,7 +975,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/87398672cbb3d6-Square-to-Round-Converging-Pedestal-Dining-Table-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/87398672cbb3d6845e0874db74c1d55c6969db133426ddd59e57576849240422.webp",
             "alt": "Professionally reconditioned square-to-round converging dining table shown in both 36\" square and 51\" round configurations."
           },
           "href": "commerce:/product/reconditioned-square-to-round-converging-pedestal-dining-table/"
@@ -988,7 +988,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/462a13a469cda6-A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/462a13a469cda6d72d98e5df80c7df3839956f801ad1a4076f8a3ebf75a6bfe0.webp",
             "alt": "Professionally reconditioned A.C. Furniture fully upholstered commercial dining chair with dark wood frame."
           },
           "href": "commerce:/product/reconditioned-ac-furniture-fully-upholstered-dining-chair/"
@@ -1001,7 +1001,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/e085259f70d555-Commercial-Plastic-Coated-Wire-or-Polymer-Modular-Shelv.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/e085259f70d555ffc703f9ec5ffecee0586313edf974ef1f15070f7f2198eb35.webp",
             "alt": "Professionally reconditioned commercial green plastic-coated wire shelving unit with four adjustable tiers."
           },
           "href": "commerce:/product/reconditioned-commercial-coated-polymer-modular-shelving/"
@@ -1014,7 +1014,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/57f005a92adc6b-Metro-Wall-Shelves-35.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/57f005a92adc6b29965307baee9501d7fa3d3f8f1b12e7cb664f44b98e655068.webp",
             "alt": "Green epoxy wall-mounted post wire shelving unit 35.5\" x 18\" full view"
           },
           "href": "commerce:/product/green-epoxy-wall-mounted-wire-shelving-for-sale/"
@@ -1027,7 +1027,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/57ae0b12d7707b-Metro-Racks-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/57ae0b12d7707b651bc5189d862a7ce428634c03bcd563638e91fe5b0aa67818.webp",
             "alt": "Green epoxy mobile wire shelving unit full view"
           },
           "href": "commerce:/product/green-epoxy-mobile-wire-shelving-unit-for-sale/"
@@ -1040,7 +1040,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b4089b4104df8e-Bread-wire-racks-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b4089b4104df8e481ecf04db56b69f51ddcb5df1fb40d105e2f5ec77b02242d9.webp",
             "alt": "3-tier slanted wire bread display rack full view"
           },
           "href": "commerce:/product/3-tier-slanted-wire-bread-display-rack-for-sale/"
@@ -1058,7 +1058,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/b22de959849e0f-Bread_Bagel-holders-49.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b22de959849e0f56c1a1de4652df45d5e70ce553e6c293181173574b814c9701.webp",
             "alt": "49.5\" stainless bread display merchandiser full view"
           },
           "href": "commerce:/product/49-5-stainless-bread-display-merchandiser-for-sale/"
@@ -1071,7 +1071,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/6f4efa4ced77de-Beige-dish-racks.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/6f4efa4ced77dea6cb72d487d58a51dd387909d38cc2dbea489ced2a86a9d768.webp",
             "alt": "Noble Warewashing full-size bowl rack full view"
           },
           "href": "commerce:/product/noble-warewashing-full-size-bowl-rack-for-sale/"
@@ -1084,7 +1084,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4aba6459bb5dc2-Booster-chairs.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/4aba6459bb5dc27c6455cce7c99288ad5d96d4c5de27faf92e55278c78b52d5b.webp",
             "alt": "Stackable restaurant high chair full view"
           },
           "href": "commerce:/product/stackable-restaurant-high-chair-for-sale/"
@@ -1097,7 +1097,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1e27bd16ffab43-Trash-bin-holders-44-x-24-x-46.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1e27bd16ffab4348d1ad77775064b21671ba552e6c95278f4b343ffde333df64.webp",
             "alt": "Double 35 gallon wood grain trash receptacle full view"
           },
           "href": "commerce:/product/double-35-gallon-wood-grain-trash-receptacle-for-sale/"
@@ -1110,7 +1110,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/3293258e7994ad-Caddy-23-x-15-x-10-and-paper-holder-16.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/3293258e7994adeeb5e2642e910f1d79e09a084f4031442bc47a363a9551c349.webp",
             "alt": "Stainless steel 6-compartment drop-in condiment caddy full view"
           },
           "href": "commerce:/product/stainless-steel-6-compartment-drop-in-condiment-caddy-for-sale/"
@@ -1128,7 +1128,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/95155532ad618e-Wall-mounted-hand-soap-dispenser-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/95155532ad618e7e77a82fafc00b5df3efd243bb62baa49b5b50c841b452c5c9.webp",
             "alt": "Wall mounted hand soap dispenser full view"
           },
           "href": "commerce:/product/wall-mounted-hand-soap-dispenser-for-sale/"
@@ -1141,7 +1141,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/fd773ee920b208-Water-filter-system.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/fd773ee920b20858bc48bad0f4f9d37d06566b39044276b52575f0ea57681238.webp",
             "alt": "Ecolab water filtration system full view"
           },
           "href": "commerce:/product/ecolab-water-filtration-system/"
@@ -1159,7 +1159,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/93bd932255d130-To-Go-Cart-48-x-17.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/93bd932255d1309ff39867052497fb8deb980791d01c683a2a79ed76d7746a58.webp",
             "alt": "To go cart 48x17.5x66 full view"
           },
           "href": "commerce:/product/to-go-cart-48x17-5x66-for-sale/"
@@ -1172,7 +1172,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/eb2ee3285ba5ef-Two-compartment-sink-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/eb2ee3285ba5ef82a80d86738f134d84246c355285e0fb6282d80ff506606d30.webp",
             "alt": "16-gauge two compartment sink with drainboard full view"
           },
           "href": "commerce:/product/16-gauge-two-compartment-sink-with-drainboard-for-sale/"
@@ -1190,7 +1190,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/7dfdfe3a5bd7cb-Hand-Sink-1-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/7dfdfe3a5bd7cb299d3dbc780e91929cc6d34826c4aaa877aa176338ae34d26b.webp",
             "alt": "Commercial hand sink full view"
           },
           "href": "commerce:/product/commercial-hand-sink-for-sale/"
@@ -1203,7 +1203,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/9d3fdd13fd39e2-Outdoor-Tables-24x24-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/9d3fdd13fd39e27a46671caafdca3c3d52a951536d454da332a9679f86139f90.webp",
             "alt": "24x24 black outdoor dining table full view"
           },
           "href": "commerce:/product/24x24-black-outdoor-dining-table-for-sale/"
@@ -1216,7 +1216,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/78965ebda34f03-Outdoor-chairs-1-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/78965ebda34f035f345cd76a34cd19c7181f834635bf59c80e70ab72c183c74c.webp",
             "alt": "Black outdoor dining chair full view"
           },
           "href": "commerce:/product/black-outdoor-dining-chair-for-sale/"
@@ -1229,7 +1229,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/ddaa5afe03b1c0-Wooden-chairs-with-vynyl-brown-seat-fabric-colored-back.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ddaa5afe03b1c0fdd3bb6f6ed85a2141dbeaef2e9b60ea43ea0c0cf25fcde9fe.webp",
             "alt": "Wooden chair with vinyl brown seat and fabric back full view"
           },
           "href": "commerce:/product/wooden-chairs-with-vinyl-seat-and-fabric-back-for-sale/"
@@ -1242,7 +1242,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1e46549630b525-Wooden-chairs-with-vynyl-brown-seat-1-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1e46549630b52557d4a654f0e82d0bfee2886167177e90c1394abd6ab9e97548.webp",
             "alt": "Professionally reconditioned wooden restaurant chair with a padded brown vinyl seat."
           },
           "href": "commerce:/product/wood-restaurant-chairs-for-sale/"
@@ -1255,7 +1255,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/297a5a6907a4d6-Conference-table-32x96-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/297a5a6907a4d68c5d0adacbc16b3a250d0c2642546fa5fa99900e619476b58d.webp",
             "alt": "Ten person long wooden conference table full view"
           },
           "href": "commerce:/product/ten-person-long-wooden-conference-table-for-sale/"
@@ -1268,7 +1268,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1bef36b5b5232c-Four-top-booth-table-dark-brown-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1bef36b5b5232c2ba318b0bb489aec9cb35c9432ee8fec4628d0fff649e23e11.webp",
             "alt": "Four-top booth table dark brown full view"
           },
           "href": "commerce:/product/four-top-booth-table-dark-brown-for-sale/"
@@ -1281,7 +1281,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/668e52e7a93678-Four-top-circle-tables-with-X-base-30-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/668e52e7a93678d4d52bd6260c57c40a58005e48d5e4a883b8dee5d282db163b.webp",
             "alt": "Four-top circle table with x-base full view"
           },
           "href": "commerce:/product/four-top-circle-table-with-x-base-30-for-sale/"
@@ -1294,7 +1294,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/75b7dda039186a-4-top-30x48-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/75b7dda039186a792ab5ac1c3b2e187e3d9565bbcfe8bc26b11ada59ef56d826.webp",
             "alt": "Four-top rectangle table with x-base full view"
           },
           "href": "commerce:/product/four-top-rectangle-table-with-x-base-for-sale/"
@@ -1307,7 +1307,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f8a0352c497088-4-top-24x48-2.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f8a0352c497088183b71557276005ed05e1ef8a4dbf29b6b752de83ec82606ad.webp",
             "alt": "Four top rectangle table with T base full view"
           },
           "href": "commerce:/product/four-top-rectangle-table-with-t-base-for-sale/"
@@ -1320,7 +1320,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/cc423a9b160942-Table-Tops-30x30-2B.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/cc423a9b16094284137e08f3e1be39a38a979f05231873237aed5237ad6b2766.webp",
             "alt": "30x30 two-top table with x-base full view"
           },
           "href": "commerce:/product/30x30-two-top-table-with-x-base-for-sale/"
@@ -1333,7 +1333,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/e26aa59e851bbf-Table-Tops-24x24-B.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/e26aa59e851bbf81e63a18d6367af336b402cbf210f41704b26400cfb2aae7b1.webp",
             "alt": "24x24 two-top table with x-base full view"
           },
           "href": "commerce:/product/24x24-two-top-table-with-x-base-for-sale/"
@@ -1346,7 +1346,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/0cae7567855274-Double-Banquette-96-x-47-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/0cae7567855274ee5da1ac7efdfdafb7816e736a4f55db018a04a417a3b45c1b.webp",
             "alt": "Double banquette 60x47 full view"
           },
           "href": "commerce:/product/double-banquettes-60x47-for-sale-2/"
@@ -1359,7 +1359,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/8ce92de6ef0a17-Double-Banquette-60-x-47-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/8ce92de6ef0a171befaa5a7c99ba164b9e69164283310a756c665f420150407e.webp",
             "alt": "Double banquette 60x47 full view"
           },
           "href": "commerce:/product/double-banquettes-60x47-for-sale/"
@@ -1372,7 +1372,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f2460890a6d2bc-Single-Banquette-91-x-47-1A.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f2460890a6d2bcf64a227d447f432b04bc0ee1f64eca6b432c3476e769577bfb.webp",
             "alt": "Single banquette 91x47 full view"
           },
           "href": "commerce:/product/single-banquettes-91x47-for-sale/"
@@ -1385,7 +1385,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/edade793e154d1-Double-Booth-Red-48-x-47-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/edade793e154d16b5f4ff95e0311bf9a0749c313cb8482f33a51ee7b981b6ad0.webp",
             "alt": "Double red booth 48x47 full view"
           },
           "href": "commerce:/product/double-red-booth-48x47-for-sale/"
@@ -1398,7 +1398,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/8624e5c75895bb-Single-Booth-Red-48-x-47-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/8624e5c75895bbdd9d6d4c5fa877f027f8f7331e8d1d4f528773d71fd1c8d1e6.webp",
             "alt": "Single red booth 48x47 full view"
           },
           "href": "commerce:/product/single-red-booth-48x47-for-sale/"
@@ -1411,7 +1411,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/1a3ad3427abc5b-Double-Booth-Yellow-48-x-47-1-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1a3ad3427abc5b7e8bee24dba0e62777c3d378d5f10edd9adb538b614a9b3697.webp",
             "alt": "Double yellow booth 48x47 full view"
           },
           "href": "commerce:/product/double-yellow-booth-48x47-for-sale/"
@@ -1424,7 +1424,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/37d2e17caada6b-Single-Booth-Yellow-48-x-47-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/37d2e17caada6b61fa1484c6ed3e6fd2d6a51cb218e262a1ba99822d8fe76c25.webp",
             "alt": "Single yellow booth 48x47 full view"
           },
           "href": "commerce:/product/single-yellow-booth-48x47-for-sale/"
@@ -1437,7 +1437,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/9d572306571bf8-30x48-Gray-Slatted-Outdoor-Table-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/9d572306571bf8e94aaa216fb74c255193b19d922da3a21712f95fc30f16bcdf.webp",
             "alt": "30x48 gray slatted outdoor table full view"
           },
           "href": "commerce:/product/30x48-gray-slatted-outdoor-table-for-sale/"

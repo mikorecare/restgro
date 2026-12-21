@@ -17,4 +17,4 @@ export async function pageMetadata(path: string): Promise<Metadata> {
   };
 }
 export const serviceSlugs = ["phone-consultation", "service-plans-autocad-drawings", "equipment-estimate-quotation", "on-site-survey-services", "delivery-service"] as const;
-export const dedicatedRoutePaths = new Set<string>(["/", "/about-us/", "/services/", "/shop/", ...serviceSlugs.map(slug => `/services/${slug}/`)]);
+export const dedicatedRoutePaths = new Set<string>(["/", "/about-us/", "/services/", "/shop/", "/used-reconditioned-equipment/", ...serviceSlugs.map(slug => `/services/${slug}/`)]);

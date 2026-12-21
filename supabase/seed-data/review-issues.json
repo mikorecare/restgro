@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "review_alias",
+    "product_key": "green-epoxy-5-shelf-wire-shelving-units-for-sale",
+    "catalog_id": 6,
+    "reason": "Name variant and different image; matching shelving price and source."
+  },
+  {
+    "kind": "legacy_only_blog",
+    "key": "how-to-choose-the-right-restaurant-equipment-for-your-business",
+    "reason": "WordPress article has no current dedicated Blog card; retain for review, not automatic publishing."
+  }
+]

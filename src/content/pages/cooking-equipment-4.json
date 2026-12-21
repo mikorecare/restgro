@@ -183,7 +183,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/30c77496531fc4-36_-x-18_-x-29_-Green-Epoxy-5-Shelf-Wire-Shelving-Unit-.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/30c77496531fc4f211dfd67f9b7c290b505e9a70b37a3eabfb6b984b797f5136.webp",
             "alt": "36\" x 18\" x 29\" green epoxy 5 shelf storage unit"
           },
           "href": "commerce:/product/green-epoxy-5-shelf-wire-shelving-units-for-sale/"

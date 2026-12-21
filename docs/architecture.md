@@ -11,3 +11,8 @@ The Home hero lives in `src/components/home/Hero.tsx`. It owns the showroom wrap
 FeaturedInventory owns both Home product rows and reads `home/products.json`. Its scoped inventory styles are in `src/app/home.css`; product images use containment and existing native preview dialogs remain connected through layout interactions. Shop cards are independent.
 
 WhyChooseRestGro stores its values in RESTGRO reading order. Its colocated CSS module uses column-first grid placement above 760px to preserve the original REST / GRO columns; mobile inherits the single-column layout in home.css.
+
+
+Business JSON is now grouped under `src/content/data/`; the local provider scans its service, blog, job and vendor document folders plus `src/content/pages/`. Navigation, static pages and rendering remain local. The review export under `supabase/seed-data/` is not a runtime content source. See `docs/CONTENT-MIGRATION.md`.
+
+Phase 3B introduces live anonymous Supabase reads for the canonical catalog and service/FAQ sections, preserving static export. See [SUPABASE_LIVE_READS.md](SUPABASE_LIVE_READS.md) for deployment, ownership and review limitations. Local route/metadata documents are retained for now.

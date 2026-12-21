@@ -1,0 +1,26 @@
+[
+  {
+    "title": "\"A Great Find\"",
+    "quote": "\"These guys are great. Prices are the best and fast install, great support. Thanks.\"",
+    "portrait": "/assets/6ae2e6a8a1a9e5-Test3.webp",
+    "fallback": "/restgro/rick.webp",
+    "name": "Rick Benninghove",
+    "place": "Sarasota, FL"
+  },
+  {
+    "title": "\"Great deals\"",
+    "quote": "\"Great deals, great products, and great people to work worth! I highly recommend working with them.\"",
+    "portrait": "/assets/5d03d31f248537-Test1.webp",
+    "fallback": "",
+    "name": "J. Craig",
+    "place": "Colorado Springs, CO"
+  },
+  {
+    "title": "\"Always good prices\"",
+    "quote": "\"I have bought equipment from RestGro over a dozen times. Always good prices, good service and good selection. I supply all my locations.\"",
+    "portrait": "/assets/329a29011374f5-Test2.webp",
+    "fallback": "",
+    "name": "Rafael Romo",
+    "place": "Bradenton, Sarasota, Palmetto and Naples"
+  }
+]

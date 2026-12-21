@@ -47,6 +47,7 @@ export default async function Page(props: Props) {
       />
       <Sections
         sections={p.sections}
+        pageKey={p.id==="home-3"?"frequently-asked-questions":p.slug.replace(/^\/|\/$/g,"")}
         site={site}
         contact={[
           "contact-us",

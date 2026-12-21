@@ -1,4 +1,3 @@
-import catalog from "../products/catalog.json";
 export const stops = [
   {
     name: "Entrance",
@@ -48,18 +47,14 @@ export const welcome =
 export const shopPath = "/shop/",
   servicePath = "/services/";
 export const products = [
-  { zone: 2, id: 14, x: 36, y: 58, label: "Convection oven" },
-  { zone: 2, id: 15, x: 61, y: 62, label: "Charbroiler" },
-  { zone: 2, id: 17, x: 87, y: 58, label: "Meat slicer" },
-  { zone: 3, id: 0, x: 14, y: 52, label: "Soda dispenser" },
-  { zone: 3, id: 5, x: 33, y: 56, label: "Sheet pan rack" },
-  { zone: 3, id: 8, x: 55, y: 52, label: "Wire shelving" },
-  { zone: 3, id: 9, x: 82, y: 56, label: "Walk-in cooler" },
-].map((item) => {
-  const record = catalog.find((p) => p.id === item.id);
-  if (!record) throw Error("Missing catalog product " + item.id);
-  return { ...item, record };
-});
+  { zone: 2, id: 14, productKey: "catalog-14" , x: 36, y: 58, label: "Convection oven" },
+  { zone: 2, id: 15, productKey: "catalog-15" , x: 61, y: 62, label: "Charbroiler" },
+  { zone: 2, id: 17, productKey: "catalog-17" , x: 87, y: 58, label: "Meat slicer" },
+  { zone: 3, id: 0, productKey: "hoshizaki-soda-dispenser-with-ice-bin-used-reconditioned" , x: 14, y: 52, label: "Soda dispenser" },
+  { zone: 3, id: 5, productKey: "commercial-aluminum-rolling-sheet-pan-rack" , x: 33, y: 56, label: "Sheet pan rack" },
+  { zone: 3, id: 8, productKey: "36-x-16-x-72-chrome-5-shelf-wire-shelving-unit-for-sale" , x: 55, y: 52, label: "Wire shelving" },
+  { zone: 3, id: 9, productKey: "reconditioned-ics-idt927-walk-in-combo-cooler-freezer" , x: 82, y: 56, label: "Walk-in cooler" },
+];
 export const services = [
   { slug: "phone-consultation", text: "Phone Consultation", x: 28, y: 54 },
   {

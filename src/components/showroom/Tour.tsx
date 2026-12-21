@@ -418,7 +418,7 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
         {failed && (
           <p role="alert">This view could not load. Please try again.</p>
         )}
-        <Directory key={zone} zone={zone} choose={choose} navigate={setDestination} />
+        <Directory zone={zone} choose={choose} navigate={setDestination} />
       </div>
       {destination && <Destination info={destination} close={() => setDestination(null)} />}
       {selected !== null && (

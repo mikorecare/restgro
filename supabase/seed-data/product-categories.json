@@ -1,0 +1,260 @@
+[
+  {
+    "key": "beverage-equipment/beverage-dispensers",
+    "name": "Beverage Dispensers",
+    "source_path": "beverage-equipment/beverage-dispensers",
+    "cover_image": null
+  },
+  {
+    "key": "beverage-equipment",
+    "name": "Beverage Equipment",
+    "source_path": "beverage-equipment",
+    "cover_image": null
+  },
+  {
+    "key": "commercial-cooking-equipment",
+    "name": "Commercial Cooking Equipment",
+    "source_path": "commercial-cooking-equipment",
+    "cover_image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/bd924c9b8ab5a338e3a6f4f0c71e4d08018cb065377adcb8543adbd4aac853bb.webp"
+  },
+  {
+    "key": "refrigeration-equipment",
+    "name": "Commercial Refrigeration",
+    "source_path": "refrigeration-equipment",
+    "cover_image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1ce8aee0de312e7bcfb004205fc975cd24c2ea0eab8fd94d598c952e8e777d13.webp"
+  },
+  {
+    "key": "food-warming-holding/commercial-food-warmers",
+    "name": "Commercial Food Warmers",
+    "source_path": "food-warming-holding/commercial-food-warmers",
+    "cover_image": null
+  },
+  {
+    "key": "commercial-cooking-equipment/commercial-kitchen-equipment-cooking-equipment",
+    "name": "Commercial Kitchen Equipment",
+    "source_path": "commercial-cooking-equipment/commercial-kitchen-equipment-cooking-equipment",
+    "cover_image": null
+  },
+  {
+    "key": "refrigeration-equipment/commercial-pass-through-refrigerators",
+    "name": "Commercial Pass-Through Refrigerators",
+    "source_path": "refrigeration-equipment/commercial-pass-through-refrigerators",
+    "cover_image": null
+  },
+  {
+    "key": "commercial-cooking-equipment/commercial-kitchen-equipment-cooking-equipment/cleaning-sanitation",
+    "name": "Cleaning & Sanitation",
+    "source_path": "commercial-cooking-equipment/commercial-kitchen-equipment-cooking-equipment/cleaning-sanitation",
+    "cover_image": null
+  },
+  {
+    "key": "storage-handling/cabinets-cupboards",
+    "name": "Cabinets & Cupboards",
+    "source_path": "storage-handling/cabinets-cupboards",
+    "cover_image": null
+  },
+  {
+    "key": "commercial-cooking-equipment/baking-equipment",
+    "name": "Baking Equipment",
+    "source_path": "commercial-cooking-equipment/baking-equipment",
+    "cover_image": null
+  },
+  {
+    "key": "refrigeration-equipment/commercial-reach-in-refrigerators",
+    "name": "Commercial Reach-In Refrigerators",
+    "source_path": "refrigeration-equipment/commercial-reach-in-refrigerators",
+    "cover_image": null
+  },
+  {
+    "key": "refrigeration-equipment/refrigeration/commercial-freezers",
+    "name": "Commercial Freezers",
+    "source_path": "refrigeration-equipment/refrigeration/commercial-freezers",
+    "cover_image": null
+  },
+  {
+    "key": "refrigeration-equipment/refrigeration/bottle-coolers",
+    "name": "Bottle Coolers",
+    "source_path": "refrigeration-equipment/refrigeration/bottle-coolers",
+    "cover_image": null
+  },
+  {
+    "key": "food-warming-holding/countertop-warmers",
+    "name": "Countertop Warmers",
+    "source_path": "food-warming-holding/countertop-warmers",
+    "cover_image": null
+  },
+  {
+    "key": "food-prep-processing/food-prep-equipment/dough-mixers",
+    "name": "Dough Mixers",
+    "source_path": "food-prep-processing/food-prep-equipment/dough-mixers",
+    "cover_image": null
+  },
+  {
+    "key": "food-prep-processing",
+    "name": "Food Prep & Processing",
+    "source_path": "food-prep-processing",
+    "cover_image": null
+  },
+  {
+    "key": "commercial-cooking-equipment/cooking-equipment/commercial-deep-fryers",
+    "name": "Commercial Deep Fryers",
+    "source_path": "commercial-cooking-equipment/cooking-equipment/commercial-deep-fryers",
+    "cover_image": null
+  },
+  {
+    "key": "commercial-cooking-equipment/cooking-equipment/commercial-griddles",
+    "name": "Commercial Griddles",
+    "source_path": "commercial-cooking-equipment/cooking-equipment/commercial-griddles",
+    "cover_image": null
+  },
+  {
+    "key": "commercial-cooking-equipment/commercial-kitchen-equipment-cooking-equipment/warewashing-sanitation/commercial-dishwashers",
+    "name": "Commercial Dishwashers",
+    "source_path": "commercial-cooking-equipment/commercial-kitchen-equipment-cooking-equipment/warewashing-sanitation/commercial-dishwashers",
+    "cover_image": null
+  },
+  {
+    "key": "refrigeration-equipment/refrigeration/commercial-ice-machines",
+    "name": "Commercial Ice Machines",
+    "source_path": "refrigeration-equipment/refrigeration/commercial-ice-machines",
+    "cover_image": null
+  },
+  {
+    "key": "refrigeration-equipment/commercial-buffets-cold-food-tables",
+    "name": "Commercial Buffets & Cold Food Tables",
+    "source_path": "refrigeration-equipment/commercial-buffets-cold-food-tables",
+    "cover_image": null
+  },
+  {
+    "key": "food-warming-holding/drop-in-food-warmers",
+    "name": "Drop-In Food Warmers",
+    "source_path": "food-warming-holding/drop-in-food-warmers",
+    "cover_image": null
+  },
+  {
+    "key": "bar-equipment",
+    "name": "Bar Equipment",
+    "source_path": "bar-equipment",
+    "cover_image": null
+  },
+  {
+    "key": "commercial-cooking-equipment/business-industrial",
+    "name": "Business & Industrial",
+    "source_path": "commercial-cooking-equipment/business-industrial",
+    "cover_image": null
+  },
+  {
+    "key": "food-prep-processing/food-prep-equipment/bread-slicers",
+    "name": "Bread Slicers",
+    "source_path": "food-prep-processing/food-prep-equipment/bread-slicers",
+    "cover_image": null
+  },
+  {
+    "key": "storage-handling/shelving",
+    "name": "Shelving",
+    "source_path": "storage-handling/shelving",
+    "cover_image": null
+  },
+  {
+    "key": "commercial-cooking-equipment/commercial-kitchen-equipment-cooking-equipment/racks-shelving-storage",
+    "name": "Racks, Shelving & Storage",
+    "source_path": "commercial-cooking-equipment/commercial-kitchen-equipment-cooking-equipment/racks-shelving-storage",
+    "cover_image": null
+  },
+  {
+    "key": "restaurant-furniture-decor/furniture-restaurant-furniture-decor",
+    "name": "Furniture",
+    "source_path": "restaurant-furniture-decor/furniture-restaurant-furniture-decor",
+    "cover_image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f79cfd8e295425f6393138455163fb8ac1d9a269f1b43da65a5d7de07b23f1a5.webp"
+  },
+  {
+    "key": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/beverage-service-display",
+    "name": "Beverage Service & Display",
+    "source_path": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/beverage-service-display",
+    "cover_image": null
+  },
+  {
+    "key": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/display-cases-merchandising",
+    "name": "Display Cases & Merchandising",
+    "source_path": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/display-cases-merchandising",
+    "cover_image": null
+  },
+  {
+    "key": "commercial-cooking-equipment/commercial-kitchen-equipment-cooking-equipment/cookware-bakeware",
+    "name": "Cookware & Bakeware",
+    "source_path": "commercial-cooking-equipment/commercial-kitchen-equipment-cooking-equipment/cookware-bakeware",
+    "cover_image": null
+  },
+  {
+    "key": "business-industrial-2/office-equipment-supplies/telephones-communication/landline-phones",
+    "name": "Landline Phones",
+    "source_path": "business-industrial-2/office-equipment-supplies/telephones-communication/landline-phones",
+    "cover_image": null
+  },
+  {
+    "key": "business-industrial-2/facility-maintenance-safety",
+    "name": "Facility Maintenance & Safety",
+    "source_path": "business-industrial-2/facility-maintenance-safety",
+    "cover_image": null
+  },
+  {
+    "key": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/lighting-electrical/commercial-monitors-displays",
+    "name": "Commercial Monitors & Displays",
+    "source_path": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/lighting-electrical/commercial-monitors-displays",
+    "cover_image": null
+  },
+  {
+    "key": "business-industrial-2",
+    "name": "Business & Industrial",
+    "source_path": "business-industrial-2",
+    "cover_image": null
+  },
+  {
+    "key": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/booths",
+    "name": "Booths",
+    "source_path": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/booths",
+    "cover_image": null
+  },
+  {
+    "key": "storage-handling/racks",
+    "name": "Racks",
+    "source_path": "storage-handling/racks",
+    "cover_image": null
+  },
+  {
+    "key": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/chairs",
+    "name": "Chairs",
+    "source_path": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/chairs",
+    "cover_image": null
+  },
+  {
+    "key": "commercial-cooking-equipment/baking-equipment/bakery-display-cases",
+    "name": "Bakery Display Cases",
+    "source_path": "commercial-cooking-equipment/baking-equipment/bakery-display-cases",
+    "cover_image": null
+  },
+  {
+    "key": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/commercial-water-filtration",
+    "name": "Commercial Water Filtration",
+    "source_path": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/commercial-water-filtration",
+    "cover_image": null
+  },
+  {
+    "key": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/commercial-sinks",
+    "name": "Commercial Sinks",
+    "source_path": "restaurant-furniture-decor/furniture-restaurant-furniture-decor/commercial-sinks",
+    "cover_image": null
+  },
+  {
+    "key": "stainless-steel-tables-workstations",
+    "name": "Stainless Steel Tables & Workstations",
+    "source_path": null,
+    "cover_image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/a0b49bf93a0564daad7f490bb2addbfa068d6e5c25d0fcf925fe0bb8eb7306e9.webp"
+  },
+  {
+    "key": "tables-workstations",
+    "name": "Tables & Workstations",
+    "source_path": null,
+    "cover_image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/8f4b7f57735f444a2c3a20f15c89ce86d7700a65257a3ad1babc4e726cd344ef.webp"
+  }
+]

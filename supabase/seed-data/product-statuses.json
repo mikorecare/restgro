@@ -1,0 +1,17 @@
+[
+  {
+    "key": "unverified"
+  },
+  {
+    "key": "available"
+  },
+  {
+    "key": "reserved"
+  },
+  {
+    "key": "sold"
+  },
+  {
+    "key": "archived"
+  }
+]

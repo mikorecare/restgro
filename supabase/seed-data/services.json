@@ -1,0 +1,753 @@
+[
+  {
+    "key": "delivery-service",
+    "name": "Delivery Service",
+    "description": "Precision handling for your high-value culinary equipment. From warehouse to kitchen line, we ensure a seamless transition.",
+    "seo": {
+      "title": "Commercial Restaurant Equipment Delivery Service | RestGro",
+      "description": "Professional delivery services for commercial kitchen equipment in Moultrie, GA. Specialized transport for refrigeration, ranges, and prep tables. Reliable, safe, and job-site ready.",
+      "image": "/assets/46de8f568dab19-Delivery-Service-1.webp"
+    },
+    "status": "published",
+    "sections": [
+      {
+        "source_id": "services_delivery-service-c86dd4a",
+        "items": [
+          {
+            "type": "h2",
+            "text": "Fast & Reliable Equipment Delivery"
+          },
+          {
+            "type": "p",
+            "text": "At RestGro, we deliver new, used, and reconditioned equipment straight to your facility—fast, safe, and on time."
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/46de8f568dab19-Delivery-Service-1.webp",
+              "alt": "Delivery Service"
+            }
+          }
+        ]
+      },
+      {
+        "source_id": "services_delivery-service-9f04ae4",
+        "items": [
+          {
+            "type": "h2",
+            "text": "What’s Included?"
+          },
+          {
+            "type": "h3",
+            "text": "Delivery to your business location"
+          },
+          {
+            "type": "h3",
+            "text": "Safe packaging to protect during transit"
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/a28f080ba38d55-18.webp",
+              "alt": "Expert Guidance"
+            }
+          },
+          {
+            "type": "h3",
+            "text": "Flexible scheduling that fits your timeline"
+          },
+          {
+            "type": "h3",
+            "text": "Local & regional coverage for foodservice facilities"
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/cb8bf1ada222eb-27.webp",
+              "alt": "Reliable Delivery"
+            }
+          },
+          {
+            "type": "h3",
+            "text": "Delivery for all equipment sizes (from fryers to walk-ins)"
+          }
+        ]
+      },
+      {
+        "source_id": "services_delivery-service-708a0c9",
+        "items": [
+          {
+            "type": "h2",
+            "text": "When to Choose Delivery-Only?"
+          },
+          {
+            "type": "h3",
+            "text": "Our delivery-only option is perfect if:"
+          },
+          {
+            "type": "p",
+            "text": "1. You already have an installer or contractor."
+          },
+          {
+            "type": "p",
+            "text": "2. You’re replacing a single piece of equipment."
+          },
+          {
+            "type": "p",
+            "text": "3. You want equipment fast without setup services"
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+              "alt": ""
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "equipment-estimate-quotation",
+    "name": "Equipment Estimate & Quotation",
+    "description": "Precision budgeting and comprehensive equipment lists for your commercial kitchen.",
+    "seo": {
+      "title": "Equipment Estimate & Quotation | RestGro",
+      "description": "Get a precise commercial kitchen equipment estimate for your project. RestGro provides detailed quotations for restaurants, grocery stores, and catering facilities to ensure your budget stays on track.",
+      "image": "/assets/0236fe5a067b40-engroupcafe0020.webp"
+    },
+    "status": "published",
+    "sections": [
+      {
+        "source_id": "services_equipment-estimate-quotation-c86dd4a",
+        "items": [
+          {
+            "type": "h2",
+            "text": "Know the Real Cost Before You Build"
+          },
+          {
+            "type": "p",
+            "text": "One of the most challenging aspects of opening or expanding a foodservice business is understanding the true costs of equipment. RestGro makes it easy with transparent, tailored estimates and quotes."
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/0236fe5a067b40-engroupcafe0020.webp",
+              "alt": ""
+            }
+          }
+        ]
+      },
+      {
+        "source_id": "services_equipment-estimate-quotation-9f04ae4",
+        "items": [
+          {
+            "type": "h2",
+            "text": "Why Request an Estimate?"
+          },
+          {
+            "type": "h3",
+            "text": "Accurate Cost Planning"
+          },
+          {
+            "type": "p",
+            "text": "Itemized quotes prevent surprise costs"
+          },
+          {
+            "type": "h3",
+            "text": "Flexible Options"
+          },
+          {
+            "type": "h3",
+            "text": "Expert Guidance"
+          },
+          {
+            "type": "p",
+            "text": "Recommendations matched to your space & workflow"
+          },
+          {
+            "type": "h3",
+            "text": "Time-Saving"
+          },
+          {
+            "type": "p",
+            "text": "Clear pricing lets you move forward with confidence"
+          }
+        ]
+      },
+      {
+        "source_id": "services_equipment-estimate-quotation-708a0c9",
+        "items": [
+          {
+            "type": "h2",
+            "text": "What’s Included?"
+          },
+          {
+            "type": "p",
+            "text": "Itemized equipment list"
+          },
+          {
+            "type": "p",
+            "text": "Pricing for new, used & reconditioned units"
+          },
+          {
+            "type": "p",
+            "text": "Delivery cost breakdown"
+          },
+          {
+            "type": "p",
+            "text": "Optional add-ons (warranties, service plans, etc.)"
+          },
+          {
+            "type": "p",
+            "text": "Integration with your Food Service Plan"
+          },
+          {
+            "type": "h2",
+            "text": "How It Works?"
+          },
+          {
+            "type": "p",
+            "text": "1. Share your project details & budget goals"
+          },
+          {
+            "type": "p",
+            "text": "2. We review & recommend the right mix of equipment"
+          },
+          {
+            "type": "p",
+            "text": "3. Receive a detailed, transparent quotation"
+          },
+          {
+            "type": "p",
+            "text": "4. Approve & move forward with installation support"
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+              "alt": ""
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "on-site-survey-services",
+    "name": "On-Site Survey Services",
+    "description": "Precision starts on the floor. Detailed site analysis for flawless kitchen installations.",
+    "seo": {
+      "title": "On-site Survey Services | RestGro",
+      "description": "Ensure precision from the start. RestGro provides professional on-site surveys and field measurements for restaurants and grocery stores to guarantee your AutoCAD plans fit your physical space perfectly.",
+      "image": "/assets/67c7566bffd27c-Onsite-Survey-Services.webp"
+    },
+    "status": "published",
+    "sections": [
+      {
+        "source_id": "services_on-site-survey-services-c86dd4a",
+        "items": [
+          {
+            "type": "h2",
+            "text": "Build with Accuracy, Build with Confidence"
+          },
+          {
+            "type": "p",
+            "text": "Every successful project begins with accurate information. At RestGro, our on-site survey and measurement services provide the foundation to design and equip your restaurant, café, grocery store, convenience store, or catering facility with confidence."
+          },
+          {
+            "type": "p",
+            "text": "Why It Matters"
+          },
+          {
+            "type": "p",
+            "text": "An on-site survey prevents costly errors and delays. With accurate details, we create Food Service Plans and CAD drawings that align with your facility’s real-world conditions."
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/67c7566bffd27c-Onsite-Survey-Services.webp",
+              "alt": "Onsite-Survey Services"
+            }
+          }
+        ]
+      },
+      {
+        "source_id": "services_on-site-survey-services-f907de3",
+        "items": [
+          {
+            "type": "h2",
+            "text": "National Logistics & Service Coverage"
+          },
+          {
+            "type": "p",
+            "text": "From our regional hubs to your kitchen doors. We navigate the complexities of heavy equipment transport with dedicated freight routes across Florida, Georgia, North Carolina, South Carolina, Alabama, Mississippi, Virginia, ensuring your units arrive calibrated, secure, and ready for service."
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/124e1710a1f238-MAP-1024x576.webp",
+              "alt": ""
+            }
+          }
+        ]
+      },
+      {
+        "source_id": "services_on-site-survey-services-9f04ae4",
+        "items": [
+          {
+            "type": "h2",
+            "text": "What We Do During an On-Site Survey"
+          },
+          {
+            "type": "h3",
+            "text": "Detailed Measurements"
+          },
+          {
+            "type": "p",
+            "text": "Precise dimensions of your space to eliminate guesswork"
+          },
+          {
+            "type": "h3",
+            "text": "Site Photos & Documentation"
+          },
+          {
+            "type": "p",
+            "text": "High-quality images and notes for design & equipment planning"
+          },
+          {
+            "type": "h3",
+            "text": "Infrastructure Review"
+          },
+          {
+            "type": "p",
+            "text": "Assessment of plumbing, electrical, and mechanical systems"
+          },
+          {
+            "type": "h3",
+            "text": "Space Optimization"
+          },
+          {
+            "type": "p",
+            "text": "Recommendations for workflow efficiency, safety & compliance"
+          }
+        ]
+      },
+      {
+        "source_id": "services_on-site-survey-services-708a0c9",
+        "items": [
+          {
+            "type": "h2",
+            "text": "Benefits of Choosing RestGro"
+          },
+          {
+            "type": "p",
+            "text": "Save time & money by avoiding rework and redesigns"
+          },
+          {
+            "type": "p",
+            "text": "Ensure compliance with codes & health regulations"
+          },
+          {
+            "type": "p",
+            "text": "Tailored layouts for your actual space, not generic templates"
+          },
+          {
+            "type": "p",
+            "text": "Smooth transition from design → delivery"
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+              "alt": ""
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "phone-consultation",
+    "name": "Phone Consultation",
+    "description": "Expert guidance for your food service project, just a call away.",
+    "seo": {
+      "title": "Expert Food Service Consultation | Free Project Guidance | RestGro",
+      "description": "Start your project with expert guidance. RestGro offers professional phone consultations for restaurant, grocery, and catering kitchen plans. Get the expertise you need to succeed.",
+      "image": "/assets/01267459f92401-a-woman-in-glasses-is-talking-on-the-phone-free-photo-1.webp"
+    },
+    "status": "published",
+    "sections": [
+      {
+        "source_id": "services_phone-consultation-c86dd4a",
+        "items": [
+          {
+            "type": "h2",
+            "text": "One Call Can Save You Time, Money, and Headaches."
+          },
+          {
+            "type": "p",
+            "text": "Not sure where to start with your restaurant or grocery store project? Our expert team is ready to guide you step by step. With a quick phone consultation, you’ll get clarity on design, equipment, and planning—so you can move forward with confidence."
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/01267459f92401-a-woman-in-glasses-is-talking-on-the-phone-free-photo-1.webp",
+              "alt": ""
+            }
+          }
+        ]
+      },
+      {
+        "source_id": "services_phone-consultation-9f04ae4",
+        "items": [
+          {
+            "type": "h2",
+            "text": "What’s Included in a RestGro Phone Consultation"
+          },
+          {
+            "type": "p",
+            "text": "Our structured consultation process ensures you get the most value out of every minute on the call."
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/9f9f50ebf0732e-Coolio-with-Shadow.webp",
+              "alt": "RestGro Coolio showcasing premium top selling restaurant equipment in Moultrie GA"
+            }
+          },
+          {
+            "type": "h3",
+            "text": "Personalized project discussion"
+          },
+          {
+            "type": "h3",
+            "text": "Food Services Plans Interior Construction Documents 3D Conceptual Renderings"
+          },
+          {
+            "type": "h3",
+            "text": "Guidance on choosing used, reconditioned, or new equipment"
+          },
+          {
+            "type": "h3",
+            "text": "Tips to avoid costly installation mistakes"
+          },
+          {
+            "type": "h3",
+            "text": "Answers to all your questions from professionals"
+          }
+        ]
+      },
+      {
+        "source_id": "services_phone-consultation-708a0c9",
+        "items": [
+          {
+            "type": "h2",
+            "text": "Why Book a Consultation?"
+          },
+          {
+            "type": "p",
+            "text": "Save Time"
+          },
+          {
+            "type": "p",
+            "text": ": Get answers fast without endless research."
+          },
+          {
+            "type": "p",
+            "text": "Save Money"
+          },
+          {
+            "type": "p",
+            "text": ": Learn how to optimize layouts & purchases."
+          },
+          {
+            "type": "p",
+            "text": "Plan Better"
+          },
+          {
+            "type": "p",
+            "text": ": Align ideas with proven industry standards."
+          },
+          {
+            "type": "p",
+            "text": "Confidence"
+          },
+          {
+            "type": "p",
+            "text": ": Move forward backed by expert guidance."
+          },
+          {
+            "type": "h3",
+            "text": "How It Works?"
+          },
+          {
+            "type": "p",
+            "text": "1."
+          },
+          {
+            "type": "p",
+            "text": "Book a Call"
+          },
+          {
+            "type": "p",
+            "text": ": Choose your time slot"
+          },
+          {
+            "type": "p",
+            "text": "2."
+          },
+          {
+            "type": "p",
+            "text": "Tell Us Your Needs"
+          },
+          {
+            "type": "p",
+            "text": ": Share details about your project."
+          },
+          {
+            "type": "p",
+            "text": "3."
+          },
+          {
+            "type": "p",
+            "text": "Get Expert Guidance"
+          },
+          {
+            "type": "p",
+            "text": ": Speak directly with specialists."
+          },
+          {
+            "type": "p",
+            "text": "4."
+          },
+          {
+            "type": "p",
+            "text": ": Plan, purchase, or full project support."
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+              "alt": ""
+            }
+          },
+          {
+            "type": "p",
+            "text": "1."
+          },
+          {
+            "type": "p",
+            "text": ": Choose your preferred time slot."
+          },
+          {
+            "type": "p",
+            "text": "2."
+          },
+          {
+            "type": "p",
+            "text": ": Share a few details about your project."
+          },
+          {
+            "type": "p",
+            "text": "3."
+          },
+          {
+            "type": "p",
+            "text": ": Speak directly with our specialists."
+          },
+          {
+            "type": "p",
+            "text": "4."
+          },
+          {
+            "type": "p",
+            "text": ": Whether you need a food service plan, equipment, or full project support, we’ll guide you."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "service-plans-autocad-drawings",
+    "name": "Food Service Plans Interior Construction Documents 3D Conceptual Drawings",
+    "description": "Precision-engineered architectural blueprints and technical layouts for high-performance commercial kitchens.",
+    "seo": {
+      "title": "Restaurant Design, 3D Planning & Construction Docs | RestGro",
+      "description": "Professional restaurant design and planning in Moultrie, GA. Our all-in-one service includes 3D conceptual drawings, food service plans, and interior construction documents.",
+      "image": "/assets/e44d0b3293194a-e590ef7238de29c27f29cda24247b879.webp"
+    },
+    "status": "published",
+    "sections": [
+      {
+        "source_id": "services_service-plans-autocad-drawings-c86dd4a",
+        "items": [
+          {
+            "type": "h2",
+            "text": "Bring Your Vision to Life with Precision Plans"
+          },
+          {
+            "type": "p",
+            "text": "RestGro creates professional food service plans and construction documents that make building or remodeling your foodservice facility clear, organized, and stress-free."
+          },
+          {
+            "type": "p",
+            "text": "Unlike generic templates, our plans are built with real equipment, real measurements, and your real budget. We provide the planning and documentation needed to support your project — so your contractor can install with confidence."
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/e44d0b3293194a-e590ef7238de29c27f29cda24247b879.webp",
+              "alt": ""
+            }
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/d66e510a1df358-MSS-kitchen-design-blue-print.webp",
+              "alt": "MSS kitchen-design-blue-print"
+            }
+          }
+        ]
+      },
+      {
+        "source_id": "services_service-plans-autocad-drawings-9f04ae4",
+        "items": [
+          {
+            "type": "h2",
+            "text": "Why Choose RestGro Plans?"
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/9f9f50ebf0732e-Coolio-with-Shadow.webp",
+              "alt": "RestGro Coolio showcasing premium top selling restaurant equipment in Moultrie GA"
+            }
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/75b0d1328bdd12-4.webp",
+              "alt": "Comprehensive Planning"
+            }
+          },
+          {
+            "type": "h3",
+            "text": "Detailed Construction Drawings"
+          },
+          {
+            "type": "p",
+            "text": "Equipment, plumbing, electrical & mechanical layouts"
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/84658345d7c370-8.webp",
+              "alt": "Competitive Pricing"
+            }
+          },
+          {
+            "type": "h3",
+            "text": "Ready-to-Use Documents"
+          },
+          {
+            "type": "p",
+            "text": "Prepared for architects, engineers, and contractors"
+          },
+          {
+            "type": "h3",
+            "text": "On-Site Visits"
+          },
+          {
+            "type": "p",
+            "text": "Accurate measurements for tailored layouts"
+          },
+          {
+            "type": "h3",
+            "text": "Faster Approvals"
+          },
+          {
+            "type": "p",
+            "text": "Clear plans support permits & health department reviews"
+          },
+          {
+            "type": "h3",
+            "text": "Reduce Costly Errors"
+          },
+          {
+            "type": "p",
+            "text": "Precise planning minimizes rework and confusion"
+          }
+        ]
+      },
+      {
+        "source_id": "services_service-plans-autocad-drawings-708a0c9",
+        "items": [
+          {
+            "type": "h2",
+            "text": "Our Process"
+          },
+          {
+            "type": "p",
+            "text": "On-Site Assessment"
+          },
+          {
+            "type": "p",
+            "text": ": Measure, review, and document existing conditions"
+          },
+          {
+            "type": "p",
+            "text": "Custom Plan Design"
+          },
+          {
+            "type": "p",
+            "text": ": Layouts tailored to your space and workflow"
+          },
+          {
+            "type": "p",
+            "text": "Equipment Integration"
+          },
+          {
+            "type": "p",
+            "text": ": New, used, or reconditioned equipment included"
+          },
+          {
+            "type": "p",
+            "text": "Contractor-Ready Documents"
+          },
+          {
+            "type": "p",
+            "text": ": Clear specifications for installation by others"
+          },
+          {
+            "type": "h2",
+            "text": "Who Benefits?"
+          },
+          {
+            "type": "p",
+            "text": "Restaurants & Cafés"
+          },
+          {
+            "type": "p",
+            "text": "Grocery & Convenience Stores, Markets"
+          },
+          {
+            "type": "p",
+            "text": "Catering Facilities"
+          },
+          {
+            "type": "p",
+            "text": "Food Halls & Cloud Kitchens"
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+              "alt": ""
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

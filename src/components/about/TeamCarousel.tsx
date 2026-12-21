@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import team from "./team.json";
+import team from "@/content/data/team.json";
 
 export function TeamCarousel() {
   const [first, setFirst] = useState(0);

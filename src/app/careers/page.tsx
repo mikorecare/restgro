@@ -1,7 +1,7 @@
 import { Newsletter } from '@/components/layout/Marketing';
 import { CareersList } from '@/components/careers/CareersList';
 import { pageMetadata } from '@/lib/page-route';
-import job from '@/content/pages/job_general-sales-manager-warehouse.json';
+import job from '@/content/data/jobs/job_general-sales-manager-warehouse.json';
 import careers from '@/content/pages/careers.json';
 import './careers.css';
 

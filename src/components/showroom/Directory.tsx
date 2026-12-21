@@ -1,12 +1,15 @@
 import Image from "next/image";
 import { products, services, shopPath } from "./plan";
-import brands from "../home/brands.json";
-import catalog from "../products/catalog.json";
+import { loadProducts, loadBrands, loadCategories, placedBrands } from "@/lib/supabase/catalog";
+import { usePublicData } from "@/lib/supabase/use-public-data";
+import { DataStatus } from "@/components/data/DataStatus";
 import { useRef, useEffect } from "react";
 
 export function Product({ id, close }: { id: number; close: () => void }) {
   const ref = useRef<HTMLDialogElement>(null);
-  const product = products.find((p) => p.id === id)!.record;
+  const pin=products.find(p=>p.id===id)!;
+  const {state,retry}=usePublicData(loadProducts);
+  const product=state.status==="ready"?state.data.find(p=>p.key===pin.productKey):undefined;
   useEffect(() => {
     const dialog = ref.current!;
     dialog.showModal();
@@ -16,7 +19,7 @@ export function Product({ id, close }: { id: number; close: () => void }) {
     <dialog
       ref={ref}
       className="walk-product"
-      aria-label={product.name}
+      aria-label={product?.name??pin.label}
       onCancel={(e) => {
         e.preventDefault();
         close();
@@ -25,9 +28,10 @@ export function Product({ id, close }: { id: number; close: () => void }) {
       <button onClick={close} aria-label="Close product">
         ×
       </button>
-      <Image width={400} height={310} src={product.image} alt={product.name} />
-      <small>{product.category}</small>
-      <h3>{product.name}</h3>
+      {product?.image&&<Image width={400} height={310} src={product.image} alt={product.name} />}
+      <small>{product?.category}</small>
+      <h3>{product?.name??pin.label}</h3>
+      {state.status!=="ready"?<DataStatus status={state.status} retry={retry} label="product details"/>:!product?<p>This specific item is not currently listed.</p>:null}
       <p>Explore this type of equipment and other commercial kitchen products in the RestGro shop.</p>
       <a className="walk-primary" href={shopPath}>
         Go to Page →
@@ -45,17 +49,20 @@ export function Directory({
   choose: (n: number) => void;
   navigate: (info: DestinationInfo) => void;
 }) {
+  const {state}=usePublicData(loadProducts);
+  const brands=usePublicData(loadBrands);
+  const categories=usePublicData(loadCategories);
   if (zone < 2) return null;
   return (
     <div className="walk-links">
       {products
         .filter((p) => p.zone === zone)
-        .map((p) => (
+        .map((p) => {const item=state.status==="ready"?state.data.find(x=>x.key===p.productKey):undefined;return (
           <button key={p.id} onClick={() => choose(p.id)}>
-            <Image src={p.record.image} alt="" width={44} height={38} />
+            {item?.image&&<Image src={item.image} alt="" width={44} height={38} />}
             {p.label}
           </button>
-        ))}
+        );})}
       {services
         .filter((s) => s.zone === zone)
         .map((s) => (
@@ -71,15 +78,15 @@ export function Directory({
         ))}
       {zone === 6 && (
         <>
-          {brands.slice(0, 7).map((b) => (
-            <button key={b.src} onClick={() => navigate({text: b.alt, href: shopPath, description: "Visit the RestGro shop to explore commercial kitchen equipment and available brands."})}>
-              <Image src={b.src} width={46} height={42} alt="" />
-              {b.alt}
+          {brands.state.status==="ready"&&placedBrands(brands.state.data,"home",true).filter(b=>b.image).slice(0,7).map((b) => (
+            <button key={b.id} onClick={() => navigate({text: b.name, href: shopPath, description: "Visit the RestGro shop to explore commercial kitchen equipment and available brands."})}>
+              <Image src={b.image!} width={46} height={42} alt="" />
+              {b.name}
             </button>
           ))}
-          {Array.from(new Set(catalog.map((p) => p.category))).map((c) => (
-            <button key={c} onClick={() => navigate({text: c, href: shopPath, description: `Browse the RestGro shop for ${c.toLowerCase()} and other equipment.`})}>
-              {c}
+          {categories.state.status==="ready"&&categories.state.data.filter(c=>c.cover_image).map((c) => (
+            <button key={c.id} onClick={() => navigate({text: c.name, href: shopPath, description: `Browse the RestGro shop for ${c.name.toLowerCase()} and other equipment.`})}>
+              {c.name}
             </button>
           ))}
         </>

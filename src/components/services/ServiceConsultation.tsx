@@ -3,7 +3,7 @@ import type { Section } from "@/lib/content";
 import { heading, cards, heroImages } from "./service.utils";
 import { Accent, Copy, Photos } from "./ServiceContent";
 import styles from "./service.module.css";
-import { Icon } from "@/components/layout/shared";
+import { Icon } from "@/components/layout/icons";
 import { BookingCalendar } from "./BookingCalendar";
 export function ServiceConsultation({ consultation, pageId }: {
     consultation: Section | undefined;

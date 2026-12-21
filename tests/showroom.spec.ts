@@ -1,5 +1,71 @@
 import { test, expect, type Page } from "@playwright/test";
 import { stops, products, services } from "../src/components/showroom/plan";
+import catalogMedia from "../src/config/catalog-media.json";
+
+// The showroom plan contains stable keys/labels only. Return distinct,
+// deterministic product records from the mocked public REST endpoint.
+const showroomProducts = products.map((pin) => ({
+  id: "showroom-test-" + pin.id,
+  key: pin.productKey,
+  name: "Test catalog: " + pin.label,
+  catalog_group: pin.zone === 2 ? "new" : "equipment",
+  currency: "USD",
+  price_min_cents: null,
+  price_max_cents: null,
+  price_verified: false,
+  product_types: null,
+  product_statuses: null,
+  brands: null,
+  product_images: [{
+    src: catalogMedia.origin + catalogMedia.pathname + "products/showroom-test-" + pin.id + ".webp",
+    alt: pin.label,
+    sort_order: 0,
+  }],
+  product_placements: [],
+  product_category_assignments: [],
+  product_tag_assignments: [],
+}));
+
+async function mockPublicCatalog(page: Page) {
+  // Keep UI regression tests independent of publication state and network access.
+  const headers = {
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET, OPTIONS",
+    "access-control-allow-headers": "apikey, accept",
+  };
+  await page.route((url) => url.pathname.startsWith("/rest/v1/"), async (route) => {
+    const request = route.request();
+    const url = new URL(request.url());
+    if (request.method() === "OPTIONS") {
+      await route.fulfill({ status: 204, headers });
+      return;
+    }
+    if (url.origin !== catalogMedia.origin || request.method() !== "GET") {
+      await route.fulfill({ status: 400, headers, json: { error: "Unexpected catalog request" } });
+      return;
+    }
+    const table = url.pathname.split("/").pop();
+    if (table === "products" && url.searchParams.get("publication_status") !== "eq.published") {
+      await route.fulfill({ status: 400, headers, json: { error: "Missing publication filter" } });
+      return;
+    }
+    const offset = Number(url.searchParams.get("offset") ?? 0);
+    const limit = Number(url.searchParams.get("limit") ?? 200);
+    const rows = table === "products" ? showroomProducts : [];
+    await route.fulfill({ status: 200, headers, json: rows.slice(offset, offset + limit) });
+  });
+  // Serve existing local WebP bytes at simulated storage URLs, without
+  // adding assets or depending on the actual Supabase bucket.
+  await page.route(
+    (url) => showroomProducts.some((record) => record.product_images[0].src === url.href),
+    async (route) => {
+      const record = showroomProducts.find((item) => item.product_images[0].src === route.request().url())!;
+      const picture = record.catalog_group === "new" ? "equipment" : "used";
+      await route.fulfill({ path: "public/showroom/" + picture + "-960.webp", contentType: "image/webp" });
+    },
+  );
+}
+
 function monitor(page: Page) {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
@@ -22,6 +88,7 @@ test("Back returns to the homepage and restores an open tour", async ({
 }) => {
   const errors = monitor(page);
   await page.addInitScript(() => localStorage.setItem("theme", "dark"));
+  await mockPublicCatalog(page);
   await page.goto("/");
   const open = page.getByRole("button", { name: "Explore Our Showroom" });
   await expect(open).toBeVisible();
@@ -64,8 +131,9 @@ test("Back returns to the homepage and restores an open tour", async ({
   expect(errors).toEqual([]);
 });
 for (const width of [1440, 390])
-  test("guided showroom " + width, async ({ browser }) => {
+  test("guided showroom " + width, async ({ browser, baseURL }) => {
     const page = await browser.newPage({
+      baseURL,
       viewport: { width, height: width === 390 ? 844 : 900 },
       hasTouch: width === 390,
     });
@@ -76,6 +144,7 @@ for (const width of [1440, 390])
           document.body.dataset.spoken = line.text;
         };
     });
+    await mockPublicCatalog(page);
     await page.goto("/");
     await page.waitForLoadState("networkidle");
     await expect(page.locator("#showroom canvas,#showroom video")).toHaveCount(
@@ -138,13 +207,15 @@ for (const width of [1440, 390])
         const pin = tour.locator('.walk-pin[aria-label="' + p.label + '"]');
         if (width === 390) await pin.tap();
         else await pin.click();
-        await expect(tour.locator(".walk-product h3")).toHaveText(
-          p.record.name,
-        );
-        await expect(tour.locator(".walk-product img")).toHaveAttribute(
-          "src",
-          p.record.image,
-        );
+        const record = showroomProducts.find((item) => item.key === p.productKey)!;
+        const preview = tour.locator(".walk-product");
+        await expect(preview.locator("h3")).toHaveText(record.name);
+        const image = preview.locator("img");
+        await expect(image).toHaveAttribute("src", record.product_images[0].src);
+        await expect.poll(() =>
+          image.evaluate((element) => (element as HTMLImageElement).naturalWidth),
+        ).toBeGreaterThan(0);
+        await expect(preview.locator("a")).toHaveAttribute("href", "/shop/");
         await tour.getByLabel("Close product").click();
       }
       for (const s of services.filter((s) => s.zone === i)) {
@@ -186,6 +257,7 @@ for (const width of [1440, 390])
 test("tour stays inline, scrolls to both homepage sections and preserves the stop", async ({
   page,
 }) => {
+  await mockPublicCatalog(page);
   await page.goto("/#showroom/studio");
   const tour = page.locator(".walk");
   await expect(tour).toBeVisible();
@@ -220,6 +292,7 @@ test("an ended clip holds until its actual destination picture has decoded", asy
     await hold;
     await route.continue();
   });
+  await mockPublicCatalog(page);
   await page.goto("/#showroom/entrance");
   const stage = page.locator(".walk-stage");
   await stage.locator(".walk-tag").click();
@@ -245,6 +318,7 @@ test("an ended clip holds until its actual destination picture has decoded", asy
 test("skip and playback failures both reach their destination", async ({
   page,
 }) => {
+  await mockPublicCatalog(page);
   await page.goto("/#showroom/entrance");
   const tour = page.locator(".walk");
   const nav = tour.locator("select");
@@ -265,6 +339,7 @@ test("the return route plays its own clips and multi-stop skips go to the chosen
   page,
 }) => {
   const errors = monitor(page);
+  await mockPublicCatalog(page);
   await page.goto("/#showroom/equipment");
   const tour = page.locator(".walk"),
     nav = tour.locator("select");

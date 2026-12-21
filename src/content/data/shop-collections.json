@@ -1,0 +1,55 @@
+{
+  "hero": "/assets/f691cb1ee6ba1f-Cooking-Equipment-The-Heart-of-Every-Kitchen.webp",
+  "categories": [
+    {
+      "name": "Commercial Cooking Equipment",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/bd924c9b8ab5a338e3a6f4f0c71e4d08018cb065377adcb8543adbd4aac853bb.webp"
+    },
+    {
+      "name": "Commercial Refrigeration",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1ce8aee0de312e7bcfb004205fc975cd24c2ea0eab8fd94d598c952e8e777d13.webp"
+    },
+    {
+      "name": "Furniture",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f79cfd8e295425f6393138455163fb8ac1d9a269f1b43da65a5d7de07b23f1a5.webp"
+    },
+    {
+      "name": "Stainless Steel Tables & Workstations",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/a0b49bf93a0564daad7f490bb2addbfa068d6e5c25d0fcf925fe0bb8eb7306e9.webp"
+    },
+    {
+      "name": "Tables & Workstations",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/8f4b7f57735f444a2c3a20f15c89ce86d7700a65257a3ad1babc4e726cd344ef.webp"
+    }
+  ],
+  "brands": [
+    {
+      "name": "Vulcan",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/84277ee1cd1df5fc631ce9c654b00b81e926ed38c2040b9b037bf79d5bf96ce6.webp"
+    },
+    {
+      "name": "Vollrath",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/be693488ed1eb886979351efb808a6d390716c58fa1d0a3d40333cc95257ee99.webp"
+    },
+    {
+      "name": "Vitamix",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b0958f4b7dcc18065461ba16fa5db371d1cbcad73d306fce9f3e9ed7b273f8a8.webp"
+    },
+    {
+      "name": "True",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/a082d1c2d000c136bbed1381edda2e5ece218509798ec9bff85d93f6865c74b9.webp"
+    },
+    {
+      "name": "Pitco",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b0bb7157e83ceac1948fa0fbf75458ec36be81501af32cf3cbb13b2dd78b5cfe.webp"
+    },
+    {
+      "name": "Perlick",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/a7a2fb63660c916accc55ea2fdcfc932aacc3758f3de100ea86d63e8af46a4ca.webp"
+    },
+    {
+      "name": "Manitowoc",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/38c30b78c8381fd0a98fe0202cc3b94a51b9e14aec58a72e068e09c639a4781e.webp"
+    }
+  ]
+}

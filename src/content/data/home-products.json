@@ -1,0 +1,78 @@
+{
+  "equipment": [
+    {
+      "name": "Hoshizaki Soda Dispenser w/ Integrated Ice Bin, Used Reconditioned",
+      "category": "Beverage Dispensers",
+      "price": "$1,899.00",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/388c4cc2443fe5d71c0f7bf238c851a7751ab20f1e66fe6693d7a5fad2682dda.webp",
+      "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f6e639128313d591d66da4925fefbca3f3b094884c8d745eebf263bb531f293b.webp",
+      "href": "commerce:/product/hoshizaki-soda-dispenser-with-ice-bin-used-reconditioned/"
+    },
+    {
+      "name": "FETCO® LUXUS® Thermal Beverage Dispensers",
+      "category": "Beverage Dispensers",
+      "price": "$679.00",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ac3eea5ebe4f98ae6c82b7023f561a9391e8b6271133b0fe01dabf1ce612aae7.webp",
+      "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/fe494c0b8d063b381af284eb157aefdd7c724c4399b6d68dcb95eb3f9b995b69.webp",
+      "href": "commerce:/product/reconditioned-fetco-luxus-thermal-beverage-dispensers-for-sale-near-moultrie-ga/"
+    },
+    {
+      "name": "Crathco® G-Cool™ Series Double Bowl Refrigerated Beverage Dispenser",
+      "category": "Used",
+      "price": "$1,299.00",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/66622bba89fba83d12e38cdbf9ca448f6f8fba83f557e48992ead85bc2608ab1.webp",
+      "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/e91b3f390291cd398135ccacf43cef231a4aa7bbbd00c325d47ec26639dcf21d.webp",
+      "href": "commerce:/product/reconditioned-crathco-g-cool-double-bowl-refrigerated-beverage-dispenser-for-sale-near-moultrie-ga/"
+    },
+    {
+      "name": "FETCO® CBS-52H Commercial Twin Coffee Brewer",
+      "category": "Beverage Dispensers",
+      "price": "$1,449.00",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2fd3322c1c8fb96e730061ba32813651e052a69b78cacb5c94474ef2ebcd7bdd.webp",
+      "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/33e2e1a7dba796616ad73ae12508c483d5c10ffce6211fc65a10a76a9b459776.webp",
+      "href": "commerce:/product/reconditioned-fetco-cbs-52h-commercial-twin-coffee-brewer-for-sale-near-moultrie-ga/"
+    },
+    {
+      "name": "BUNN® Commercial Single Satellite Coffee Brewer",
+      "category": "Beverage Equipment",
+      "price": "$899.00",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f02129a29c0277e29cdc831316bbdef9b12dc0fbfc4a392ed45d855f723e1c5d.webp",
+      "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/d1711a5b93fb9f9faad6d11d781d50fe4c5e90860bf1771196d1662ad4f1fde4.webp",
+      "href": "commerce:/product/reconditioned-bunn-commercial-single-satellite-coffee-brewer-for-sale-near-moultrie-ga/"
+    }
+  ],
+  "furniture": [
+    {
+      "name": "Commercial Aluminum Rolling Sheet Pan Rack",
+      "category": "Commercial Cooking Equipment",
+      "price": "$199.00",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1df5aeea4f3cb07c6b1e01ee0a6159f5ee4121f9862bd6429396780ee3d344e4.webp",
+      "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/db54e95b8b1a88194d8731123f71e23b6dfbb68d0d5106d091e729d23b4c5525.webp",
+      "href": "commerce:/product/commercial-aluminum-rolling-sheet-pan-rack/"
+    },
+    {
+      "name": "Green Epoxy 5-Shelf Mobile Wire Shelving Unit",
+      "category": "Commercial Kitchen Equipment",
+      "price": "$99.00 – $229.00",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ce4e0ad1187f68b60cb816c5e73eb7b21d5635be92c5b5267a6d8160f182e862.webp",
+      "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/afb5f9479ed4bafee26847756ab459ee66a19e415c71138edb0d22f56c953535.webp",
+      "href": "commerce:/product/green-epoxy-5-shelf-wire-shelving-units-for-sale/"
+    },
+    {
+      "name": "36″ x 15″ Green Epoxy Wall-Mounted Wire Shelf",
+      "category": "Racks, Shelving & Storage",
+      "price": "$69.00",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2095fb79290d687efe712c6928e2260859aa10b163b869ddd0f7e17f0cc01e9e.webp",
+      "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/20a8d8e30145285c9df6aeab7dbbb56f26b1951c106cde201eaf227f15cdc2b3.webp",
+      "href": "commerce:/product/36-x-15-green-epoxy-wall-mounted-wire-shelf-for-sale/"
+    },
+    {
+      "name": "36″ x 16″ x 72″ Chrome 5-Shelf Wire Shelving Unit",
+      "category": "Commercial Cooking Equipment",
+      "price": "$129.00",
+      "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/45d2d8b2539b149f5f3f1e6c50f75339545f5d6a029ae860a6b097fd239b7f4b.webp",
+      "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b37d14afdc4470f42b38630b0b9b04086f5d024e0ef675719f2772e0857c4bfd.webp",
+      "href": "commerce:/product/36-x-16-x-72-chrome-5-shelf-wire-shelving-unit-for-sale/"
+    }
+  ]
+}

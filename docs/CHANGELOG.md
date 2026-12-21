@@ -33,3 +33,8 @@ Add dated entries for subsequent verified changes, including files, checks and u
 
 - Corrected the shared WhyChooseRestGro value data to follow RESTGRO in DOM and mobile reading order. A scoped CSS module preserves the desktop REST / GRO column arrangement above 760px. Existing typography, copy, assets and inventory styles are unchanged.
 - Source-level checks passed for copy preservation, acronym order and desktop placement. Full build and browser testing not run (dependencies and Chromium executable unavailable).
+
+
+## Content migration preparation
+
+- Relocated business JSON and archived inactive WordPress imports; preserved published document slugs and the existing frontend. Added a review-only consolidated seed export. No database connection or SQL migration was performed.

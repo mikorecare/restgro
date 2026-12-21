@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Site, Section } from "@/lib/content";
 import { destination } from "@/config/site";
 import { ContactForm, Carousel } from "./client";
+import { LiveFAQs } from "@/components/data/LiveFAQs";
 function Blocks({ section }: { section: Section }) {
   return section.items.map((item, i) => {
     const key = section.id + i;
@@ -130,10 +131,12 @@ export function Sections({
   sections,
   site,
   contact,
+  pageKey,
 }: {
   sections: Section[];
   site: Site;
   contact: boolean;
+  pageKey?: string;
 }) {
   return (
     <main className="rg-legacy-content">
@@ -141,7 +144,7 @@ export function Sections({
         const Component = registry[section.type];
         return (
           <div key={section.id}>
-            <Component section={section} />
+            {pageKey && section.items.some(item=>item.type==="faq") ? <section><LiveFAQs pageKey={pageKey}/></section> : <Component section={section} />}
             {contact && i === 0 && (
               <section>
                 <ContactForm fields={site.fields} phone={site.phone} />

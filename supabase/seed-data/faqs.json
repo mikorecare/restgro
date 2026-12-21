@@ -1,0 +1,871 @@
+[
+  {
+    "page_key": "home",
+    "question": "Where do I register for a RestGro account?",
+    "answer": "You can register by clicking Sign Up at the top of the RestGro website. Creating an account allows you to track orders, save addresses, and manage account details.",
+    "extra_paragraphs": [],
+    "sort_order": 0,
+    "is_active": true
+  },
+  {
+    "page_key": "home",
+    "question": "Do you ship nationwide?",
+    "answer": "Yes. RestGro ships to most locations within the United States. Shipping availability and delivery timelines depend on the product and destination.",
+    "extra_paragraphs": [],
+    "sort_order": 1,
+    "is_active": true
+  },
+  {
+    "page_key": "home",
+    "question": "How long does delivery take?",
+    "answer": "Delivery times vary by item, warehouse location, and shipping method. Estimated delivery dates are shown during checkout and on your order confirmation.",
+    "extra_paragraphs": [],
+    "sort_order": 2,
+    "is_active": true
+  },
+  {
+    "page_key": "home",
+    "question": "What is your return policy?",
+    "answer": "Most items may be returned within the approved return window, provided they meet eligibility requirements. Some items, including custom or consumable products, may be non‑returnable.",
+    "extra_paragraphs": [],
+    "sort_order": 3,
+    "is_active": true
+  },
+  {
+    "page_key": "home",
+    "question": "Do you sell to businesses and individuals?",
+    "answer": "Yes. RestGro serves restaurants, foodservice professionals, and individual customers.",
+    "extra_paragraphs": [],
+    "sort_order": 4,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Where do I register for a RestGro account?",
+    "answer": "You can register by clicking Sign Up at the top of the RestGro website. Creating an account allows you to track orders, save addresses, and manage account details.",
+    "extra_paragraphs": [],
+    "sort_order": 0,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Do you ship nationwide?",
+    "answer": "Yes. RestGro ships to most locations within the United States. Shipping availability and delivery timelines depend on the product and destination.",
+    "extra_paragraphs": [],
+    "sort_order": 1,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How long does delivery take?",
+    "answer": "Delivery times vary by item, warehouse location, and shipping method. Estimated delivery dates are shown during checkout and on your order confirmation.",
+    "extra_paragraphs": [],
+    "sort_order": 2,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "What is your return policy?",
+    "answer": "Most items may be returned within the approved return window, provided they meet eligibility requirements. Some items, including custom or consumable products, may be non‑returnable.",
+    "extra_paragraphs": [],
+    "sort_order": 3,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Do you sell to businesses and individuals?",
+    "answer": "Yes. RestGro serves restaurants, foodservice professionals, and individual customers.",
+    "extra_paragraphs": [],
+    "sort_order": 4,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How do I create a RestGro account?",
+    "answer": "Click Sign Up and complete the registration form with your email and account details.",
+    "extra_paragraphs": [],
+    "sort_order": 5,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How do I update my account information?",
+    "answer": "Log in and visit My Account to update your contact details, password, and saved addresses.",
+    "extra_paragraphs": [],
+    "sort_order": 6,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "What are the benefits of creating an account?",
+    "answer": "Registered users can view order history, track shipments, save payment methods, and manage returns more easily.",
+    "extra_paragraphs": [],
+    "sort_order": 7,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "I forgot my password. How can I reset it?",
+    "answer": "Select Forgot Password on the login page and follow the instructions sent to your registered email.",
+    "extra_paragraphs": [],
+    "sort_order": 8,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How do I view my past orders?",
+    "answer": "All past and current orders are accessible through the My Account dashboard.",
+    "extra_paragraphs": [],
+    "sort_order": 9,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How do I place an order?",
+    "answer": "Add items to your cart, proceed to checkout, enter shipping and payment information, and submit your order.",
+    "extra_paragraphs": [],
+    "sort_order": 10,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Why can’t I proceed through checkout?",
+    "answer": "Issues may be caused by incomplete information, address verification problems, or payment authorization errors.",
+    "extra_paragraphs": [],
+    "sort_order": 11,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "What is a Cart ID?",
+    "answer": "Your Cart ID is a unique identifier for your shopping cart, found on the cart or checkout page when contacting support.",
+    "extra_paragraphs": [],
+    "sort_order": 12,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Why is my shipping address not verified?",
+    "answer": "Some carriers require address verification. Please confirm your address details or try an alternative format.",
+    "extra_paragraphs": [],
+    "sort_order": 13,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Who is RestGro?",
+    "answer": "RestGro is an online supplier specializing in buying and selling used, refurbished, and new restaurant equipment and foodservice supplies, serving businesses and individuals nationwide.",
+    "extra_paragraphs": [],
+    "sort_order": 14,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Do you have a physical store location?",
+    "answer": "RestGro operates primarily online to provide competitive pricing and nationwide shipping.",
+    "extra_paragraphs": [],
+    "sort_order": 15,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How do I contact Customer Solutions?",
+    "answer": "Reach our Customer Solutions Team through the contact form on our website.",
+    "extra_paragraphs": [],
+    "sort_order": 16,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Are you hiring or accepting vendors?",
+    "answer": "For career or vendor inquiries, please contact RestGro directly through the website.",
+    "extra_paragraphs": [],
+    "sort_order": 17,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Can I modify or cancel my order?",
+    "answer": "Order changes or cancellations may be possible if the order has not yet shipped. Contact Customer Solutions promptly.",
+    "extra_paragraphs": [],
+    "sort_order": 18,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How do I check my order status?",
+    "answer": "Log in to your account or refer to your order confirmation email for tracking updates.",
+    "extra_paragraphs": [],
+    "sort_order": 19,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Why is my order on hold?",
+    "answer": "Orders may be held for payment verification, inventory confirmation, or shipping clarification.",
+    "extra_paragraphs": [],
+    "sort_order": 20,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Will my order ship in multiple packages?",
+    "answer": "Yes. Items may ship separately depending on warehouse location and product availability.",
+    "extra_paragraphs": [],
+    "sort_order": 21,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "What if my order is missing or incorrect?",
+    "answer": "Contact Customer Solutions with your order number for assistance.",
+    "extra_paragraphs": [],
+    "sort_order": 22,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "What payment methods do you accept?",
+    "answer": "RestGro accepts major credit cards and approved electronic payment methods displayed at checkout.",
+    "extra_paragraphs": [],
+    "sort_order": 23,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "When will my card be charged?",
+    "answer": "Your payment method is typically charged once the order is processed or shipped.",
+    "extra_paragraphs": [],
+    "sort_order": 24,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Is my payment information secure?",
+    "answer": "Yes. RestGro uses secure encryption and PCI‑compliant payment systems to protect your information.",
+    "extra_paragraphs": [],
+    "sort_order": 25,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Do you offer financing options?",
+    "answer": "Financing availability depends on the product and order value. Options will appear during checkout if applicable.",
+    "extra_paragraphs": [],
+    "sort_order": 26,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How does RestGro protect my information?",
+    "answer": "We use industry‑standard security measures to safeguard customer data.",
+    "extra_paragraphs": [],
+    "sort_order": 27,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Is it safe to shop on your website?",
+    "answer": "Yes. Our website is protected by secure technology to ensure safe transactions.",
+    "extra_paragraphs": [],
+    "sort_order": 28,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Where can I view your Privacy Policy?",
+    "answer": "Our Privacy Policy is available on the RestGro website and explains how your information is collected and used.",
+    "extra_paragraphs": [],
+    "sort_order": 29,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Do you sell used equipment?",
+    "answer": "Yes. RestGro specializes in used, refurbished, and new equipment. Product listings clearly indicate condition.",
+    "extra_paragraphs": [],
+    "sort_order": 30,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Are products customizable?",
+    "answer": "Some products may offer customization options. Availability will be noted on the product listing.",
+    "extra_paragraphs": [],
+    "sort_order": 31,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How do I find replacement parts?",
+    "answer": "Use the search bar or contact Customer Solutions for assistance locating compatible parts.",
+    "extra_paragraphs": [],
+    "sort_order": 32,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "What does “Special Order” mean?",
+    "answer": "Special Order items are not regularly stocked and may have extended lead times.",
+    "extra_paragraphs": [],
+    "sort_order": 33,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How do I return an item?",
+    "answer": "Contact Customer Solutions to request a return authorization before sending items back.",
+    "extra_paragraphs": [],
+    "sort_order": 34,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Do you charge restocking fees?",
+    "answer": "Some returns may be subject to a restocking fee depending on the product and reason.",
+    "extra_paragraphs": [],
+    "sort_order": 35,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Are all items returnable?",
+    "answer": "Certain items, including consumables and custom products, may not be eligible for return.",
+    "extra_paragraphs": [],
+    "sort_order": 36,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Why am I being charged sales tax?",
+    "answer": "Sales tax is applied based on shipping destination and applicable state laws.",
+    "extra_paragraphs": [],
+    "sort_order": 37,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How do I apply for tax exemption?",
+    "answer": "Submit valid tax exemption documentation through your account or by contacting Customer Solutions.",
+    "extra_paragraphs": [],
+    "sort_order": 38,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How long does tax exemption approval take?",
+    "answer": "Processing times vary, but documents are typically reviewed within a few business days.",
+    "extra_paragraphs": [],
+    "sort_order": 39,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "What shipping methods do you use?",
+    "answer": "RestGro ships using reputable carriers and freight services depending on item size and destination.",
+    "extra_paragraphs": [],
+    "sort_order": 40,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How much does shipping cost?",
+    "answer": "Shipping costs are calculated at checkout based on order weight, dimensions, and delivery location.",
+    "extra_paragraphs": [],
+    "sort_order": 41,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "What should I do if my order arrives damaged?",
+    "answer": "Report any damage immediately to Customer Solutions with photos and your order number.",
+    "extra_paragraphs": [],
+    "sort_order": 42,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Do you offer promotions or discounts?",
+    "answer": "Yes. Special offers may be available periodically. Sign up for emails to stay informed.",
+    "extra_paragraphs": [],
+    "sort_order": 43,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Can I request a quote?",
+    "answer": "Yes. Contact Customer Solutions for bulk or large equipment quotes.",
+    "extra_paragraphs": [],
+    "sort_order": 44,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Do products include a warranty?",
+    "answer": "Most products include a manufacturer’s warranty. Details are listed on the product page.",
+    "extra_paragraphs": [],
+    "sort_order": 45,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "Do you offer extended warranties?",
+    "answer": "Extended warranty options may be available for select equipment.",
+    "extra_paragraphs": [],
+    "sort_order": 46,
+    "is_active": true
+  },
+  {
+    "page_key": "frequently-asked-questions",
+    "question": "How do I file a warranty claim?",
+    "answer": "Submit warranty claims according to the manufacturer’s instructions or through Customer Solutions for guidance.",
+    "extra_paragraphs": [],
+    "sort_order": 47,
+    "is_active": true
+  },
+  {
+    "page_key": "services",
+    "question": "1. What services does RestGro offer?",
+    "answer": "RestGro offers a range of services, including phone consultation, on-site survey and measurement, food service plans and AutoCAD drawings, equipment estimate and quotation, and delivery of equipment.",
+    "extra_paragraphs": [],
+    "sort_order": 0,
+    "is_active": true
+  },
+  {
+    "page_key": "services",
+    "question": "2. How can I start my restaurant or foodservice project with RestGro?",
+    "answer": "You can begin with a phone consultation where the RestGro staff will guide you step by step, providing clarity on design, equipment, and planning.",
+    "extra_paragraphs": [],
+    "sort_order": 1,
+    "is_active": true
+  },
+  {
+    "page_key": "services",
+    "question": "3. What is included in the on-site survey and measurement?",
+    "answer": "The on-site survey and measurement service will provide you with accurate information for your restaurant, café, grocery store, or catering facility, ensuring confidence in your project’s setup.",
+    "extra_paragraphs": [],
+    "sort_order": 2,
+    "is_active": true
+  },
+  {
+    "page_key": "services",
+    "question": "4. Can RestGro help with restaurant design and floor plans?",
+    "answer": "Yes, RestGro provides professional food service plans and AutoCAD drawings tailored to your project’s needs, whether you are building a new restaurant, remodeling, or expanding your facility.",
+    "extra_paragraphs": [],
+    "sort_order": 3,
+    "is_active": true
+  },
+  {
+    "page_key": "services",
+    "question": "5. Does RestGro provide equipment estimates and quotations?",
+    "answer": "Yes, RestGro offers comprehensive equipment estimates and quotations to help you budget and plan for your project.",
+    "extra_paragraphs": [],
+    "sort_order": 4,
+    "is_active": true
+  },
+  {
+    "page_key": "services",
+    "question": "6. Will RestGro handle the delivery of equipment?",
+    "answer": "Yes, RestGro makes it easy to receive your ordered equipment delivered directly to your restaurant, café, or grocery store, ensuring timely supply and convenience.",
+    "extra_paragraphs": [],
+    "sort_order": 5,
+    "is_active": true
+  },
+  {
+    "page_key": "services",
+    "question": "7. Why should I choose RestGro?",
+    "answer": "RestGro is a one-stop solution for design, equipment, and support, offering affordable equipment (new and used), and is a trusted partner with a proven track record for restaurant and foodservice businesses.",
+    "extra_paragraphs": [],
+    "sort_order": 6,
+    "is_active": true
+  },
+  {
+    "page_key": "services",
+    "question": "8. Can I request a consultation or service appointment online?",
+    "answer": "Yes, you can book appointments for all major services directly through the website.",
+    "extra_paragraphs": [],
+    "sort_order": 7,
+    "is_active": true
+  },
+  {
+    "page_key": "services",
+    "question": "9. What types of clients does RestGro serve?",
+    "answer": "RestGro serves restaurants, cafés, grocery stores, catering services, and other foodservice businesses.",
+    "extra_paragraphs": [],
+    "sort_order": 8,
+    "is_active": true
+  },
+  {
+    "page_key": "services",
+    "question": "10. Does RestGro buy used restaurant equipment?",
+    "answer": "Yes, there is an option for equipment buyback as mentioned in the “We Buy Equipment” section.",
+    "extra_paragraphs": [],
+    "sort_order": 9,
+    "is_active": true
+  },
+  {
+    "page_key": "services/delivery-service",
+    "question": "1. What is RestGro's delivery service for equipment?",
+    "answer": "RestGro offers a reliable delivery-only service for foodservice equipment, ensuring new, used, or reconditioned items arrive safely at your restaurant, café, grocery store, or other business. They handle packaging, transport, and scheduling to minimize downtime and logistical hassles.",
+    "extra_paragraphs": [],
+    "sort_order": 0,
+    "is_active": true
+  },
+  {
+    "page_key": "services/delivery-service",
+    "question": "2. What does RestGro's delivery service include?",
+    "answer": "The service covers fast and reliable delivery to your business location, protective packaging to safeguard equipment during transit, flexible scheduling to fit your timeline, coverage for local and regional areas, and handling of both small items (like fryers and ovens) and large ones (such as walk-in refrigerators).",
+    "extra_paragraphs": [],
+    "sort_order": 1,
+    "is_active": true
+  },
+  {
+    "page_key": "services/delivery-service",
+    "question": "3. When should I choose RestGro's delivery-only option?",
+    "answer": "Opt for delivery-only if you have a contractor or in-house team for installation, are replacing a single piece of equipment without needing setup assistance, or require quick equipment access without additional service costs. It’s ideal for straightforward logistics needs.",
+    "extra_paragraphs": [],
+    "sort_order": 2,
+    "is_active": true
+  },
+  {
+    "page_key": "services/delivery-service",
+    "question": "4. How do I book a consultation related to delivery?",
+    "answer": "Use the booking tool on the RestGro site to schedule a 30-minute call, selecting an available time (e.g., starting from October 13, 2025, in America/New_York time zone, GMT-04:00 EDT). Share your project details during the consultation for expert advice on delivery options.",
+    "extra_paragraphs": [],
+    "sort_order": 3,
+    "is_active": true
+  },
+  {
+    "page_key": "services/delivery-service",
+    "question": "5. Why choose RestGro for equipment delivery?",
+    "answer": "RestGro brings decades of experience in restaurant and grocery equipment logistics, supports delivery for new, used, and reconditioned items, earns trust from foodservice professionals for on-time and safe service, and provides affordable rates customized to your order size and location.",
+    "extra_paragraphs": [],
+    "sort_order": 4,
+    "is_active": true
+  },
+  {
+    "page_key": "services/delivery-service",
+    "question": "6. What types of equipment can RestGro deliver?",
+    "answer": "They deliver a wide range, including cooking equipment, refrigeration units, prep tools, kitchen stainless steel items, and bar equipment. This covers bakery, restaurant, deli, grocery, and bar needs, with options for both new and quality reconditioned products.",
+    "extra_paragraphs": [],
+    "sort_order": 5,
+    "is_active": true
+  },
+  {
+    "page_key": "services/delivery-service",
+    "question": "7. Does RestGro offer installation with delivery?",
+    "answer": "The delivery-only service focuses on transport and does not include installation. However, if you need full setup, RestGro can guide you toward additional services or partners during your consultation, as they provide end-to-end support for projects.",
+    "extra_paragraphs": [],
+    "sort_order": 6,
+    "is_active": true
+  },
+  {
+    "page_key": "services/delivery-service",
+    "question": "8. What areas does RestGro cover for delivery?",
+    "answer": "Primarily local and regional areas around their base in Moultrie, GA, serving restaurants, cafés, and grocery stores in the southeastern U.S. For specific coverage or quotes outside this, contact them directly to confirm availability.",
+    "extra_paragraphs": [],
+    "sort_order": 7,
+    "is_active": true
+  },
+  {
+    "page_key": "services/delivery-service",
+    "question": "9. How can I request a delivery quote?",
+    "answer": "Click “REQUEST A DELIVERY QUOTE” on the RestGro site or book a consultation to discuss your order. Provide details like equipment type, quantity, and location for a tailored, no-obligation estimate.",
+    "extra_paragraphs": [
+      "10. Where is RestGro located, and how can I contact them for delivery inquiries?"
+    ],
+    "sort_order": 8,
+    "is_active": true
+  },
+  {
+    "page_key": "services/delivery-service",
+    "question": "11. What do customers say about RestGro's delivery and service?",
+    "answer": "RestGro maintains a 5-star overall rating. Clients appreciate their efficiency and support, with testimonials like: “These guys are great. Prices are great. Install, great support. Thanks!” from Rick Benninghoven in Sarasota, FL, and “I have bought equipment from RestGro over a dozen times. Always good prices, good service and good selection,” from Rafael Romo serving multiple locations in Florida.",
+    "extra_paragraphs": [],
+    "sort_order": 9,
+    "is_active": true
+  },
+  {
+    "page_key": "services/equipment-estimate-quotation",
+    "question": "1. What is RestGro's Equipment Estimate & Quotation service?",
+    "answer": "RestGro offers tailored, accurate estimates for foodservice equipment to help plan your restaurant, café, grocery store, or catering facility. These quotes consider your project’s unique needs, including affordable used, reconditioned, or brand-new options, providing transparency to avoid hidden costs and stress.",
+    "extra_paragraphs": [],
+    "sort_order": 0,
+    "is_active": true
+  },
+  {
+    "page_key": "services/equipment-estimate-quotation",
+    "question": "2. Why request an estimate from RestGro?",
+    "answer": "Estimates from RestGro enable accurate cost planning with itemized details, flexible comparisons of new, used, and reconditioned equipment to fit your budget, expert recommendations based on your facility size, layout, and workflow, and time-saving clarity to advance your project confidently.",
+    "extra_paragraphs": [],
+    "sort_order": 1,
+    "is_active": true
+  },
+  {
+    "page_key": "services/equipment-estimate-quotation",
+    "question": "3. What's included in a RestGro quotation?",
+    "answer": "Your quotation features an itemized list of recommended equipment, pricing for new, used, and reconditioned units, estimates for delivery and installation costs, optional add-ons like warranties or service plans, and integration with Food Service Plans & CAD drawings if applicable.",
+    "extra_paragraphs": [],
+    "sort_order": 2,
+    "is_active": true
+  },
+  {
+    "page_key": "services/equipment-estimate-quotation",
+    "question": "4. How does the Equipment Estimate process work at RestGro?",
+    "answer": "Share Project Details",
+    "extra_paragraphs": [
+      ": Provide information about your space, equipment needs, and budget goals.",
+      "Review and Recommendations",
+      ": RestGro’s team assesses your requirements and suggests the optimal equipment mix.",
+      "Receive Quotation",
+      ": Get a detailed estimate with clear pricing and options.",
+      "Decide and Proceed",
+      ": Approve the quote, and RestGro assists with securing and installing your selected equipment."
+    ],
+    "sort_order": 3,
+    "is_active": true
+  },
+  {
+    "page_key": "services/equipment-estimate-quotation",
+    "question": "5. How do I book a consultation for an equipment estimate?",
+    "answer": "Schedule a 30-minute consultation through the booking tool on the RestGro site, selecting an available slot (e.g., in October 2025, America/New_York time zone, GMT-04:00 EDT). During the call, discuss your project needs with a specialist for personalized guidance.",
+    "extra_paragraphs": [],
+    "sort_order": 4,
+    "is_active": true
+  },
+  {
+    "page_key": "services/equipment-estimate-quotation",
+    "question": "6. Why choose RestGro over other suppliers for estimates?",
+    "answer": "RestGro provides end-to-end support beyond just pricing, including estimates, drawings, delivery, installation, and project guidance.",
+    "extra_paragraphs": [],
+    "sort_order": 5,
+    "is_active": true
+  },
+  {
+    "page_key": "services/on-site-survey-services",
+    "question": "1. What is a RestGro On-Site Survey?",
+    "answer": "An on-site survey is a professional visit by RestGro’s team to your restaurant, café, grocery store, or catering facility, capturing precise measurements and evaluating all key planning factors to guide your project effectively.",
+    "extra_paragraphs": [],
+    "sort_order": 0,
+    "is_active": true
+  },
+  {
+    "page_key": "services/on-site-survey-services",
+    "question": "2. What do you do during an On-Site Survey?",
+    "answer": "Capture detailed measurements, ensuring accuracy for layout and planning",
+    "extra_paragraphs": [
+      "Take high-quality site photos and documentation",
+      "Review infrastructure, plumbing, and mechanical setups for project alignment",
+      "Optimize space for the best workflow efficiency, safety, and compliance"
+    ],
+    "sort_order": 1,
+    "is_active": true
+  },
+  {
+    "page_key": "services/on-site-survey-services",
+    "question": "3. Why is an on-site survey important?",
+    "answer": "It prevents costly errors and delays, ensures compliance with building codes and health regulations, and allows designs tailored to your actual space and needs.",
+    "extra_paragraphs": [],
+    "sort_order": 2,
+    "is_active": true
+  },
+  {
+    "page_key": "services/on-site-survey-services",
+    "question": "4. What are the benefits of choosing RestGro for surveys?",
+    "answer": "Save time and money by avoiding rework and redesigns",
+    "extra_paragraphs": [
+      "Assurance of compliance with local codes",
+      "Plans tailored to unique spaces, not generic standards",
+      "Smoother transition from design to installation"
+    ],
+    "sort_order": 3,
+    "is_active": true
+  },
+  {
+    "page_key": "services/on-site-survey-services",
+    "question": "5. How do I book an on-site survey?",
+    "answer": "You can book a consultation online by selecting your preferred date and time using RestGro’s booking tool.",
+    "extra_paragraphs": [],
+    "sort_order": 4,
+    "is_active": true
+  },
+  {
+    "page_key": "services/on-site-survey-services",
+    "question": "6. Who should book an on-site survey?",
+    "answer": "Anyone planning a new restaurant, grocery store, café, or catering facility, or renovating an existing space and needing precise planning should book an on-site survey.",
+    "extra_paragraphs": [],
+    "sort_order": 5,
+    "is_active": true
+  },
+  {
+    "page_key": "services/on-site-survey-services",
+    "question": "7. What is the next step after the survey?",
+    "answer": "After the survey, you’ll receive data, documentation, and expert recommendations to guide your project’s design, layout, and installation.",
+    "extra_paragraphs": [],
+    "sort_order": 6,
+    "is_active": true
+  },
+  {
+    "page_key": "services/phone-consultation",
+    "question": "1. What is a RestGro Phone Consultation?",
+    "answer": "A RestGro Phone Consultation is a scheduled call with an expert to help you plan your restaurant or grocery store project, guiding you step by step through equipment, design, and setup decisions.",
+    "extra_paragraphs": [],
+    "sort_order": 0,
+    "is_active": true
+  },
+  {
+    "page_key": "services/phone-consultation",
+    "question": "2. What topics are covered in a phone consultation?",
+    "answer": "Personalized discussion about your project or equipment needs",
+    "extra_paragraphs": [
+      "Expert input on food service plans and CAD drawings",
+      "Tips to avoid costly installation/setup mistakes",
+      "Answers to all your questions from experienced professionals"
+    ],
+    "sort_order": 1,
+    "is_active": true
+  },
+  {
+    "page_key": "services/phone-consultation",
+    "question": "3. Why should I book a consultation?",
+    "answer": "Booking a consultation helps save time, save money by optimizing purchases and layouts, allows better planning, and provides confidence by ensuring you have expert support throughout your project.",
+    "extra_paragraphs": [],
+    "sort_order": 2,
+    "is_active": true
+  },
+  {
+    "page_key": "services/phone-consultation",
+    "question": "4. How does the phone consultation process work?",
+    "answer": "Book a call by choosing a preferred time slot.",
+    "extra_paragraphs": [
+      "Tell your needs and share project details before the call.",
+      "Get expert solutions with feedback and advice during the consultation."
+    ],
+    "sort_order": 3,
+    "is_active": true
+  },
+  {
+    "page_key": "services/phone-consultation",
+    "question": "5. How do I book a consultation?",
+    "answer": "Reservations can be made via an online scheduling tool on the RestGro website by selecting a date and time that works for you.",
+    "extra_paragraphs": [],
+    "sort_order": 4,
+    "is_active": true
+  },
+  {
+    "page_key": "services/phone-consultation",
+    "question": "6. Who is the consultation for?",
+    "answer": "It is ideal for anyone starting or expanding a restaurant, grocery, or food service venue, or those needing guidance on equipment or design setup.",
+    "extra_paragraphs": [],
+    "sort_order": 5,
+    "is_active": true
+  },
+  {
+    "page_key": "services/phone-consultation",
+    "question": "7. What can I expect after the call?",
+    "answer": "You will have project clarity and feel confident to move forward with your restaurant or foodservice plans, knowing you have expert input.",
+    "extra_paragraphs": [],
+    "sort_order": 6,
+    "is_active": true
+  },
+  {
+    "page_key": "services/service-plans-autocad-drawings",
+    "question": "1. What services does RestGro offer for food service planning?",
+    "answer": "RestGro provides professional Food Service Plans and AutoCAD drawings to help turn your restaurant, café, grocery store, or other foodservice ideas into reality. This includes detailed layouts for equipment, plumbing, electrical, and mechanical requirements, tailored to your space and project needs.",
+    "extra_paragraphs": [],
+    "sort_order": 0,
+    "is_active": true
+  },
+  {
+    "page_key": "services/service-plans-autocad-drawings",
+    "question": "2. Why should I choose RestGro for my food service plans?",
+    "answer": "RestGro stands out with expertise in both design and equipment supply, offering tailored solutions that fit your unique space and budget. Plans incorporate new, used, or reconditioned equipment to save costs, and include on-site visits for accurate measurements. This reduces mistakes, speeds up approvals from health departments and cities, and provides contractor-ready drawings for seamless implementation.",
+    "extra_paragraphs": [],
+    "sort_order": 1,
+    "is_active": true
+  },
+  {
+    "page_key": "services/service-plans-autocad-drawings",
+    "question": "3. What industries does RestGro serve with their plans?",
+    "answer": "RestGro’s services are ideal for restaurants and cafés (from fast-casual to fine dining), grocery stores and markets (including prep areas, delis, and bakeries), catering facilities for high-volume production, and foodservice startups needing affordable professional plans.",
+    "extra_paragraphs": [],
+    "sort_order": 2,
+    "is_active": true
+  },
+  {
+    "page_key": "services/service-plans-autocad-drawings",
+    "question": "4. What is the step-by-step process for creating a food service plan with RestGro?",
+    "answer": "On-Site Survey",
+    "extra_paragraphs": [
+      ": RestGro visits your location to measure the facility and review project requirements.",
+      "Custom AutoCAD Design",
+      ": The team creates professional plans tailored to your space.",
+      "Integration of Equipment",
+      ": Incorporates used, reconditioned, or new equipment as specified.",
+      "Contractor-Ready Drawings",
+      ": Delivers exact layouts for plumbing, electrical, and mechanical work, ready for your architect, engineer, or contractor."
+    ],
+    "sort_order": 3,
+    "is_active": true
+  },
+  {
+    "page_key": "services/service-plans-autocad-drawings",
+    "question": "5. How do I book a consultation with RestGro?",
+    "answer": "Book a 30-minute call via the scheduling tool on their site, selecting a time slot (e.g., available dates in October 2025, in America/New_York time zone). Share details about your project during the call, and a specialist will provide guidance on plans, equipment, or full support.",
+    "extra_paragraphs": [],
+    "sort_order": 4,
+    "is_active": true
+  },
+  {
+    "page_key": "services/service-plans-autocad-drawings",
+    "question": "6. What are the benefits of booking a consultation?",
+    "answer": "Consultations save time by providing quick answers without extensive research, help optimize equipment purchases and layouts to save money, align your ideas with industry standards for better planning, and give you confidence with expert backing throughout the project.",
+    "extra_paragraphs": [],
+    "sort_order": 5,
+    "is_active": true
+  },
+  {
+    "page_key": "services/service-plans-autocad-drawings",
+    "question": "7. Does RestGro offer on-site visits?",
+    "answer": "Yes, on-site visits are a key part of the process. RestGro measures your facility and captures real-world layouts to ensure plans are precise and practical.",
+    "extra_paragraphs": [],
+    "sort_order": 6,
+    "is_active": true
+  },
+  {
+    "page_key": "services/service-plans-autocad-drawings",
+    "question": "8. How do RestGro's plans help with approvals and installations?",
+    "answer": "The clear, professional AutoCAD drawings simplify approvals from health departments and cities. They also reduce costly mistakes by ensuring installations match your vision, with precise details for plumbing, electrical, and mechanical work.",
+    "extra_paragraphs": [],
+    "sort_order": 7,
+    "is_active": true
+  },
+  {
+    "page_key": "services/service-plans-autocad-drawings",
+    "question": "9. What types of equipment does RestGro supply or integrate into plans?",
+    "answer": "RestGro integrates cooking equipment, refrigeration, prep equipment, kitchen stainless steel, and bar equipment. They buy, sell, and offer new or quality reconditioned options at affordable prices for bakery, restaurant, deli, grocery, and bar needs.",
+    "extra_paragraphs": [
+      "10. Where is RestGro located, and how can I contact them?"
+    ],
+    "sort_order": 8,
+    "is_active": true
+  },
+  {
+    "page_key": "services/service-plans-autocad-drawings",
+    "question": "11. What do customers say about RestGro?",
+    "answer": "RestGro has an overall 5-star rating. Customers praise their competitive prices, fast service, great installations, and reliable support. For example, one client noted, “These guys are a great find. Prices are the best and fast, great install, great support.” Another said, “I have bought equipment from RestGro over a dozen times. Always good prices, good service and good selection.”",
+    "extra_paragraphs": [],
+    "sort_order": 9,
+    "is_active": true
+  },
+  {
+    "page_key": "services/service-plans-autocad-drawings",
+    "question": "12. How can I request a full food service plan?",
+    "answer": "Use the “REQUEST A FOOD SERVICE PLAN” option on the site to start the process. This leads to a consultation and customized design based on your needs.",
+    "extra_paragraphs": [
+      "If you have additional questions or need more details tailored to your project, feel free to provide specifics for further assistance."
+    ],
+    "sort_order": 10,
+    "is_active": true
+  }
+]

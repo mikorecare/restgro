@@ -1,0 +1,862 @@
+[
+  {
+    "key": "captive-aire",
+    "name": "Captive aire",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/f781091237caa921d105cc09305400e2ed3d7037b6dacd825b02bb6f903129e5.webp",
+        "alt": "Captive aire"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/14626031a8782b98e90ffc58503bfe3fcd9aeccb3ac3e11b69ea06a32822a7a2.webp",
+        "alt": "Captive aire"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 0,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/f781091237caa921d105cc09305400e2ed3d7037b6dacd825b02bb6f903129e5.webp",
+        "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/bbfb90c7fc2fd4d3cb9528643024740e6f462e53f453bd9bca481f782c8148c4.webp"
+      },
+      {
+        "section": "vendor",
+        "sort_order": 18,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/14626031a8782b98e90ffc58503bfe3fcd9aeccb3ac3e11b69ea06a32822a7a2.webp"
+      }
+    ]
+  },
+  {
+    "key": "cambro",
+    "name": "Cambro",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/ffcba9c0a409e2a1036a2c2566370149ce343506dd0996e49f4da4c3bfd25ab4.webp",
+        "alt": "Cambro"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/41c593a8fe0bb65e16a8c0d1d4eb8c8699ae5b83f8b8b21c90b2f3eb8fc90ac1.webp",
+        "alt": "Cambro"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 1,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/ffcba9c0a409e2a1036a2c2566370149ce343506dd0996e49f4da4c3bfd25ab4.webp",
+        "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/4197ce61627c283862eed7e1bcff377c17dd1ff365f2cc0caa014086a6f03fd7.webp"
+      },
+      {
+        "section": "vendor",
+        "sort_order": 19,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/41c593a8fe0bb65e16a8c0d1d4eb8c8699ae5b83f8b8b21c90b2f3eb8fc90ac1.webp"
+      }
+    ]
+  },
+  {
+    "key": "blodgett",
+    "name": "Blodgett",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/db812c3c5975bf12e41fae94ff15beb4312f09a705e8562d5c750e4d39622812.webp",
+        "alt": "Blodgett"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/5628ba8935113353d9ac7b290ad26aed70727e9218652df88e32c55c1c9976bc.webp",
+        "alt": "Blodgett"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 2,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/db812c3c5975bf12e41fae94ff15beb4312f09a705e8562d5c750e4d39622812.webp",
+        "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/127b7da9154cb043ffe5d2ec18db2fb28c51f3d7a165903368575d0e704a0370.webp"
+      },
+      {
+        "section": "vendor",
+        "sort_order": 20,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/5628ba8935113353d9ac7b290ad26aed70727e9218652df88e32c55c1c9976bc.webp"
+      }
+    ]
+  },
+  {
+    "key": "blakeslee",
+    "name": "Blakeslee",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/603946702d773095ca8ac631e2046898dc42dd54c4d2182cf340c5af2fdd7bbb.webp",
+        "alt": "Blakeslee"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/ec9c8e005d6303179e043d58653b108ba41f82b66d850e7af89b4654906ffe64.webp",
+        "alt": "Blakeslee"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 3,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/603946702d773095ca8ac631e2046898dc42dd54c4d2182cf340c5af2fdd7bbb.webp",
+        "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/57d0c761c88a31a320f32ef8905d4f5a0b0cb850088c6e8e2ef1545d0f12cf58.webp"
+      },
+      {
+        "section": "vendor",
+        "sort_order": 21,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/ec9c8e005d6303179e043d58653b108ba41f82b66d850e7af89b4654906ffe64.webp"
+      }
+    ]
+  },
+  {
+    "key": "bk-resources",
+    "name": "BK resources",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/d38d9be1a5f8b49d11528496daf6f4ec23f684772417f8d1a09ee5aed8e6f9b0.webp",
+        "alt": "BK resources"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/c21180cb8716374aa964c194b7e63f23ccf2de5c4ebf6b3716b9862f451549e4.webp",
+        "alt": "BK resources"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 4,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/d38d9be1a5f8b49d11528496daf6f4ec23f684772417f8d1a09ee5aed8e6f9b0.webp",
+        "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/1cd75d368cc0931575c1bb92f310f1234c3beb28e1e7ee542f8bebde06283982.webp"
+      },
+      {
+        "section": "vendor",
+        "sort_order": 22,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/c21180cb8716374aa964c194b7e63f23ccf2de5c4ebf6b3716b9862f451549e4.webp"
+      }
+    ]
+  },
+  {
+    "key": "beverage-air",
+    "name": "Beverage air",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/1d6805da9af921b0b9568238cae60813011a1c85081aebf7fc721faf950136b3.webp",
+        "alt": "Beverage air"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/a0aa58ae94f902e32cc5bee76b3db61abca46aa827f7be2cd6844ab3186a58b9.webp",
+        "alt": "Beverage air"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 5,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/1d6805da9af921b0b9568238cae60813011a1c85081aebf7fc721faf950136b3.webp",
+        "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/232138ae91ba0bc2bea39014c8f36cc8ed065c67c6a97a63f72cbc80e0573bb1.webp"
+      },
+      {
+        "section": "vendor",
+        "sort_order": 23,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/a0aa58ae94f902e32cc5bee76b3db61abca46aa827f7be2cd6844ab3186a58b9.webp"
+      }
+    ]
+  },
+  {
+    "key": "bar-maid",
+    "name": "Bar Maid",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/ff54da7b00019a05a693183de1842cff44bc28c0922d10244ba572188c60013b.webp",
+        "alt": "Bar Maid"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/e20d14a6bcaf92c2bbad7b35062419d29ae2d70005bc9ed436047579851f82b4.webp",
+        "alt": "Bar Maid"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 6,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/ff54da7b00019a05a693183de1842cff44bc28c0922d10244ba572188c60013b.webp",
+        "fallback": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/bb50bf278c5384c816d8a9d8f228881e4e5c7883b6c6c04a5f44900825aed87f.webp"
+      },
+      {
+        "section": "vendor",
+        "sort_order": 24,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/e20d14a6bcaf92c2bbad7b35062419d29ae2d70005bc9ed436047579851f82b4.webp"
+      }
+    ]
+  },
+  {
+    "key": "bakers-pride",
+    "name": "Bakers Pride",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/6bc4568ceb779ff605d1731624ab9899cd322775b03f809dfab71ee73cd0bb1c.webp",
+        "alt": "Bakers Pride"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/3080d94f8f7a2674c76c7aac9d26473c8284813a7d56483100bf48bea5a23e12.webp",
+        "alt": "Bakers Pride"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 7,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/6bc4568ceb779ff605d1731624ab9899cd322775b03f809dfab71ee73cd0bb1c.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 25,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/3080d94f8f7a2674c76c7aac9d26473c8284813a7d56483100bf48bea5a23e12.webp"
+      }
+    ]
+  },
+  {
+    "key": "apw-wyott",
+    "name": "APW wyott",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/73177387cd5b11217b44aa254a73e2584ff7fd9923ab564d438e984faf563e2f.webp",
+        "alt": "APW wyott"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/29b9decf65eee69a506b8e2b54f51e21a7ab4b5b9e408c3d83b9cac38a20fc02.webp",
+        "alt": "APW wyott"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 8,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/73177387cd5b11217b44aa254a73e2584ff7fd9923ab564d438e984faf563e2f.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 26,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/29b9decf65eee69a506b8e2b54f51e21a7ab4b5b9e408c3d83b9cac38a20fc02.webp"
+      }
+    ]
+  },
+  {
+    "key": "american-range",
+    "name": "American Range",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/393270d7e97d4adea583f71ecb2e307ebc06e550e5b09fb74c1e33a51f08c49a.webp",
+        "alt": "American Range"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/4f8b4b7541cdaadd8b26ebe1b52aa291d51b4e7c690f01f95b97e76a6ef76664.webp",
+        "alt": "American Range"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 9,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/393270d7e97d4adea583f71ecb2e307ebc06e550e5b09fb74c1e33a51f08c49a.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 27,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/4f8b4b7541cdaadd8b26ebe1b52aa291d51b4e7c690f01f95b97e76a6ef76664.webp"
+      }
+    ]
+  },
+  {
+    "key": "american-panel",
+    "name": "American Panel",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b01be04b076008f95d4f2007c9a24d1f78ba402b64810457cae44062972ff54e.webp",
+        "alt": "American Panel"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 10,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b01be04b076008f95d4f2007c9a24d1f78ba402b64810457cae44062972ff54e.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 28,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b01be04b076008f95d4f2007c9a24d1f78ba402b64810457cae44062972ff54e.webp"
+      }
+    ]
+  },
+  {
+    "key": "alto-shaam",
+    "name": "Alto Shaam",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/29cc6cf7a1c5bdef92906d230ac1910d73ffad94607e1dcf13885f0e5cc81357.webp",
+        "alt": "Alto Shaam"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 11,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/29cc6cf7a1c5bdef92906d230ac1910d73ffad94607e1dcf13885f0e5cc81357.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 29,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/29cc6cf7a1c5bdef92906d230ac1910d73ffad94607e1dcf13885f0e5cc81357.webp"
+      }
+    ]
+  },
+  {
+    "key": "advance-tabco",
+    "name": "Advance Tabco",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/5d2f62539d7ddb3ba7d24c2b4d81da834201bcb76cf51a1f3c405d998215a0f9.webp",
+        "alt": "Advance Tabco"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 12,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/5d2f62539d7ddb3ba7d24c2b4d81da834201bcb76cf51a1f3c405d998215a0f9.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 30,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/5d2f62539d7ddb3ba7d24c2b4d81da834201bcb76cf51a1f3c405d998215a0f9.webp"
+      }
+    ]
+  },
+  {
+    "key": "vulcan",
+    "name": "Vulcan",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/e8ae2201fe2e421b1b9d8265337114cc099b27d14961e84e55960ff0b2a3ce80.webp",
+        "alt": "Vulcan"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/84277ee1cd1df5fc631ce9c654b00b81e926ed38c2040b9b037bf79d5bf96ce6.webp",
+        "alt": "Vulcan"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 13,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/e8ae2201fe2e421b1b9d8265337114cc099b27d14961e84e55960ff0b2a3ce80.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 0,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/84277ee1cd1df5fc631ce9c654b00b81e926ed38c2040b9b037bf79d5bf96ce6.webp"
+      },
+      {
+        "section": "shop",
+        "sort_order": 0,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/84277ee1cd1df5fc631ce9c654b00b81e926ed38c2040b9b037bf79d5bf96ce6.webp"
+      }
+    ]
+  },
+  {
+    "key": "vollrath",
+    "name": "Vollrath",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/53119f5a710d430a04c2878b7c6dee8c619ec3c74c680864bd07f225866e76c4.webp",
+        "alt": "Vollrath"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/be693488ed1eb886979351efb808a6d390716c58fa1d0a3d40333cc95257ee99.webp",
+        "alt": "Vollrath"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 14,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/53119f5a710d430a04c2878b7c6dee8c619ec3c74c680864bd07f225866e76c4.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 1,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/be693488ed1eb886979351efb808a6d390716c58fa1d0a3d40333cc95257ee99.webp"
+      },
+      {
+        "section": "shop",
+        "sort_order": 1,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/be693488ed1eb886979351efb808a6d390716c58fa1d0a3d40333cc95257ee99.webp"
+      }
+    ]
+  },
+  {
+    "key": "vitamix",
+    "name": "Vitamix",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/f84d57de6fb7c19d54c597014b69390ede5def5f09ff69e71404681313570e0a.webp",
+        "alt": "Vitamix"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b0958f4b7dcc18065461ba16fa5db371d1cbcad73d306fce9f3e9ed7b273f8a8.webp",
+        "alt": "Vitamix"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 15,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/f84d57de6fb7c19d54c597014b69390ede5def5f09ff69e71404681313570e0a.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 2,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b0958f4b7dcc18065461ba16fa5db371d1cbcad73d306fce9f3e9ed7b273f8a8.webp"
+      },
+      {
+        "section": "shop",
+        "sort_order": 2,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b0958f4b7dcc18065461ba16fa5db371d1cbcad73d306fce9f3e9ed7b273f8a8.webp"
+      }
+    ]
+  },
+  {
+    "key": "true",
+    "name": "True",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/e35e5dade3bbecf7f950bfafa26dce55d0b6132fd4f3ad797569f3094beaa557.webp",
+        "alt": "True"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/a082d1c2d000c136bbed1381edda2e5ece218509798ec9bff85d93f6865c74b9.webp",
+        "alt": "True"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 16,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/e35e5dade3bbecf7f950bfafa26dce55d0b6132fd4f3ad797569f3094beaa557.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 3,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/a082d1c2d000c136bbed1381edda2e5ece218509798ec9bff85d93f6865c74b9.webp"
+      },
+      {
+        "section": "shop",
+        "sort_order": 3,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/a082d1c2d000c136bbed1381edda2e5ece218509798ec9bff85d93f6865c74b9.webp"
+      }
+    ]
+  },
+  {
+    "key": "pitco",
+    "name": "Pitco",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/f81cf6e3d1f296b5649b4819e56cb4b0dc4faad38be47e19a29393d11a0e59ad.webp",
+        "alt": "Pitco"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b0bb7157e83ceac1948fa0fbf75458ec36be81501af32cf3cbb13b2dd78b5cfe.webp",
+        "alt": "Pitco"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 17,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/f81cf6e3d1f296b5649b4819e56cb4b0dc4faad38be47e19a29393d11a0e59ad.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 4,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b0bb7157e83ceac1948fa0fbf75458ec36be81501af32cf3cbb13b2dd78b5cfe.webp"
+      },
+      {
+        "section": "shop",
+        "sort_order": 4,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b0bb7157e83ceac1948fa0fbf75458ec36be81501af32cf3cbb13b2dd78b5cfe.webp"
+      }
+    ]
+  },
+  {
+    "key": "perlick",
+    "name": "Perlick",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/bb7a4a67ce8f27cec849feb9a8bd5e728f08399d2a2ad639c39efa86fb15f531.webp",
+        "alt": "Perlick"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/a7a2fb63660c916accc55ea2fdcfc932aacc3758f3de100ea86d63e8af46a4ca.webp",
+        "alt": "Perlick"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 18,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/bb7a4a67ce8f27cec849feb9a8bd5e728f08399d2a2ad639c39efa86fb15f531.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 5,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/a7a2fb63660c916accc55ea2fdcfc932aacc3758f3de100ea86d63e8af46a4ca.webp"
+      },
+      {
+        "section": "shop",
+        "sort_order": 5,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/a7a2fb63660c916accc55ea2fdcfc932aacc3758f3de100ea86d63e8af46a4ca.webp"
+      }
+    ]
+  },
+  {
+    "key": "manitowoc",
+    "name": "Manitowoc",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/40e8e28ae2a716a7a0b935a9329a1643ab30725b1a289138467200cf70067a22.webp",
+        "alt": "Manitowoc"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/38c30b78c8381fd0a98fe0202cc3b94a51b9e14aec58a72e068e09c639a4781e.webp",
+        "alt": "Manitowoc"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 19,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/40e8e28ae2a716a7a0b935a9329a1643ab30725b1a289138467200cf70067a22.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 6,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/38c30b78c8381fd0a98fe0202cc3b94a51b9e14aec58a72e068e09c639a4781e.webp"
+      },
+      {
+        "section": "shop",
+        "sort_order": 6,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/38c30b78c8381fd0a98fe0202cc3b94a51b9e14aec58a72e068e09c639a4781e.webp"
+      }
+    ]
+  },
+  {
+    "key": "liebherr",
+    "name": "Liebherr",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/ba3fc441adfbd842d737e26b5618cfcb4811cd331709ea0fb488af1f00d93bad.webp",
+        "alt": "Liebherr"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/d5306287ea1cb985395a7901e1b565b1b68a3128401bf8d74d634dcfe0cb402e.webp",
+        "alt": "Liebherr"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 20,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/ba3fc441adfbd842d737e26b5618cfcb4811cd331709ea0fb488af1f00d93bad.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 7,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/d5306287ea1cb985395a7901e1b565b1b68a3128401bf8d74d634dcfe0cb402e.webp"
+      }
+    ]
+  },
+  {
+    "key": "krowne",
+    "name": "Krowne",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/77f6e18d21e94d57e5dacfd6903cb3b899031ba2946920580e540d03f6050101.webp",
+        "alt": "Krowne"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/ed5b56cda99e5130de9e7c7f4f7cca14af7b18b909b7b3057cf68538048d1180.webp",
+        "alt": "Krowne"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 21,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/77f6e18d21e94d57e5dacfd6903cb3b899031ba2946920580e540d03f6050101.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 8,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/ed5b56cda99e5130de9e7c7f4f7cca14af7b18b909b7b3057cf68538048d1180.webp"
+      }
+    ]
+  },
+  {
+    "key": "kold-draft",
+    "name": "Kold Draft",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/24fe1b7063a713a12f19923f4ca1d579a6e5d2cbac053d9b8d7c77d8237c3276.webp",
+        "alt": "Kold Draft"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/2279e1e2c409eb505d5eb332db34f5d5d1e1e89d944fd1f6de4bcf4954025ee6.webp",
+        "alt": "Kold Draft"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 22,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/24fe1b7063a713a12f19923f4ca1d579a6e5d2cbac053d9b8d7c77d8237c3276.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 9,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/2279e1e2c409eb505d5eb332db34f5d5d1e1e89d944fd1f6de4bcf4954025ee6.webp"
+      }
+    ]
+  },
+  {
+    "key": "ice-o-matic",
+    "name": "Ice o Matic",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/569adedc05fe90ee4d9a09156c237f0ed92ee33b6d25a752b8f27d1f43a58841.webp",
+        "alt": "Ice o Matic"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/4d8b3f463cb6ee112552fea2a74e7202f1101aa8f8730d60f91353cbd54d7156.webp",
+        "alt": "Ice o Matic"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 23,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/569adedc05fe90ee4d9a09156c237f0ed92ee33b6d25a752b8f27d1f43a58841.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 10,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/4d8b3f463cb6ee112552fea2a74e7202f1101aa8f8730d60f91353cbd54d7156.webp"
+      }
+    ]
+  },
+  {
+    "key": "hoshizaki",
+    "name": "Hoshizaki",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b40153333bad6ceddd1361e697dc7b648443ff4b4346f7e8c8c2884af13515aa.webp",
+        "alt": "Hoshizaki"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/91ec7ff3ce358ecc3742d93e71fa3ff86bf6befcf3bbc589f74a5af7536d4e38.webp",
+        "alt": "Hoshizaki"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 24,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/b40153333bad6ceddd1361e697dc7b648443ff4b4346f7e8c8c2884af13515aa.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 11,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/91ec7ff3ce358ecc3742d93e71fa3ff86bf6befcf3bbc589f74a5af7536d4e38.webp"
+      }
+    ]
+  },
+  {
+    "key": "hestan",
+    "name": "Hestan",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/7a1fda3951456845c1d3984990ef9e5b87f8c3a4af9c508ee8cd85914366a2f7.webp",
+        "alt": "Hestan"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/51c2805c00ef496aab72350ce22a40d2033b072eba6db240f768cccee41b13d1.webp",
+        "alt": "Hestan"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 25,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/7a1fda3951456845c1d3984990ef9e5b87f8c3a4af9c508ee8cd85914366a2f7.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 12,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/51c2805c00ef496aab72350ce22a40d2033b072eba6db240f768cccee41b13d1.webp"
+      }
+    ]
+  },
+  {
+    "key": "glastender",
+    "name": "Glastender",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/8ab327930d94bd5c19d589f79a05f0dd41cc33963ddb62fe38e323cb7d04e67c.webp",
+        "alt": "Glastender"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/d8479e7d99d0ccf5c2abb660823aa634c9aeae4d76f3934717152f7e052b1540.webp",
+        "alt": "Glastender"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 26,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/8ab327930d94bd5c19d589f79a05f0dd41cc33963ddb62fe38e323cb7d04e67c.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 13,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/d8479e7d99d0ccf5c2abb660823aa634c9aeae4d76f3934717152f7e052b1540.webp"
+      }
+    ]
+  },
+  {
+    "key": "eagle-group",
+    "name": "Eagle Group",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/e48eba298f13dd439b645c38983af110bc9c8a75d9ca7ea2e92fea0b1bfea3a7.webp",
+        "alt": "Eagle Group"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/abbeb884a1c78cc5c73d14b262aae5393cd1a34e77e549accd63c70309802de0.webp",
+        "alt": "Eagle Group"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 27,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/e48eba298f13dd439b645c38983af110bc9c8a75d9ca7ea2e92fea0b1bfea3a7.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 14,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/abbeb884a1c78cc5c73d14b262aae5393cd1a34e77e549accd63c70309802de0.webp"
+      }
+    ]
+  },
+  {
+    "key": "duke",
+    "name": "Duke",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/565d6a0c499f95eda57c92262fe6a31673d4c3d25cda02863a1202ce847b069e.webp",
+        "alt": "Duke"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/29cfe24aeded58c063f8c159f912ddc5fddf57f27107ead0ea8578bbe8546347.webp",
+        "alt": "Duke"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 28,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/565d6a0c499f95eda57c92262fe6a31673d4c3d25cda02863a1202ce847b069e.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 15,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/29cfe24aeded58c063f8c159f912ddc5fddf57f27107ead0ea8578bbe8546347.webp"
+      }
+    ]
+  },
+  {
+    "key": "chill-rite",
+    "name": "Chill rite",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/84f1d73c32266b003b3b14bcb97949e1eaf9965f2050596009c8a1272af37808.webp",
+        "alt": "Chill rite"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/6ac73007768d13728ef8fe1081aeabf5cd93cbbea134c0e01f88ef86afacf5b1.webp",
+        "alt": "Chill rite"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 29,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/84f1d73c32266b003b3b14bcb97949e1eaf9965f2050596009c8a1272af37808.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 16,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/6ac73007768d13728ef8fe1081aeabf5cd93cbbea134c0e01f88ef86afacf5b1.webp"
+      }
+    ]
+  },
+  {
+    "key": "carlisle",
+    "name": "Carlisle",
+    "logos": [
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/f975068d34e5aa3f2adf0ef549471a1a7d9252e9a76e4d3afe8354e5d0e87bd8.webp",
+        "alt": "Carlisle"
+      },
+      {
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/7d6e078d44f7c9feb70ec2e0ea98b8a0ab6c78ccb9cb58f2ca3f12aa84961938.webp",
+        "alt": "Carlisle"
+      }
+    ],
+    "placements": [
+      {
+        "section": "home",
+        "sort_order": 30,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/f975068d34e5aa3f2adf0ef549471a1a7d9252e9a76e4d3afe8354e5d0e87bd8.webp",
+        "fallback": ""
+      },
+      {
+        "section": "vendor",
+        "sort_order": 17,
+        "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/7d6e078d44f7c9feb70ec2e0ea98b8a0ab6c78ccb9cb58f2ca3f12aa84961938.webp"
+      }
+    ]
+  }
+]

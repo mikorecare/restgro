@@ -1,0 +1,164 @@
+[
+  {
+    "id": 0,
+    "group": "equipment",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/388c4cc2443fe5d71c0f7bf238c851a7751ab20f1e66fe6693d7a5fad2682dda.webp",
+    "name": "Hoshizaki Soda Dispenser w/ Integrated Ice Bin, Used Reconditioned",
+    "category": "Beverage Dispensers",
+    "price": "$1,899.00",
+    "sold": false
+  },
+  {
+    "id": 1,
+    "group": "equipment",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/ac3eea5ebe4f98ae6c82b7023f561a9391e8b6271133b0fe01dabf1ce612aae7.webp",
+    "name": "FETCO® LUXUS® Thermal Beverage Dispensers",
+    "category": "Beverage Dispensers",
+    "price": "$679.00",
+    "sold": false
+  },
+  {
+    "id": 2,
+    "group": "equipment",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/66622bba89fba83d12e38cdbf9ca448f6f8fba83f557e48992ead85bc2608ab1.webp",
+    "name": "Crathco® G-Cool™ Series Double Bowl Refrigerated Beverage Dispenser",
+    "category": "Used",
+    "price": "$1,299.00",
+    "sold": false
+  },
+  {
+    "id": 3,
+    "group": "equipment",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2fd3322c1c8fb96e730061ba32813651e052a69b78cacb5c94474ef2ebcd7bdd.webp",
+    "name": "FETCO® CBS-52H Commercial Twin Coffee Brewer",
+    "category": "Beverage Dispensers",
+    "price": "$1,449.00",
+    "sold": false
+  },
+  {
+    "id": 4,
+    "group": "equipment",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f02129a29c0277e29cdc831316bbdef9b12dc0fbfc4a392ed45d855f723e1c5d.webp",
+    "name": "BUNN® Commercial Single Satellite Coffee Brewer",
+    "category": "Beverage Equipment",
+    "price": "$899.00",
+    "sold": false
+  },
+  {
+    "id": 5,
+    "group": "furniture",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/1df5aeea4f3cb07c6b1e01ee0a6159f5ee4121f9862bd6429396780ee3d344e4.webp",
+    "name": "Commercial Aluminum Rolling Sheet Pan Rack",
+    "category": "Commercial Cooking Equipment",
+    "price": "$199.00",
+    "sold": false
+  },
+  {
+    "id": 6,
+    "group": "furniture",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/30c77496531fc4f211dfd67f9b7c290b505e9a70b37a3eabfb6b984b797f5136.webp",
+    "name": "Green Epoxy 5-Shelf Wire Shelving Unit",
+    "category": "Commercial Kitchen Equipment",
+    "price": "$99.00 – $229.00",
+    "sold": false
+  },
+  {
+    "id": 7,
+    "group": "furniture",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/2095fb79290d687efe712c6928e2260859aa10b163b869ddd0f7e17f0cc01e9e.webp",
+    "name": "36″ x 15″ Green Epoxy Wall-Mounted Wire Shelf",
+    "category": "Racks, Shelving & Storage",
+    "price": "$69.00",
+    "sold": false
+  },
+  {
+    "id": 8,
+    "group": "furniture",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/45d2d8b2539b149f5f3f1e6c50f75339545f5d6a029ae860a6b097fd239b7f4b.webp",
+    "name": "36″ x 16″ x 72″ Chrome 5-Shelf Wire Shelving Unit",
+    "category": "Commercial Cooking Equipment",
+    "price": "$129.00",
+    "sold": false
+  },
+  {
+    "id": 9,
+    "group": "featured",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/f5fd3ef4af53925b4218326176cf03c8728d85b626cc458b05d844be184ab158.webp",
+    "name": "Walk-In Cooler/Freezer Combo, Used Reconditioned",
+    "category": "Commercial Refrigeration",
+    "price": "$14,999.00",
+    "sold": false
+  },
+  {
+    "id": 10,
+    "group": "featured",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b94deb65c5f2fc4d23e26b1ae5367653adae0cab3942be1bea3bfe84cd8860f1.webp",
+    "name": "Multi-Well Refrigerated Buffet Service Counter, Used Reconditioned",
+    "category": "Commercial Buffets & Cold Food Tables",
+    "price": "$3,249.00",
+    "sold": false
+  },
+  {
+    "id": 11,
+    "group": "featured",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/d49150e8e2855f29f65c3a70be527289f2297e38a93366c5063ac0176f4d86ad.webp",
+    "name": "Mono FG247-G28S01 Electric 3 Deck Oven",
+    "category": "Baking Equipment",
+    "price": "$4,899.00",
+    "sold": true
+  },
+  {
+    "id": 12,
+    "group": "featured",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/37ecd117c5a74e10d5e81d17083e3c0ea8ff1b424298b2b6ab687b3353f2a6e3.webp",
+    "name": "Baxter Oven 54″ x 54″ x 74″",
+    "category": "Baking Equipment",
+    "price": "$14,999.00",
+    "sold": false
+  },
+  {
+    "id": 13,
+    "group": "featured",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/49d2445af9aeb45d325f7771021b6ac52743ac889259888036510d90aa429aea.webp",
+    "name": "Turbo Chef HHD-9500-1 Pizza Oven",
+    "category": "Commercial Cooking Equipment",
+    "price": "$9,599.00",
+    "sold": false
+  },
+  {
+    "id": 14,
+    "group": "new",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/b88230953449bab22685c17be8bec4c538ee0c4387bc61c487fdf5c641c57e38.webp",
+    "name": "Vulcan VC4GD-1 1D150K Natural Gas Single Deck Full Size Gas Convection Oven",
+    "category": "Commercial Cooking Equipment",
+    "price": "$6,229.00",
+    "sold": false
+  },
+  {
+    "id": 15,
+    "group": "new",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/16334844aa655739b4c6f9c30c5b87184a03d19e6583f96bfaccf63a8e197b42.webp",
+    "name": "Vollrath CBGHD-36 36″ Heavy-Duty Radiant Charbroiler",
+    "category": "Commercial Cooking Equipment",
+    "price": "$3,833.65",
+    "sold": false
+  },
+  {
+    "id": 16,
+    "group": "new",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/d5f31436e6d6bebc5d1305df18ffe2afe020aefd99b71c800cb13461fc3adae5.webp",
+    "name": "Vollrath 71001 Cayenne Full Size Countertop Warmer",
+    "category": "Commercial Cooking Equipment",
+    "price": "$211.00",
+    "sold": false
+  },
+  {
+    "id": 17,
+    "group": "new",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/products/78825dd3c7fe3418a160f319b14ba81f0ddc3a9ed2f531625d59d3c9c808b534.webp",
+    "name": "Vollrath 40952 12″ Heavy Duty Meat Slicer",
+    "category": "Commercial Cooking Equipment",
+    "price": "$2,435.56",
+    "sold": false
+  }
+]
