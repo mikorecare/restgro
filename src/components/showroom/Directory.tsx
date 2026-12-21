@@ -31,7 +31,7 @@ export function Product({ id, close }: { id: number; close: () => void }) {
       {product?.image&&<Image width={400} height={310} src={product.image} alt={product.name} />}
       <small>{product?.category}</small>
       <h3>{product?.name??pin.label}</h3>
-      {state.status!=="ready"?<DataStatus status={state.status} retry={retry} label="product details"/>:!product?<p>This specific item is not currently listed.</p>:null}
+      {state.status!=="ready"?<DataStatus variant="card" status={state.status} retry={retry} label="product details"/>:!product?<p>This specific item is not currently listed.</p>:null}
       <p>Explore this type of equipment and other commercial kitchen products in the RestGro shop.</p>
       <a className="walk-primary" href={shopPath}>
         Go to Page →

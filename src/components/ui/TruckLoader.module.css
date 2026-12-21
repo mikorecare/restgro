@@ -1,0 +1,127 @@
+﻿.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  grid-column: 1 / -1;
+  gap: 0.5rem;
+  min-width: 0;
+  max-width: 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  font-weight: 500;
+}
+.loader svg {
+  width: var(--truck-size);
+  max-width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+.inline {
+  display: inline-flex;
+  flex-direction: row;
+  vertical-align: middle;
+  --truck-size: 2.75rem;
+}
+.card {
+  min-height: 6rem;
+  --truck-size: clamp(4rem, 12vw, 6rem);
+}
+.section {
+  min-height: 10rem;
+  --truck-size: clamp(6rem, 18vw, 10rem);
+}
+.page {
+  min-height: 65svh;
+  --truck-size: clamp(8rem, 24vw, 14rem);
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  pointer-events: none;
+  --truck-size: clamp(5rem, 16vw, 9rem);
+}
+.overlay svg {
+  max-height: 65%;
+}
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wheel {
+    animation: spin 0.68s linear infinite;
+  }
+  .road {
+    animation: travel 0.36s linear infinite;
+  }
+  .body {
+    animation: bounce 0.55s ease-in-out infinite alternate;
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes travel {
+  to {
+    transform: translateX(-36px);
+  }
+}
+@keyframes bounce {
+  to {
+    transform: translateY(-1.5px);
+  }
+}
+
+.skeleton {
+  position: relative;
+  overflow: hidden;
+}
+.skeleton .image,
+.lines::before,
+.lines::after {
+  background: color-mix(
+    in srgb,
+    var(--brand-blue) 9%,
+    var(--surface-secondary)
+  );
+}
+.lines::before,
+.lines::after {
+  content: "";
+  display: block;
+  height: 0.75rem;
+  border-radius: 0.4rem;
+  margin-block: 0.5rem;
+}
+.lines::after {
+  width: 60%;
+}
+.home .lines {
+  min-height: 10rem;
+}
+.skeleton .overlay {
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--surface) 65%, transparent);
+}
+/* Keep just the first responsive row, even when fewer than five cards fit. */
+.skeleton .row {
+  grid-template-rows: auto;
+  grid-auto-rows: 0;
+  row-gap: 0;
+  overflow: hidden;
+}
+.row > div {
+  overflow: hidden;
+}
+.lines::before {
+  width: 90%;
+}

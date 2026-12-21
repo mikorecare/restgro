@@ -43,7 +43,7 @@ function ProductRow({products,furniture=false}:{products:Product[];furniture?:bo
 export function FeaturedInventory() {
   const {state,retry}=usePublicData(loadProducts);
   return <section id="equipment" tabIndex={-1} aria-label="Featured inventory" className="rg-stock">
-        {state.status!=="ready" ? <DataStatus status={state.status} retry={retry} label="featured inventory"/> : placedProducts(state.data,"home-equipment").length+placedProducts(state.data,"home-furniture").length===0 ? <DataStatus status="empty" retry={retry} label="featured products"/> : <><ProductRow products={state.data}/><ProductRow products={state.data} furniture/></>}
+        {state.status!=="ready" ? <DataStatus grid="home" status={state.status} retry={retry} label="featured inventory"/> : placedProducts(state.data,"home-equipment").length+placedProducts(state.data,"home-furniture").length===0 ? <DataStatus status="empty" retry={retry} label="featured products"/> : <><ProductRow products={state.data}/><ProductRow products={state.data} furniture/></>}
         <a className="rg-btn blue rg-more" href="/shop/">View all equipment <Icon name="arrow"/></a>
         <p><a href={site.phone.href}>Call for current prices and availability.</a></p>
       </section>;

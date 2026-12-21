@@ -1,4 +1,10 @@
 # Change history — external patch baseline
+
+## 2026-12-21 - Delivery truck loading states
+
+Added five responsive SVG loader variants for live reads, static reduced-motion rendering and one placeholder row per pending product grid. Shop reports empty brand and category lists. Added a Playwright regression for delayed catalog responses, failure, retry, success and empty results.
+
+## Earlier changes
 These changes were prepared in prior ChatGPT work; installation and current behavior must be verified in Git.
 - Dedicated App Router pages and modular service pages; shared marketing components.
 - Services mega menu and navigation fixes.

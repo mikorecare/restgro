@@ -45,7 +45,7 @@ export function ServicePage({slug}:{slug:string}){
  const {state,retry}=usePublicData(loadServices);
  const service=state.status==="ready"?state.data.find(s=>s.key===slug):undefined;
  return <main className={styles.page}>
- {state.status!=="ready"?<DataStatus status={state.status} retry={retry} label="service"/>:service?<ServiceBody service={service}/>:<DataStatus status="empty" retry={retry} label="service"/>}
+ {state.status!=="ready"?<DataStatus variant="page" status={state.status} retry={retry} label="service"/>:service?<ServiceBody service={service}/>:<DataStatus status="empty" retry={retry} label="service"/>}
  <MarketingSections wrapNewsletter={content=><Reveal direction="up">{content}</Reveal>} wrapCTA={content=><Reveal direction="fade">{content}</Reveal>}/>
  </main>;
 }
