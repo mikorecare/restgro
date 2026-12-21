@@ -1,0 +1,653 @@
+/* Public card surfaces. Existing component selectors act as adapters for the
+   static, legacy and live renderers. Use rg-card for new standalone panels. */
+.rg-site {
+  --card-ink: #102e43;
+  --card-price: #a34808;
+  --card-stroke: #d9e4eb;
+  --card-shade: 16 52 77;
+  --card-radius: 20px;
+  --card-pad: clamp(20px, 2.1vw, 34px);
+  --card-ease: 200ms cubic-bezier(.2,.7,.25,1);
+  --card-depth: inset 0 1px 0 #ffffff60, 0 2px 4px rgb(var(--card-shade) / .045),
+    0 12px 24px -12px rgb(var(--card-shade) / .17);
+  --card-raised: inset 0 1px 0 #ffffff40, 0 3px 6px rgb(var(--card-shade) / .08),
+    0 17px 30px -12px rgb(var(--card-shade) / .26);
+}
+.dark .rg-site {
+  --card-ink: #edf7ff;
+  --card-price: #ffb36c;
+  --card-stroke: #36485a;
+  --card-shade: 0 0 0;
+  --card-depth: inset 0 1px 0 #ffffff08, 0 2px 4px #0002, 0 14px 28px -12px #0006;
+  --card-raised: inset 0 1px 0 #ffffff12, 0 14px 30px -8px #0009;
+}
+
+.rg-site :is(
+  .rg-card, .rg-shop-card, .rg-products article, .rg-shop-category,
+  .rg-cards > article, .rg-cards .rg-engineer, .rg-service-feature,
+  .rg-shipping .rg-wrap > div, .rg-values > div,
+  .rg-legacy-content .gridCards article, .rg-legacy-content .reviews article,
+  .rg-about-purpose article, .rg-team-card, .rg-about-values article,
+  .rg-blog-card, .rg-careers-job, .rg-contact-card, .rg-contact-map,
+  .rg-buy-steps article, .rg-buy-category-grid article, .rg-buy-form,
+  .rg-auth-card, .rg-influencer-form, .rg-shop-brands button, .rg-vendor-grid li
+) {
+  box-sizing: border-box;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--card-ink);
+  border: 1px solid var(--card-edge, var(--card-stroke));
+  border-radius: var(--card-corner, var(--card-radius));
+  box-shadow: var(--card-shadow, var(--card-depth));
+  background: var(--card-finish,
+    radial-gradient(ellipse at 100% 0, color-mix(in srgb, var(--card-accent, var(--blue)) 6%, transparent), transparent 55%),
+    linear-gradient(160deg, var(--surface) 62%, var(--surface-secondary)));
+  transition: border-color var(--card-ease), box-shadow var(--card-ease),
+    translate var(--card-ease), opacity var(--card-ease);
+}
+
+/* Product photography has its own neutral light box, independent of theme.
+   Insets leave room for the edge highlight. Actions never cover the item. */
+.rg-site .rg-shop {
+  background: var(--background);
+  color: var(--foreground);
+}
+.rg-site :is(.rg-shop-muted,.rg-buy-categories) {
+  background: var(--surface-secondary);
+  color: var(--foreground);
+}
+.rg-site :is(.rg-products article, .rg-shop-card, .rg-shop-category) {
+  --card-finish: linear-gradient(160deg, var(--surface-tertiary), var(--surface) 48%);
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  height: 100%;
+}
+.rg-site :is(.rg-products article, .rg-shop-card) {
+  container-type: inline-size;
+}
+.rg-site :is(.rg-products article .rg-photo, .rg-shop-card .rg-shop-photo) {
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin: 9px 9px 0;
+  aspect-ratio: 1.12;
+  border-radius: 12px;
+  background: radial-gradient(ellipse at 50% 42%, #fff 55%, #edf3f6);
+  box-shadow: inset 0 0 0 1px #102e430d;
+  color: #52616b;
+  font-size: 14px;
+}
+.rg-site :is(.rg-products article .rg-photo, .rg-shop-card .rg-shop-photo) > img {
+  position: absolute;
+  inset: 0;
+  padding: 0;
+  width: auto;
+  height: auto;
+  max-width: 88%;
+  max-height: 88%;
+  margin: auto;
+  object-fit: contain;
+}
+.rg-site :is(.rg-products article .rg-copy, .rg-shop-card .rg-shop-card-copy) {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  flex: 1;
+  min-height: 0;
+  padding: clamp(12px, 7cqi, 22px);
+}
+.rg-site :is(.rg-products article .rg-copy, .rg-shop-card-copy) > small {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--link);
+  font: 700 11px/1.5 var(--font-open-sans), sans-serif;
+  letter-spacing: .055em;
+  text-transform: uppercase;
+}
+.rg-site :is(.rg-products .rg-copy, .rg-shop-card-copy) > small:empty { display: none; }
+.rg-site :is(.rg-products .rg-copy, .rg-shop-card-copy) > small::before {
+  content: "";
+  flex: 0 0 14px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--orange);
+}
+.rg-site :is(.rg-products .rg-copy > h3, .rg-shop-card .rg-shop-name) {
+  margin: 9px 0 20px;
+  color: var(--card-ink);
+  font: 700 clamp(15px, 7cqi, 18px)/1.42 var(--font-open-sans), sans-serif;
+  letter-spacing: -.018em;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.rg-site :is(.rg-shop-card-copy, .rg-products .rg-copy) > strong {
+  margin-top: auto;
+  color: var(--card-price);
+  font: 700 clamp(16px, 7.4cqi, 21px)/1.4 var(--font-open-sans), sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.rg-site .rg-sold {
+  align-self: flex-start;
+  padding: 2px 9px;
+  margin-top: 5px;
+  border: 1px solid var(--border);
+  background: var(--surface-secondary);
+  border-radius: 5px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+.rg-site .rg-card-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44px;
+  gap: 8px;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+  margin-top: 15px;
+}
+.rg-site .rg-card-actions :is(button,a) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  color: var(--link);
+  background: var(--surface-secondary);
+  font: 700 13px/1.25 var(--font-open-sans), sans-serif;
+  cursor: pointer;
+}
+.rg-site .rg-card-actions button {
+  background: #10364e;
+  border-color: transparent;
+  color: white;
+}
+.dark .rg-site .rg-card-actions button { color: #052638; background: #53cfff; }
+.rg-card-actions svg { width: 18px; height: 18px; flex: none; }
+@container (width < 185px) {
+  .rg-site .rg-card-actions button svg { display: none; }
+  .rg-site .rg-card-actions { gap: 5px; }
+  .rg-site .rg-card-actions button { font-size: 12px; }
+}
+.rg-site :is(.rg-shop-dialog, .rg-stock dialog, .walk-product) {
+  border: 1px solid var(--card-stroke);
+  border-radius: var(--card-radius);
+  box-shadow: 0 24px 80px #01142440;
+}
+.rg-site :is(.rg-shop-dialog,.rg-stock dialog) {
+  color: var(--card-ink);
+  background: var(--surface);
+}
+.rg-site :is(.rg-shop-dialog,.rg-stock dialog) > img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: min(36vh, 320px);
+  object-fit: contain;
+  margin: 10px auto 18px;
+  border-radius: 10px;
+  background: white;
+}
+.rg-site .rg-shop-dialog p { color: var(--card-price); }
+.rg-site .rg-shop-dialog .rg-shop-close { color: var(--foreground); }
+.rg-site .rg-shop-grid > .rg-shop-reveal { min-width: 0; }
+.rg-site .rg-shop-name { cursor: pointer; }
+.rg-site .rg-shop .rg-shop-btn {
+  color: #052639;
+  background: var(--blue);
+  border-radius: 10px;
+}
+.rg-site .rg-shop .rg-shop-btn:hover { background: #65d7ff; }
+.rg-site .rg-shop .rg-shop-heading h2 span { color: var(--link); }
+.rg-site .rg-shop .rg-shop-filter button { color: var(--link); font-weight: 700; }
+.rg-site .rg-stock dialog h3 { margin: 14px 0; font-size: 20px; }
+.rg-site .walk-product:not(.walk-destination) img {
+  max-height: 30dvh;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  border-radius: 10px;
+  object-fit: contain;
+}
+.rg-site .walk-links button {
+  background: linear-gradient(140deg,#fff,#f0f7fb);
+  color: #10334e;
+  box-shadow: 0 3px 8px #0517250c;
+}
+.rg-site .walk-links button:is(:hover,:focus-visible) { border-color: var(--blue); background: #e0f5ff; }
+.rg-site .walk-links button img { object-fit: contain; }
+
+
+/* Categories use a separate caption rail instead of text over the photo. */
+.rg-site .rg-shop-category {
+  --card-finish: radial-gradient(ellipse at 50% 30%,white 45%,#eef5f9);
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+}
+.rg-site .rg-shop-category img {
+  object-fit: contain;
+  margin: auto;
+  width: auto;
+  height: auto;
+  max-width: 90%;
+  max-height: clamp(120px, 14vw, 208px);
+  padding-block: 16px;
+}
+.rg-site .rg-shop-category span {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 72px;
+  padding: 14px clamp(12px,1.25vw,22px);
+  color: var(--card-ink);
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  font: 700 clamp(15px,1.2vw,20px)/1.35 var(--font-quicksand), sans-serif;
+  text-transform: none;
+}
+.rg-site .rg-shop-category span::after, .rg-site .rg-cards article .rg-btn::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  flex: none;
+  border-top: 2px solid;
+  border-right: 2px solid;
+  rotate: 45deg;
+  color: var(--link);
+  margin-right: 4px;
+}
+
+/* Brand marks keep their original colors on white porcelain in both themes. */
+.rg-site :is(.rg-shop-brands button, .rg-vendor-grid li) {
+  --card-finish: linear-gradient(150deg,#fff 62%,#eef5fa);
+  --card-corner: 16px;
+  --card-edge: #d3dfe7;
+}
+.rg-site .rg-shop-brands button { padding: 14px; }
+.rg-site .rg-shop-brands { gap: clamp(12px,1.6vw,26px); }
+.rg-site .rg-vendor-page .rg-vendor-grid li { aspect-ratio: 1.38; }
+.rg-site .rg-vendor-logo img, .rg-site .rg-shop-brands img { object-fit: contain; }
+.rg-site .rg-vendor-page .rg-vendor-grid li:has(a):hover { transform: none; }
+.rg-site :is(.rg-chains,.rg-brands) .rg-track {
+  background: transparent;
+  border-radius: 0;
+}
+.rg-site .rg-track > div { padding: 6px; }
+.rg-site .rg-track > div img {
+  padding: clamp(10px,1.2vw,22px);
+  height: 100%;
+  width: 100%;
+  max-height: 140px;
+  object-fit: contain;
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #d9e4eb;
+  box-shadow: 0 3px 5px #12334509;
+}
+.rg-site .rg-chains .rg-track > div img { max-height: 110px; }
+
+/* Service illustrations, process steps and the existing legacy renderer. */
+.rg-site :is(.rg-cards article,.rg-service-feature,.rg-buy-steps article,.rg-legacy-content .gridCards article) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: var(--card-pad);
+  text-align: left;
+  gap: 0;
+  background: radial-gradient(ellipse at 8% 0%, color-mix(in srgb,var(--blue) 10%,transparent),transparent 62%),var(--surface);
+}
+/* Concentric arcs reference the round service emblems and drafting plans. */
+.rg-site :is(.rg-cards article, .rg-service-feature):has(h3) {
+  background:
+    radial-gradient(circle at calc(100% - 38px) 30px, var(--orange) 3px, transparent 4px),
+    radial-gradient(circle at 100% 0, transparent 47px, #00aeef38 48px, transparent 49px 66px, #00aeef25 67px, transparent 68px 85px, #00aeef18 86px, transparent 87px),
+    linear-gradient(155deg, color-mix(in srgb,var(--blue) 9%,var(--surface)),var(--surface) 50%);
+}
+.rg-site :is(.rg-service-feature,.rg-cards article) > img:first-child:not(:only-child) {
+  width: clamp(78px,7vw,104px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 50%;
+  box-shadow: 0 8px 16px -6px #00608b4d, 0 0 0 5px color-mix(in srgb,var(--blue) 10%,transparent);
+}
+.rg-site .rg-service-feature:has(img:only-child), .rg-site .rg-cards .rg-engineer {
+  justify-content: center;
+  align-items: center;
+  min-height: 0;
+  --card-finish: radial-gradient(ellipse at center,#fff 55%,#e3f3fc);
+}
+.rg-site .rg-service-feature:has(img:only-child) { background: var(--card-finish); }
+.rg-site .rg-cards .rg-engineer img { max-height: 410px; object-fit: contain; }
+.rg-site :is(.rg-cards article, .rg-buy-steps article, .rg-service-feature) h3 {
+  color: var(--card-ink);
+  font: 700 clamp(20px,1.65vw,26px)/1.32 var(--font-quicksand), sans-serif;
+  margin: 22px 0 12px;
+  text-align: left;
+}
+.rg-site :is(.rg-cards article,.rg-buy-steps article,.rg-service-feature,.rg-legacy-content .gridCards article) p {
+  font: 400 16px/1.68 var(--font-open-sans), sans-serif;
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+.rg-site .rg-cards article .rg-btn {
+  width: 100%;
+  margin: auto 0 0;
+  border-radius: 10px;
+  padding: 12px 18px;
+  justify-content: space-between;
+  background: var(--surface-secondary);
+  color: var(--link);
+  font-size: 15px;
+  border: 1px solid var(--border);
+}
+.rg-site .rg-legacy-content .gridCards article > :first-child {
+  align-self: stretch;
+  margin: 0;
+}
+.rg-site .rg-legacy-content .gridCards article img {
+  width: auto;
+  height: auto;
+  max-height: 200px;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+  margin: 0 auto 20px;
+}
+.rg-site .rg-legacy-content .gridCards article > div:only-child { margin: auto; }
+.rg-site .rg-legacy-content .gridCards article > div:only-child img { max-height: 360px; }
+.rg-site .rg-legacy-content .gridCards article > a:last-child {
+  margin: auto 0 0;
+  color: var(--link);
+  padding: 12px 0 0;
+  border-top: 1px solid var(--border);
+  width: 100%;
+  font-weight: 700;
+}
+.rg-site .rg-legacy-content .gridCards article > a:not(:first-child) { font-weight: 700; color: var(--link); }
+.rg-site .rg-legacy-content .gridCards article h2 { font-size: clamp(22px,2vw,28px); }
+
+/* Editorial cards use the photo as a masthead and a consistent reading edge. */
+.rg-site .rg-blog-card { display: flex; flex-direction: column; }
+.rg-site .rg-blog-card:hover, .rg-site .rg-buy-category-grid article:hover { transform: none; }
+.rg-site .rg-blog-card:hover img { transform: none; }
+.rg-site .rg-blog-card .rg-blog-photo {
+  aspect-ratio: 1.65;
+  border-bottom: 3px solid var(--blue);
+}
+.rg-site .rg-blog-card .rg-blog-copy {
+  flex: 1;
+  gap: 15px;
+  padding: clamp(19px,2vw,30px);
+}
+.rg-site .rg-blog-card .rg-blog-copy h3 {
+  color: var(--card-ink);
+  font: 700 clamp(20px,1.7vw,26px)/1.34 var(--font-quicksand), sans-serif;
+  text-wrap: pretty;
+}
+.rg-site .rg-blog-card .rg-blog-copy p { color: var(--muted); }
+.rg-site .rg-blog-card .rg-blog-meta { font-size: 13px; margin-top: -4px; }
+.rg-site .rg-blog-card .rg-blog-more {
+  color: var(--link);
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 15px;
+  font-weight: 700;
+}
+.rg-site .rg-slides figure {
+  width: min(100%, 1060px);
+  margin: auto;
+  background: radial-gradient(ellipse at 0 0,#024f7166,transparent 65%), #152339;
+  box-shadow: inset 0 1px 0 #ffffff12, 0 22px 60px #0002;
+  padding: clamp(20px,4vw,68px);
+  border: 1px solid #ffffff24;
+  border-radius: 26px;
+  overflow-wrap: anywhere;
+}
+.rg-site .rg-slides figure h3 { color: white; font-size: clamp(20px,2vw,30px); }
+.rg-site .rg-slides figure blockquote {
+  color: #e2eff8;
+  font-size: clamp(17px,1.7vw,27px);
+  margin: 26px 0 35px;
+  line-height: 1.6;
+}
+.rg-site .rg-slides figcaption img { object-fit: cover; }
+.rg-site .rg-slides figcaption b { color: #65d4ff; font-size: clamp(16px,1.6vw,22px); }
+.rg-site .rg-legacy-content .reviews article { padding: var(--card-pad); }
+
+/* Purpose and people. Accent seams echo the blue and orange equipment trim. */
+.rg-site .rg-about-purpose article {
+  padding: var(--card-pad);
+  min-height: 0;
+  border-top: 4px solid var(--card-accent, var(--blue));
+}
+.rg-site .rg-about-purpose article:nth-child(2) { --card-accent: var(--orange); }
+.rg-site .rg-about-purpose article > div { padding: 0; margin-bottom: 22px; }
+.rg-site .rg-about-purpose article h2 { color: var(--link); }
+.rg-site .rg-about-purpose article:nth-child(2) h2 { color: var(--card-price); }
+.rg-site .rg-about-purpose article p { font-size: clamp(16px,1.3vw,19px); color: var(--muted); }
+.rg-site .rg-team-grid { gap: clamp(14px,1.5vw,24px); }
+.rg-site .rg-team-card {
+  padding: 12px 12px 24px;
+  font-family: var(--font-open-sans), sans-serif;
+}
+.rg-site .rg-team-card img { box-shadow: none; border: 1px solid #102e4310; }
+.rg-site .rg-team-card h3 {
+  font: 700 clamp(20px,1.65vw,26px)/1.35 var(--font-quicksand),sans-serif;
+  color: var(--card-ink);
+  margin-top: 18px;
+}
+.rg-site .rg-team-card strong { color: var(--link); font-size: 14px; }
+.rg-site .rg-team-card p { margin: 16px 6px 0; color: var(--muted); font-size: 15px; }
+.rg-site .rg-about-values article {
+  --card-corner: 14px;
+  padding: clamp(10px,1vw,18px);
+}
+.rg-site .rg-about-values .rg-wrap { gap: 14px; }
+.rg-site .rg-about-values article h3 {
+  color: var(--card-price);
+  margin: 18px 0 9px;
+  font: 700 clamp(16px,1.2vw,20px)/1.35 var(--font-quicksand),sans-serif;
+}
+.rg-site .rg-about-values article p { font-size: 15px; color: var(--muted); }
+.rg-site .rg-values {
+  margin: clamp(36px,5vw,80px) 0 0;
+  gap: 16px;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+}
+.rg-site .rg-values > div { gap: 14px; align-items: flex-start; padding: 20px; }
+.rg-site .rg-values > div > div { min-width: 0; }
+.rg-site :is(.rg-values b, .rg-value-letter) {
+  width: 52px;
+  height: 52px;
+  border-radius: 15px 15px 4px;
+  background: linear-gradient(145deg,#6bddff,var(--blue));
+  color: #07283b;
+  box-shadow: inset 0 1px 0 #ffffff99,0 6px 14px #00aeef1a;
+  font: 800 32px/1 var(--font-open-sans),sans-serif;
+}
+.rg-site .rg-values h3 { font: 700 20px/1.4 var(--font-quicksand),sans-serif; }
+.rg-site .rg-values p { font: 400 15px/1.6 var(--font-open-sans),sans-serif; margin-top: 6px; color: var(--muted); }
+.rg-site .rg-shipping .rg-wrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,188px),1fr));
+  gap: 16px;
+  margin-top: 44px;
+}
+.rg-site .rg-shipping .rg-wrap > div {
+  width: auto;
+  padding: 24px 14px;
+}
+.rg-site .rg-shipping .rg-wrap h3 {
+  margin: 18px 0 10px;
+  font: 700 20px/1.35 var(--font-quicksand),sans-serif;
+}
+.rg-site .rg-shipping .rg-wrap p { padding: 0; font: 400 15px/1.6 var(--font-open-sans),sans-serif; color: var(--muted); }
+.rg-site .rg-buy-steps article svg { margin: 0; }
+.rg-site .rg-buy-category-grid article { padding: 28px 14px; }
+.rg-site .rg-buy-category-grid h3 { font: 700 clamp(16px,1.45vw,24px)/1.35 var(--font-quicksand),sans-serif; }
+.rg-site .rg-buy .rg-buy-intro { color: var(--muted); }
+.rg-site .rg-buy-steps { gap: 22px; }
+.rg-site .rg-divisions a {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: linear-gradient(145deg,var(--surface),var(--surface-secondary));
+  padding: 10px 16px;
+  font: 700 clamp(15px,1.4vw,21px)/1.2 var(--font-quicksand),sans-serif;
+  box-shadow: var(--card-depth);
+}
+.rg-site .rg-divisions { gap: 14px; }
+.rg-site .rg-divisions img { width: clamp(36px,4vw,56px); height: auto; }
+
+/* Leads, careers, contact and account panels retain native form semantics. */
+.rg-site .rg-careers-job {
+  --card-corner: 14px;
+  padding: 20px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+.rg-site .rg-careers-job-title {
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  font-size: 17px;
+  color: var(--card-ink);
+}
+.rg-site .rg-careers-job-title img { flex: none; border-radius: 9px; }
+.rg-site .rg-careers-job-meta { align-items: center; flex-wrap: wrap; font-size: 14px; }
+.rg-site .rg-careers-job-meta a {
+  border-radius: 10px;
+  font-weight: 700;
+  padding: 11px 15px;
+  background: var(--surface-tertiary);
+}
+.rg-site :is(.rg-contact-card, .rg-auth-page .rg-auth-card, .rg-buy-form) {
+  padding: var(--card-pad);
+  border-top: 3px solid var(--blue);
+}
+.rg-site .rg-contact-card h2 { margin-bottom: 22px; }
+.rg-site .rg-contact-detail { margin: 0; padding-block: 14px; }
+.rg-site .rg-contact-detail + .rg-contact-detail { border-top: 1px solid var(--border); }
+.rg-site .rg-contact-detail strong { color: var(--card-ink); }
+.rg-site .rg-contact-detail a, .rg-site .rg-buy-form a { color: var(--link); }
+.rg-site .rg-contact-detail svg { width: 22px; color: var(--link); }
+.rg-site .rg-contact-map iframe { border-radius: inherit; }
+.rg-site .rg-influencer-form { padding: 10px; --card-finish: #fff; }
+.rg-site .rg-influencer-form iframe { border-radius: 12px; }
+.rg-site .rg-buy-form h3 { color: var(--card-ink); }
+.rg-site .rg-buy-form { font-family: var(--font-open-sans),sans-serif; }
+.rg-site .rg-buy-form :is(input:not([type=checkbox]):not([type=radio]),select,textarea),
+.rg-site .rg-auth-page .rg-auth-card input:not([type=checkbox]) {
+  border-color: var(--card-stroke);
+  background: var(--background);
+  color: var(--foreground);
+  min-height: 44px;
+  border-radius: 9px;
+}
+.rg-site .rg-buy-form button { background: var(--blue); color: #062235; }
+.rg-site :is(.rg-faq, .rg-legacy-content) details {
+  border: 1px solid var(--card-stroke);
+  background: var(--surface);
+  border-radius: 14px;
+  margin-bottom: 12px;
+  box-shadow: var(--card-depth);
+}
+.rg-site .rg-faq details summary { border: 0; background: transparent; color: var(--card-ink); }
+.rg-site .rg-faq details p { padding-bottom: 20px; }
+.rg-site :is(.rg-faq,.rg-legacy-content) details[open] { border-color: var(--ring); }
+
+/* Keep focus inside clipped galleries. Only actionable surfaces lift. */
+.rg-site :is(.rg-shop-card,.rg-products article,.rg-blog-card,.rg-cards article,.rg-careers-job,.gridCards article,.rg-contact-card,.rg-card) :focus-visible,
+.rg-site :is(.rg-shop-category,.rg-shop-brands button,.rg-divisions a):focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 2px;
+}
+.rg-site :is(.rg-shop-card,.rg-products article,.rg-blog-card,.rg-cards article,.rg-careers-job,.gridCards article,.rg-contact-card,.rg-card):focus-within {
+  --card-edge: var(--ring);
+  --card-shadow: var(--card-raised);
+}
+.rg-site .rg-shop-reveal[data-pending]:focus-within,
+.rg-site .rg-blog-reveal:focus-within { opacity: 1; transform: none; transition: none; }
+.rg-site .rg-shop-reveal[data-pending] { transform: translateY(12px); }
+.rg-site .rg-shop-grid .rg-shop-reveal { transition-duration: .38s; }
+.rg-site .rg-blog-grid .rg-blog-card.rg-blog-reveal {
+  transition: opacity .36s, transform .36s, translate var(--card-ease), box-shadow var(--card-ease), border-color var(--card-ease);
+}
+.rg-site .rg-card-actions :is(a,button), .rg-site .rg-shop-name, .rg-site .rg-blog-more {
+  scroll-margin-block: 110px;
+}
+@media (hover:hover) and (pointer:fine) {
+  .rg-site :is(.rg-shop-card,.rg-products article,.rg-shop-category,.rg-shop-brands button,
+    .rg-vendor-grid li:has(a),.rg-blog-card,.rg-cards article,.rg-careers-job,.gridCards article:has(a),.rg-divisions a):hover {
+    --card-edge: color-mix(in srgb,var(--blue) 55%,var(--card-stroke));
+    --card-shadow: var(--card-raised);
+    translate: 0 -3px;
+  }
+  .rg-site :is(.rg-shop-name,.rg-copy h3 a,.rg-blog-copy a,.rg-careers-job-title):hover {
+    color: var(--link);
+  }
+  .rg-site .rg-card-actions :is(a,button):hover,
+  .rg-site .rg-cards article .rg-btn:hover {
+    filter: none;
+    background: #65d7ff;
+    border-color: transparent;
+    color: #062737;
+  }
+  .rg-site .rg-shop-category:hover span::after,.rg-site .rg-cards article .rg-btn:hover::after { translate: 3px 0; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .rg-site .rg-card-actions > *, .rg-site .rg-cards article .rg-btn,
+  .rg-site .rg-cards article .rg-btn::after, .rg-site .rg-shop-category span::after, .rg-site .rg-divisions a {
+    transition: background-color var(--card-ease), color var(--card-ease), translate var(--card-ease), border-color var(--card-ease);
+  }
+  @starting-style {
+    .rg-site :is(.rg-products article,.rg-cards article,.rg-team-card,.rg-careers-job,.rg-legacy-content .gridCards article) {
+      opacity: .6;
+      translate: 0 6px;
+    }
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .rg-site :is(.rg-card, .rg-shop-card,.rg-products article,.rg-shop-category,.rg-shop-brands button,
+    .rg-vendor-grid li,.rg-blog-card,.rg-cards article,.rg-careers-job,.gridCards article,.rg-divisions a,.rg-blog-photo img,
+    .rg-card-actions > *,.rg-cards .rg-btn,.rg-team-card,.rg-shop-reveal) {
+    translate: none !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+  .rg-site .rg-shop-category span::after,.rg-site .rg-cards article .rg-btn::after { translate: none !important; }
+}
+@media (max-width: 1250px) {
+  .rg-site .rg-about-values .rg-wrap { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .rg-site .rg-values > div { flex-direction: column; padding: 16px; }
+}
+@media (max-width: 760px) {
+  .rg-site .rg-about-values .rg-wrap { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .rg-site .rg-values { grid-template-columns: 1fr; }
+  .rg-site .rg-values > div { flex-direction: row; }
+  .rg-site .rg-shop-brands button { padding: 6px; }
+  .rg-site .rg-divisions a { padding: 10px; }
+  .rg-site .rg-slides { grid-template-columns: 30px minmax(0,1fr) 30px; }
+  .rg-site .rg-slides figure { padding: 22px 12px; }
+  .rg-site .rg-slides figcaption { flex-wrap: wrap; text-align: center; }
+  .rg-site .rg-careers-job { align-items: flex-start; }
+  .rg-site .rg-shipping .rg-wrap { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+  .rg-site .rg-shipping .rg-wrap > div:last-child { grid-column: 1/-1; }
+  .rg-site .rg-shipping .rg-wrap h3 { font-size: 17px; }
+}
+@media (max-width: 370px) {
+  .rg-site .rg-shop .rg-shop-grid { grid-template-columns: 1fr; }
+  .rg-site .rg-shipping .rg-wrap, .rg-site .rg-buy-category-grid { grid-template-columns: 1fr; }
+}

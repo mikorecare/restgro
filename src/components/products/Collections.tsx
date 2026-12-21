@@ -48,7 +48,7 @@ export function Collections({
               />
             ) : (
               categoriesList.map((c, i) => (
-                <Reveal key={c.id} delay={i * 65}>
+                <Reveal key={c.id} delay={(i % 5) * 45}>
                   <button
                     className="rg-shop-category"
                     onClick={() => onCategory(c.key)}
@@ -90,7 +90,7 @@ export function Collections({
               <DataStatus status="empty" retry={brands.retry} label="brands" />
             ) : (
               brandsList.map((b, i) => (
-                <Reveal key={b.id} delay={i * 55}>
+                <Reveal key={b.id} delay={(i % 7) * 35}>
                   <button
                     onClick={() => onBrand(b.key)}
                     aria-label={`Shop ${b.name}`}

@@ -3,6 +3,7 @@ import "./route-motion.css";
 import "./home.css";
 import "./about.css";
 import "./legacy.css";
+import "./cards.css";
 import { Header, Footer, FloatingLinks } from "@/components/layout/SiteChrome";
 import { SiteControls } from "@/components/layout/SiteControls";
 import localFont from "next/font/local";

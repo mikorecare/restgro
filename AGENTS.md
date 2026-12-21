@@ -1,5 +1,7 @@
 # RestGro — standing agent instructions
 
+Read and follow [shared RestGro instructions](../restgro-workspace/AGENTS.md) alongside these website rules before starting work.
+
 Treat the current Git working tree as the source of truth. External patches may have changed it since your last session. Before editing, inspect git status, recent commits, relevant files and docs. Never discard user changes or restore older files over newer work. Read docs/ARCHITECTURE.md, ROUTES.md and BRAND_GUIDELINES.md as relevant.
 
 - Preserve existing working pages, showroom, navigation, animations and shared components. Make targeted changes; avoid wholesale rewrites.

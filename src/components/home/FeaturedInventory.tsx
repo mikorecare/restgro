@@ -4,6 +4,7 @@ import { loadProducts, placedProducts, type Product } from "@/lib/supabase/catal
 import { DataStatus } from "@/components/data/DataStatus";
 import site from "@/content/site.json";
 import { Icon } from "@/components/layout/icons";
+import { ProductActions } from "@/components/products/ProductActions";
 import Image from "next/image";
 
 
@@ -26,10 +27,9 @@ function ProductRow({products,furniture=false}:{products:Product[];furniture?:bo
           <small>{x.category}</small>
           <h3><a href={link}>{x.name}</a></h3>
           <strong title="Contact RestGro for current pricing.">{x.price}</strong>
-          <div className="rg-tools">
-            <button type="button" onClick={e=>e.currentTarget.closest("article")?.querySelector("dialog")?.showModal()} aria-label={"Preview "+x.name}><Icon name="search"/> Quick view</button>
-            <a href={link} aria-label={"Inquire about "+x.name}><Icon name="bag"/></a>
-          </div>
+          <ProductActions name={x.name} onPreview={event =>
+            event.currentTarget.closest("article")?.querySelector("dialog")?.showModal()
+          } />
         </div>
         <dialog aria-label={x.name}><form method="dialog"><button aria-label="Close preview">×</button></form>
           {src && <Image src={src} width={460} height={380} alt={x.name}/>}
