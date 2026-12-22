@@ -1,0 +1,202 @@
+--- a/src/components/showroom/Tour.tsx
++++ b/src/components/showroom/Tour.tsx
+@@ -8,6 +8,11 @@
+ import Image from "next/image";
+ import { Directory, Product, Destination, type DestinationInfo } from "./Directory";
+ import { stops, photo, products, services, shopPath, welcome } from "./plan";
++import "./navigation.css";
++
++function roomLabel(id: number) {
++  return id === 3 ? "Reconditioned equipment" : stops[id].name;
++}
+ 
+ type Props = {
+   zone: number;
+@@ -131,13 +136,15 @@
+ 
+ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
+   const ref = useRef<HTMLElement>(null);
++  const stage = useRef<HTMLDivElement>(null);
+   const [clip, play] = useState<Journey | null>(null);
+   const [failed, setFailed] = useState(false);
+   const [selected, choose] = useState<number | null>(null);
+   const [destination, setDestination] = useState<DestinationInfo | null>(null);
+   const touch = useRef([0, 0]);
+   const current = stops[zone],
+-    next = (zone + 1) % stops.length;
++    next = (zone + 1) % stops.length,
++    prev = (zone + stops.length - 1) % stops.length;
+   const landing = clip?.decoded && clip.ended;
+   const skip = useCallback(() => {
+     play((run) =>
+@@ -158,6 +165,20 @@
+   useEffect(() => {
+     if (visible) ref.current?.focus({ preventScroll: true });
+   }, [visible]);
++  // Global floating shortcuts should not cover a hotspot or navigation button.
++  // Restore them when the visitor scrolls down to the rest of the homepage.
++  useEffect(() => {
++    const element = stage.current;
++    if (!visible || !element) return;
++    const observer = new IntersectionObserver(([entry]) => {
++      element.toggleAttribute("data-tour-in-view", entry.isIntersecting);
++    });
++    observer.observe(element);
++    return () => {
++      observer.disconnect();
++      element.removeAttribute("data-tour-in-view");
++    };
++  }, [visible]);
+   useEffect(() => {
+     function escape(e: KeyboardEvent) {
+       if (
+@@ -198,7 +219,7 @@
+     else jump(next);
+   }
+   function previous() {
+-    jump((zone + stops.length - 1) % stops.length);
++    jump(prev);
+   }
+   return (
+     <section
+@@ -237,7 +258,7 @@
+           href={photo(next, matchMedia("(max-width:600px)").matches)}
+         />
+       )}
+-      <div className="walk-stage">
++      <div className="walk-stage" ref={stage}>
+         <div
+           className="walk-frame"
+           onTouchStart={(e) => {
+@@ -361,10 +382,33 @@
+               </option>
+             ))}
+           </select>
+-          <button onClick={() => visit(-1)}>
+-            Exit showroom <span aria-hidden="true">×</span>
+-          </button>
+         </div>
++        <nav className="walk-controls walk-navigation" aria-label="Showroom navigation">
++          <button
++            type="button"
++            className="walk-nav-back"
++            disabled={!!clip}
++            aria-label={"Previous stop: " + roomLabel(prev)}
++            onClick={previous}
++          >
++            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg>
++            <span>{roomLabel(prev)}</span>
++          </button>
++          <button
++            type="button"
++            className="walk-primary walk-nav-next"
++            disabled={!!clip?.ended}
++            aria-label={clip ? (clip.ended ? "Arriving" : "Skip transition") : zone === 6 ? "Return to entrance" : "Next stop: " + roomLabel(next)}
++            onClick={forward}
++          >
++            <span>{clip ? (clip.ended ? "Arriving…" : "Skip transition") : roomLabel(next)}</span>
++            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
++          </button>
++          <button type="button" className="walk-nav-exit" aria-label="Exit showroom" onClick={() => visit(-1)}>
++            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M10 17l5-5-5-5m5 5H3m10-8h7a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-7" /></svg>
++            <span>Exit<span className="walk-nav-exit-desktop"> showroom</span></span>
++          </button>
++        </nav>
+       </div>
+       {zone < 2 && !clip && (
+         <div className="walk-welcome" key={zone}>
+@@ -380,32 +424,6 @@
+             </small>
+             <h2>{zone === 1 ? "Matt Nemeth & Coolio" : current.name}</h2>
+           </div>
+-          <div className="walk-controls">
+-            {zone > 0 && (
+-              <button
+-                disabled={!!clip}
+-                aria-label="Previous stop"
+-                onClick={previous}
+-              >
+-                ←
+-              </button>
+-            )}
+-            <button
+-              className="walk-primary"
+-              aria-disabled={clip?.ended}
+-              aria-label={
+-                !clip && zone === 6 ? "Return to entrance" : undefined
+-              }
+-              onClick={forward}
+-            >
+-              {clip
+-                ? clip.ended
+-                  ? "Arriving…"
+-                  : "Skip transition"
+-                : zone < 2 ? "Next stop" : current.action}{" "}
+-              →
+-            </button>
+-          </div>
+           <div className="walk-explore">
+             <a href="#equipment" onClick={explore}>
+               View more equipment ↓
+--- a/tests/showroom.spec.ts
++++ b/tests/showroom.spec.ts
+@@ -343,7 +343,7 @@
+   await page.goto("/#showroom/equipment");
+   const tour = page.locator(".walk"),
+     nav = tour.locator("select");
+-  await tour.getByRole("button", { name: "Previous stop" }).click();
++  await tour.getByRole("button", { name: /Previous stop/ }).click();
+   await expect(tour.locator("video.playing")).toHaveAttribute(
+     "src",
+     "/showroom/equipment-to-reception.mp4",
+@@ -360,3 +360,50 @@
+   await expect(page).toHaveURL(/#showroom\/delivery$/);
+   expect(errors).toEqual([]);
+ });
++
++for (const width of [1440, 390, 320]) {
++  test("showroom navigation fits the scene at " + width + "px", async ({ browser, baseURL }) => {
++    const page = await browser.newPage({
++      baseURL,
++      viewport: { width, height: width < 761 ? 844 : 900 },
++      hasTouch: width < 761,
++      reducedMotion: "reduce",
++    });
++    await mockPublicCatalog(page);
++    await page.goto("/#showroom/equipment");
++    const tour = page.locator(".walk");
++    const stage = tour.locator(".walk-stage");
++    const back = tour.getByRole("button", { name: "Previous stop: Reception" });
++    const next = tour.getByRole("button", { name: "Next stop: Reconditioned equipment" });
++    const exit = tour.getByRole("button", { name: "Exit showroom" });
++    await expect(back).toBeVisible();
++    await expect(next).toBeVisible();
++    await expect(exit).toBeVisible();
++    const [left, right, close, frame, bounds] = await Promise.all([
++      back.boundingBox(), next.boundingBox(), exit.boundingBox(),
++      tour.locator(".walk-frame").boundingBox(), stage.boundingBox(),
++    ]);
++    expect(left && right && close && frame && bounds).toBeTruthy();
++    expect(left!.x).toBeLessThan(right!.x);
++    expect(right!.x + right!.width).toBeLessThanOrEqual(width + 1);
++    if (width <= 760) {
++      expect(Math.abs(left!.y - right!.y)).toBeLessThan(2);
++      expect(Math.abs(right!.y - close!.y)).toBeLessThan(2);
++      expect(left!.y).toBeGreaterThanOrEqual(frame!.y + frame!.height - 1);
++      expect(frame!.width).toBeCloseTo(bounds!.width, 0);
++      expect(close!.x + close!.width).toBeLessThanOrEqual(width + 1);
++    } else {
++      expect(left!.y).toBeGreaterThan(bounds!.y);
++      expect(right!.y + right!.height).toBeLessThan(bounds!.y + bounds!.height);
++      expect(left!.x).toBeLessThan(width / 4);
++      expect(right!.x + right!.width).toBeGreaterThan(width * 3 / 4);
++    }
++    await next.click();
++    await expect(tour).toHaveAttribute("data-stop", "used");
++    await tour.getByRole("button", { name: "Previous stop: New equipment" }).click();
++    await expect(tour).toHaveAttribute("data-stop", "equipment");
++    await exit.click();
++    await expect(tour).toHaveCount(0);
++    await page.close();
++  });
++}

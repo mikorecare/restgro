@@ -178,3 +178,11 @@
   background: var(--background);
   color: var(--foreground);
 }
+.rg-product-short{line-height:1.65;overflow-wrap:anywhere;margin:14px 0}
+.rg-product-short .rg-rich p{margin:8px 0}
+.rg-product-short .rg-rich ul,.rg-product-short .rg-rich ol{padding-left:20px;list-style:disc}
+.rg-variant-options>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px}
+.rg-variant-options dt{font-weight:700}
+.rg-product-grouped{margin:30px 0}
+.rg-product-description .rg-rich{overflow-x:auto}
+.rg-product-description .rg-rich td,.rg-product-description .rg-rich th{border:1px solid var(--border);padding:8px}

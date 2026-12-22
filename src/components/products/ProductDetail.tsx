@@ -8,6 +8,7 @@ import {
   loadProducts,
   relatedProducts,
   type Product,
+  type Stock,
 } from "@/lib/supabase/catalog";
 import { usePublicData } from "@/lib/supabase/use-public-data";
 import { productHref } from "@/lib/product-route";
@@ -59,6 +60,13 @@ export function ProductDetail({
     </main>
   );
 }
+function stockText(stock?: Stock, fallback?: string | null) {
+  if (stock === "in_stock") return "In stock — confirm with our team";
+  if (stock === "out_of_stock" || fallback === "sold") return "Out of stock";
+  if (stock === "reserved" || fallback === "reserved")
+    return "Reserved — inquire for alternatives";
+  return "Contact us to confirm availability";
+}
 function Detail({ product }: { product: Product }) {
   const [index, setIndex] = useState(0);
   const [variantId, setVariantId] = useState("");
@@ -71,7 +79,30 @@ function Detail({ product }: { product: Product }) {
         }).format(variant.price_cents / 100)
       : "Request pricing"
     : product.price;
-  const photo = product.gallery[index] ?? product.gallery[0];
+  const gallery = variant?.gallery?.length
+    ? [
+        ...variant.gallery,
+        ...product.gallery.filter(
+          (p) => !variant.gallery!.some((v) => v.src === p.src),
+        ),
+      ]
+    : product.gallery;
+  const photo = gallery[index] ?? gallery[0];
+  const currentStock = variant ? variant.stock : product.stock;
+  const sold = variant ? variant.availability === "sold" : product.sold;
+  const attrNames = new Set(
+    (product.attributes ?? []).map((x) => x.name.toLowerCase().trim()),
+  );
+  const specs = product.specifications.filter(
+    (x) => !attrNames.has(x.name.toLowerCase().trim()),
+  );
+  const information = [
+    ...(product.attributes ?? []).map((a) => ({
+      name: a.name,
+      value: a.terms.map((t) => t.name).join(", "),
+    })),
+    ...specs,
+  ];
   const { state, retry } = usePublicData(loadProducts);
   const related =
     state.status === "ready" ? relatedProducts(product, state.data) : [];
@@ -93,9 +124,9 @@ function Detail({ product }: { product: Product }) {
               <span>Image unavailable</span>
             )}
           </div>
-          {product.gallery.length > 1 && (
+          {gallery.length > 1 && (
             <div className="rg-product-thumbnails" aria-label="Product images">
-              {product.gallery.map((p, i) => (
+              {gallery.map((p, i) => (
                 <button
                   type="button"
                   key={p.src}
@@ -126,46 +157,66 @@ function Detail({ product }: { product: Product }) {
               <select
                 id="product-variant"
                 value={variantId}
-                onChange={(e) => setVariantId(e.target.value)}
+                onChange={(e) => {
+                  setVariantId(e.target.value);
+                  setIndex(0);
+                }}
               >
                 <option value="">Select an option</option>
                 {product.variants.map((v) => (
                   <option key={v.id} value={v.id}>
-                    {v.name}
+                    {v.options?.length
+                      ? v.options
+                          .map(
+                            (a) =>
+                              a.name +
+                              ": " +
+                              a.terms.map((t) => t.name).join(", "),
+                          )
+                          .join(" / ")
+                      : v.name}
                   </option>
                 ))}
               </select>
               {variant?.sku && <p>Variation SKU: {variant.sku}</p>}
               {variant?.description && <p>{variant.description}</p>}
-              {variant && (
-                <p>
-                  {variant.availability === "available"
-                    ? "Available — confirm with our team"
-                    : variant.availability === "sold"
-                      ? "Sold"
-                      : variant.availability === "reserved"
-                        ? "Reserved"
-                        : "Contact us to confirm availability"}
-                </p>
-              )}
+              {variant?.options?.length ? (
+                <dl className="rg-variant-options">
+                  {variant.options.map((a) => (
+                    <div key={a.key}>
+                      <dt>{a.name}</dt>
+                      <dd>{a.terms.map((t) => t.name).join(", ")}</dd>
+                    </div>
+                  ))}
+                </dl>
+              ) : null}
             </div>
+          )}
+          {product.kind === "variable" && !product.variants?.length && (
+            <p>Contact us for available configurations.</p>
           )}
           {product.brandName && <p>Brand: {product.brandName}</p>}
           {product.sku && <p>SKU: {product.sku}</p>}
-          <p className="rg-product-availability">
-            {product.sold
-              ? "Sold"
-              : product.statusKey === "available"
-                ? "Available — confirm with our team"
-                : product.statusKey === "reserved"
-                  ? "Reserved — inquire for alternatives"
-                  : "Contact us to confirm availability"}
+          <p className="rg-product-availability" aria-live="polite">
+            {product.kind === "grouped"
+              ? "See individual products for availability"
+              : sold
+                ? "Sold"
+                : stockText(
+                    currentStock,
+                    variant ? variant.availability : product.statusKey,
+                  )}
           </p>
+          {product.shortHTML && (
+            <div className="rg-product-short">
+              <RichContent html={product.shortHTML} />
+            </div>
+          )}
           <a
             className="rg-product-inquire"
             href={`/contact-us/?product=${encodeURIComponent(product.name + (variant ? " — " + variant.name : ""))}`}
           >
-            {product.sold
+            {sold || currentStock === "out_of_stock"
               ? "Ask about similar products"
               : "Inquire about this product"}
           </a>
@@ -187,9 +238,9 @@ function Detail({ product }: { product: Product }) {
       </div>
       <section className="rg-product-specs">
         <h2>Additional information</h2>
-        {product.specifications.length ? (
+        {information.length ? (
           <dl>
-            {product.specifications.map((s, i) => (
+            {information.map((s, i) => (
               <div key={i}>
                 <dt>{s.name}</dt>
                 <dd>{s.value}</dd>
@@ -200,6 +251,32 @@ function Detail({ product }: { product: Product }) {
           <p>Additional specifications are not yet available.</p>
         )}
       </section>
+      {product.kind === "grouped" && !!product.members?.length && (
+        <section className="rg-product-related rg-product-grouped">
+          <h2>Included product options</h2>
+          <div>
+            {product.members.map((p) => (
+              <a key={p.id} href={productHref(p.key)} className="rg-card">
+                <span className="rg-product-related-photo">
+                  {p.image ? (
+                    <Image
+                      src={p.image}
+                      alt={p.name}
+                      width={300}
+                      height={240}
+                    />
+                  ) : (
+                    "Image unavailable"
+                  )}
+                </span>
+                <b>{p.name}</b>
+                <strong>{p.price}</strong>
+                <span>{stockText(p.stock)}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
       {state.status !== "ready" ? (
         <DataStatus
           status={state.status}

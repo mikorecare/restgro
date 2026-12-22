@@ -4,7 +4,9 @@ import { origin } from "@/config/site";
 export const dynamic = "force-static";
 export default async function sitemap() {
   return [
-    ...seoProducts().map((p) => ({ url: productCanonical(p.key) })),
+    ...seoProducts()
+      .filter((p) => p.visibility !== "hidden")
+      .map((p) => ({ url: productCanonical(p.key) })),
     ...dedicatedPaths.map((path) => ({ url: origin + path })),
     ...(await getPages())
       .filter((p) => !p.seo.canonical.includes("/product/"))

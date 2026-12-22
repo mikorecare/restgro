@@ -1,0 +1,19 @@
+--- a/src/lib/page-route.ts
++++ b/src/lib/page-route.ts
+@@ -17,4 +17,4 @@
+   };
+ }
+ export const serviceSlugs = ["phone-consultation", "service-plans-autocad-drawings", "equipment-estimate-quotation", "on-site-survey-services", "delivery-service"] as const;
+-export const dedicatedRoutePaths = new Set<string>(["/", "/about-us/", "/services/", "/shop/", "/used-reconditioned-equipment/", ...serviceSlugs.map(slug => `/services/${slug}/`)]);
++export const dedicatedRoutePaths = new Set<string>(["/", "/about-us/", "/frequently-asked-questions/", "/services/", "/shop/", "/used-reconditioned-equipment/", ...serviceSlugs.map(slug => `/services/${slug}/`)]);
+--- a/src/components/data/LiveFAQs.tsx
++++ b/src/components/data/LiveFAQs.tsx
+@@ -9,7 +9,7 @@
+ export function LiveFAQs({pageKey,service=false,openFirst=false}:{pageKey:string;service?:boolean;openFirst?:boolean}){
+  const {state,retry}=usePublicData(loadFAQs);
+  if(state.status!=="ready")return <DataStatus status={state.status} retry={retry} label="FAQs"/>;
+- const rows=state.data.filter(f=>f.page_key===pageKey);
++ const rows=state.data.filter(f=>f.page_key===pageKey||(pageKey==="frequently-asked-questions"&&f.page_key.startsWith(pageKey+"/")));
+  if(!rows.length)return <DataStatus status="empty" retry={retry} label="FAQs"/>;
+  return rows.map((f,i)=>{
+   const details=<details key={f.id} open={openFirst&&i===0}><summary>{f.question}{service&&<span aria-hidden="true"/>}</summary><p>{f.answer}{f.extra_paragraphs.map((p,j)=><span className={styles.extra} style={{display:"block"}} key={j}>{p}</span>)}</p><AnswerList list={f.answer_list}/></details>;

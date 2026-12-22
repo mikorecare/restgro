@@ -36,7 +36,15 @@ export function ProductCard({
           {product.name}
         </a>
         <strong>{product.price}</strong>
-        {product.sold && <span className="rg-sold">Sold</span>}
+        {product.sold ? (
+          <span className="rg-sold">Sold</span>
+        ) : product.stock === "out_of_stock" ? (
+          <span className="rg-sold">Out of stock</span>
+        ) : product.stock === "reserved" ? (
+          <small>Reserved</small>
+        ) : product.stock === "in_stock" ? (
+          <small>In stock</small>
+        ) : null}
         <ProductActions name={product.name} onPreview={preview} />
       </div>
     </article>

@@ -1,0 +1,316 @@
+/* Showroom controls only. The photographs, video transitions and hotspot coordinates remain shared. */
+.rg-site .walk .walk-navigation {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: auto;
+  z-index: 3;
+  pointer-events: none;
+}
+.rg-site .walk .walk-navigation > button {
+  pointer-events: auto;
+  position: absolute;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 11px 15px;
+  border-radius: 12px;
+  border: 1px solid #70d9ff;
+  background: #09283ef5;
+  color: #f4fbff;
+  font-weight: 800;
+  font-size: clamp(13px, 1.1vw, 17px);
+  line-height: 1.25;
+  box-shadow: 0 5px 20px #071b2a66;
+  max-width: 32%;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+.rg-site .walk .walk-navigation > button svg {
+  width: 23px;
+  height: 23px;
+  flex: 0 0 23px;
+}
+.rg-site .walk .walk-navigation > button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.rg-site .walk .walk-navigation > .walk-nav-back {
+  left: clamp(12px, 3vw, 50px);
+  top: max(96px, 28%);
+  transform: translateY(-50%);
+  text-align: left;
+}
+.rg-site .walk .walk-navigation > .walk-nav-next {
+  right: clamp(12px, 3vw, 50px);
+  top: max(96px, 28%);
+  transform: translateY(-50%);
+  background: #f6891f;
+  color: #101c26;
+  border-color: #ffd69d;
+  text-align: right;
+}
+.rg-site .walk .walk-navigation > .walk-nav-exit {
+  top: 16px;
+  right: 4vw;
+  min-height: 44px;
+  border-radius: 30px;
+  font-size: 14px;
+  border-color: #ffffffcf;
+}
+.rg-site .walk .walk-navigation > button:not(:disabled):hover {
+  background: #146181;
+  border-color: #9ee8ff;
+}
+.rg-site .walk .walk-navigation > .walk-nav-next:not(:disabled):hover {
+  background: #ffb04f;
+  border-color: #ffe5c3;
+}
+.rg-site .walk .walk-navigation > button:disabled {
+  opacity: .7;
+  cursor: wait;
+}
+.rg-site .walk .walk-navigation > button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+/* The greeting bubbles need the side space on the first two rooms. */
+@media (min-width: 761px) {
+  .rg-site .walk:is([data-stop="entrance"], [data-stop="reception"]) .walk-navigation > :is(.walk-nav-back, .walk-nav-next) {
+    top: auto;
+    bottom: clamp(14px, 2.6vw, 36px);
+    transform: none;
+  }
+}
+.rg-site:has(.walk:not([hidden]) .walk-stage[data-tour-in-view]) :is(.rg-cart, .rg-call) {
+  visibility: hidden;
+}
+/* The existing department picker remains at the top; the exit is part of the navigation. */
+.rg-site .walk .walk-toolbar {
+  z-index: 2;
+}
+/* Mobile: the full 16:9 scene is visible (no overscan/cropped edge hotspots).
+   The app-like bottom navigation is in the scene, not fixed over the website. */
+@media (max-width: 760px) {
+  .rg-site .walk .walk-stage {
+    height: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "toolbar" "scene" "navigation";
+    background: #071b2a;
+  }
+  .rg-site .walk .walk-toolbar {
+    grid-area: toolbar;
+    position: relative;
+    height: auto;
+    min-height: 54px;
+    width: 100%;
+    padding: 7px 12px;
+    background: #09283e;
+    border-bottom: 1px solid #42637b;
+    justify-content: center;
+  }
+  .rg-site .walk .walk-toolbar select {
+    width: 100%;
+    max-width: 320px;
+    min-height: 40px;
+    border-radius: 8px;
+    text-align: center;
+  }
+  .rg-site .walk .walk-frame {
+    grid-area: scene;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    left: auto;
+    top: auto;
+    transform: none;
+  }
+  .rg-site .walk .walk-navigation {
+    grid-area: navigation;
+    position: relative;
+    inset: auto;
+    z-index: 3;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(76px, .65fr);
+    align-items: stretch;
+    gap: 6px;
+    background: #09283e;
+    padding: 8px 9px calc(8px + env(safe-area-inset-bottom, 0px));
+    border-top: 2px solid #00aeef;
+  }
+  .rg-site .walk .walk-navigation > button {
+    position: static;
+    transform: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: none;
+    min-width: 0;
+    min-height: 69px;
+    padding: 7px 4px;
+    border-radius: 8px;
+    font-size: 11px;
+    text-align: center;
+    background: #12364f;
+    border-color: #36596d;
+    box-shadow: none;
+  }
+  .rg-site .walk .walk-navigation > .walk-nav-next {
+    background: #f6891f;
+    color: #101c26;
+    border-color: #ffd69d;
+  }
+  .rg-site .walk .walk-navigation > .walk-nav-exit {
+    background: #102b40;
+    color: #f4fbff;
+    border-color: #36596d;
+    border-radius: 8px;
+    min-height: 69px;
+    font-size: 11px;
+  }
+  .rg-site .walk .walk-navigation > .walk-nav-next svg { order: -1; }
+  .rg-site .walk .walk-navigation > button svg { width: 22px; height: 22px; flex: 0 0 22px; }
+  .rg-site .walk .walk-navigation .walk-nav-exit-desktop { display: none; }
+  /* Keep edge hotspot buttons and labels inside the now uncropped frame. */
+  .rg-site .walk .walk-pin:not(.walk-tag) span { max-width: 23vw; }
+  .rg-site .walk .walk-pin[aria-label="Soda dispenser"] span { left: 0; }
+  .rg-site .walk .walk-pin[aria-label="Meat slicer"] span,
+  .rg-site .walk .walk-pin[aria-label="Walk-in cooler"] span { right: 0; }
+}
+
+@media (max-width: 760px) {
+  .rg-site .walk .walk-navigation > .walk-nav-back,
+  .rg-site .walk .walk-navigation > .walk-nav-next,
+  .rg-site .walk .walk-navigation > .walk-nav-exit {
+    position: static;
+    inset: auto;
+    transform: none;
+    margin: 0;
+    min-height: 69px;
+    height: 100%;
+    align-self: stretch;
+  }
+}
+
+.rg-site .walk-welcome-mobile {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .rg-site .walk .walk-welcome-desktop {
+    display: none !important;
+  }
+
+  .rg-site .walk .walk-frame {
+    position: relative;
+  }
+
+  .rg-site .walk .walk-frame > .walk-welcome-mobile {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .walk-welcome-mobile p {
+    position: absolute;
+    top: 32%;
+    width: 30%;
+    margin: 0;
+    padding: 9px 6px 7px;
+    background: #fff;
+    color: #071b2a;
+    border: 2px solid #062337;
+    border-radius: 10px;
+    box-shadow: 0 3px 0 #062337;
+    font-size: clamp(10px, 2.6vw, 13px);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .walk-welcome-mobile .walk-matt {
+    left: 2%;
+    right: auto;
+  }
+
+  .walk-welcome-mobile .walk-coolio {
+    right: 2%;
+    left: auto;
+  }
+
+  .walk-welcome-mobile strong {
+    position: absolute;
+    top: -12px;
+    left: 8px;
+    padding: 3px 8px;
+    border: 1px solid #062337;
+    border-radius: 20px;
+    font-size: 9px;
+    text-transform: uppercase;
+    font-weight: 800;
+    background: #f6891f;
+  }
+
+  .walk-welcome-mobile .walk-coolio strong {
+    background: #00aeef;
+  }
+
+  .walk-welcome-mobile p::after {
+    content: "";
+    position: absolute;
+    bottom: 10px;
+    right: -10px;
+    width: 12px;
+    height: 10px;
+    background: white;
+    clip-path: polygon(0 0, 100% 100%, 0 100%);
+  }
+
+  .walk-welcome-mobile .walk-coolio::after {
+    left: -10px;
+    right: auto;
+    transform: scaleX(-1);
+  }
+}
+/* Mobile greeting: keep faces and the lower CTA unobstructed. */
+@media (max-width: 760px) {
+  .rg-site .walk .walk-welcome-mobile p {
+    top: 31%;
+    width: 25%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 8px 5px 6px;
+    font-size: clamp(9px, 2.5vw, 13px);
+    line-height: 1.2;
+  }
+  .rg-site .walk .walk-welcome-mobile .walk-matt { left: 2%; }
+  .rg-site .walk .walk-welcome-mobile .walk-coolio { right: 2%; }
+  .rg-site .walk .walk-welcome-mobile strong { line-height: 1; }
+}
+
+@media (max-width: 760px) {
+  .rg-site .walk .walk-navigation > :is(
+    .walk-nav-back,
+    .walk-nav-next
+  ) {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .rg-site .walk .walk-navigation > :is(
+    .walk-nav-back,
+    .walk-nav-next
+  ) > span {
+    width: 100%;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: normal;
+    line-height: 1.2;
+  }
+}

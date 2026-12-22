@@ -343,7 +343,7 @@ test("the return route plays its own clips and multi-stop skips go to the chosen
   await page.goto("/#showroom/equipment");
   const tour = page.locator(".walk"),
     nav = tour.locator("select");
-  await tour.getByRole("button", { name: "Previous stop" }).click();
+  await tour.getByRole("button", { name: /Previous stop/ }).click();
   await expect(tour.locator("video.playing")).toHaveAttribute(
     "src",
     "/showroom/equipment-to-reception.mp4",
@@ -360,3 +360,50 @@ test("the return route plays its own clips and multi-stop skips go to the chosen
   await expect(page).toHaveURL(/#showroom\/delivery$/);
   expect(errors).toEqual([]);
 });
+
+for (const width of [1440, 390, 320]) {
+  test("showroom navigation fits the scene at " + width + "px", async ({ browser, baseURL }) => {
+    const page = await browser.newPage({
+      baseURL,
+      viewport: { width, height: width < 761 ? 844 : 900 },
+      hasTouch: width < 761,
+      reducedMotion: "reduce",
+    });
+    await mockPublicCatalog(page);
+    await page.goto("/#showroom/equipment");
+    const tour = page.locator(".walk");
+    const stage = tour.locator(".walk-stage");
+    const back = tour.getByRole("button", { name: "Previous stop: Reception" });
+    const next = tour.getByRole("button", { name: "Next stop: Reconditioned equipment" });
+    const exit = tour.getByRole("button", { name: "Exit showroom" });
+    await expect(back).toBeVisible();
+    await expect(next).toBeVisible();
+    await expect(exit).toBeVisible();
+    const [left, right, close, frame, bounds] = await Promise.all([
+      back.boundingBox(), next.boundingBox(), exit.boundingBox(),
+      tour.locator(".walk-frame").boundingBox(), stage.boundingBox(),
+    ]);
+    expect(left && right && close && frame && bounds).toBeTruthy();
+    expect(left!.x).toBeLessThan(right!.x);
+    expect(right!.x + right!.width).toBeLessThanOrEqual(width + 1);
+    if (width <= 760) {
+      expect(Math.abs(left!.y - right!.y)).toBeLessThan(2);
+      expect(Math.abs(right!.y - close!.y)).toBeLessThan(2);
+      expect(left!.y).toBeGreaterThanOrEqual(frame!.y + frame!.height - 1);
+      expect(frame!.width).toBeCloseTo(bounds!.width, 0);
+      expect(close!.x + close!.width).toBeLessThanOrEqual(width + 1);
+    } else {
+      expect(left!.y).toBeGreaterThan(bounds!.y);
+      expect(right!.y + right!.height).toBeLessThan(bounds!.y + bounds!.height);
+      expect(left!.x).toBeLessThan(width / 4);
+      expect(right!.x + right!.width).toBeGreaterThan(width * 3 / 4);
+    }
+    await next.click();
+    await expect(tour).toHaveAttribute("data-stop", "used");
+    await tour.getByRole("button", { name: "Previous stop: New equipment" }).click();
+    await expect(tour).toHaveAttribute("data-stop", "equipment");
+    await exit.click();
+    await expect(tour).toHaveCount(0);
+    await page.close();
+  });
+}

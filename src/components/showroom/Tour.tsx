@@ -6,8 +6,18 @@ import {
   type MouseEvent,
 } from "react";
 import Image from "next/image";
-import { Directory, Product, Destination, type DestinationInfo } from "./Directory";
+import {
+  Directory,
+  Product,
+  Destination,
+  type DestinationInfo,
+} from "./Directory";
 import { stops, photo, products, services, shopPath, welcome } from "./plan";
+import "./navigation.css";
+
+function roomLabel(id: number) {
+  return id === 3 ? "Reconditioned equipment" : stops[id].name;
+}
 
 type Props = {
   zone: number;
@@ -131,13 +141,15 @@ function explore(event: MouseEvent<HTMLAnchorElement>) {
 
 export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
   const ref = useRef<HTMLElement>(null);
+  const stage = useRef<HTMLDivElement>(null);
   const [clip, play] = useState<Journey | null>(null);
   const [failed, setFailed] = useState(false);
   const [selected, choose] = useState<number | null>(null);
   const [destination, setDestination] = useState<DestinationInfo | null>(null);
   const touch = useRef([0, 0]);
   const current = stops[zone],
-    next = (zone + 1) % stops.length;
+    next = (zone + 1) % stops.length,
+    prev = (zone + stops.length - 1) % stops.length;
   const landing = clip?.decoded && clip.ended;
   const skip = useCallback(() => {
     play((run) =>
@@ -158,11 +170,26 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
   useEffect(() => {
     if (visible) ref.current?.focus({ preventScroll: true });
   }, [visible]);
+  // Global floating shortcuts should not cover a hotspot or navigation button.
+  // Restore them when the visitor scrolls down to the rest of the homepage.
+  useEffect(() => {
+    const element = stage.current;
+    if (!visible || !element) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      element.toggleAttribute("data-tour-in-view", entry.isIntersecting);
+    });
+    observer.observe(element);
+    return () => {
+      observer.disconnect();
+      element.removeAttribute("data-tour-in-view");
+    };
+  }, [visible]);
   useEffect(() => {
     function escape(e: KeyboardEvent) {
       if (
         e.key === "Escape" &&
-        selected === null && destination === null &&
+        selected === null &&
+        destination === null &&
         (e.target === document.body || ref.current?.contains(e.target as Node))
       )
         visit(-1);
@@ -187,7 +214,8 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
   }, [clip, landing, visit]);
 
   function jump(dest: number) {
-    if (clip || dest === zone || selected !== null || destination !== null) return;
+    if (clip || dest === zone || selected !== null || destination !== null)
+      return;
     setFailed(false);
     play(journey(zone, dest));
   }
@@ -198,7 +226,7 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
     else jump(next);
   }
   function previous() {
-    jump((zone + stops.length - 1) % stops.length);
+    jump(prev);
   }
   return (
     <section
@@ -210,7 +238,8 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
       aria-label="RestGro showroom"
       onKeyDown={(e) => {
         if (
-          selected !== null || destination !== null ||
+          selected !== null ||
+          destination !== null ||
           e.target instanceof HTMLSelectElement ||
           e.ctrlKey ||
           e.metaKey ||
@@ -237,7 +266,7 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
           href={photo(next, matchMedia("(max-width:600px)").matches)}
         />
       )}
-      <div className="walk-stage">
+      <div className="walk-stage" ref={stage}>
         <div
           className="walk-frame"
           onTouchStart={(e) => {
@@ -301,6 +330,18 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
           )}
           {!clip && (
             <>
+              {zone < 2 && (
+                <div className="walk-welcome-mobile" key={zone}>
+                  <p className="walk-matt">
+                    <strong>Matt</strong>
+                    {zone === 0 ? welcome : "Let’s find the right gear for your kitchen!"}
+                  </p>
+                  <p className="walk-coolio">
+                    <strong>Coolio</strong>
+                    {zone === 0 ? "I’m Coolio! Tap a label to explore." : "Swipe or use the arrows to change rooms."}
+                  </p>
+                </div>
+              )}
               {zone === 0 && (
                 <button className="walk-pin walk-tag" onClick={forward}>
                   Meet Matt &amp; Coolio
@@ -338,7 +379,17 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
                   </button>
                 ))}
               {zone === 6 && (
-                <button className="walk-pin walk-tag" onClick={() => setDestination({text: "Shop Equipment", href: shopPath, description: "Browse new and reconditioned commercial kitchen equipment, furniture and accessories."})}>
+                <button
+                  className="walk-pin walk-tag"
+                  onClick={() =>
+                    setDestination({
+                      text: "Shop Equipment",
+                      href: shopPath,
+                      description:
+                        "Browse new and reconditioned commercial kitchen equipment, furniture and accessories.",
+                    })
+                  }
+                >
                   Shop Equipment
                 </button>
               )}
@@ -361,15 +412,103 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
               </option>
             ))}
           </select>
-          <button onClick={() => visit(-1)}>
-            Exit showroom <span aria-hidden="true">×</span>
-          </button>
         </div>
+        <nav
+          className="walk-controls walk-navigation"
+          aria-label="Showroom navigation"
+        >
+          <button
+            type="button"
+            className="walk-nav-back"
+            disabled={!!clip}
+            aria-label={"Previous stop: " + roomLabel(prev)}
+            onClick={previous}
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.3"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m15 5-7 7 7 7" />
+            </svg>
+            <span>{roomLabel(prev)}</span>
+          </button>
+          <button
+            type="button"
+            className="walk-primary walk-nav-next"
+            disabled={!!clip?.ended}
+            aria-label={
+              clip
+                ? clip.ended
+                  ? "Arriving"
+                  : "Skip transition"
+                : zone === 6
+                  ? "Return to entrance"
+                  : "Next stop: " + roomLabel(next)
+            }
+            onClick={forward}
+          >
+            <span>
+              {clip
+                ? clip.ended
+                  ? "Arriving…"
+                  : "Skip transition"
+                : roomLabel(next)}
+            </span>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.3"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m9 5 7 7-7 7" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            className="walk-nav-exit"
+            aria-label="Exit showroom"
+            onClick={() => visit(-1)}
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.9"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M10 17l5-5-5-5m5 5H3m10-8h7a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-7" />
+            </svg>
+            <span>
+              Exit<span className="walk-nav-exit-desktop"> showroom</span>
+            </span>
+          </button>
+        </nav>
       </div>
       {zone < 2 && !clip && (
-        <div className="walk-welcome" key={zone}>
-          <p className="walk-matt"><strong>Matt</strong>{zone===0?welcome:"Let’s find the right gear for your kitchen!"}</p>
-          <p className="walk-coolio"><strong>Coolio</strong>{zone===0?"I’m Coolio! Tap a label to explore.":"Swipe or use the arrows to change rooms."}</p>
+        <div className="walk-welcome walk-welcome-desktop" key={zone}>
+          <p className="walk-matt">
+            <strong>Matt</strong>
+            {zone === 0
+              ? welcome
+              : "Let’s find the right gear for your kitchen!"}
+          </p>
+
+          <p className="walk-coolio">
+            <strong>Coolio</strong>
+            {zone === 0
+              ? "I’m Coolio! Tap a label to explore."
+              : "Swipe or use the arrows to change rooms."}
+          </p>
         </div>
       )}
       <div className="walk-dock">
@@ -379,32 +518,6 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
               SHOWROOM &nbsp; / &nbsp; 0{zone + 1} OF 0{stops.length}
             </small>
             <h2>{zone === 1 ? "Matt Nemeth & Coolio" : current.name}</h2>
-          </div>
-          <div className="walk-controls">
-            {zone > 0 && (
-              <button
-                disabled={!!clip}
-                aria-label="Previous stop"
-                onClick={previous}
-              >
-                ←
-              </button>
-            )}
-            <button
-              className="walk-primary"
-              aria-disabled={clip?.ended}
-              aria-label={
-                !clip && zone === 6 ? "Return to entrance" : undefined
-              }
-              onClick={forward}
-            >
-              {clip
-                ? clip.ended
-                  ? "Arriving…"
-                  : "Skip transition"
-                : zone < 2 ? "Next stop" : current.action}{" "}
-              →
-            </button>
           </div>
           <div className="walk-explore">
             <a href="#equipment" onClick={explore}>
@@ -420,7 +533,9 @@ export default function Tour({ zone, visit, visible, reveal, fail }: Props) {
         )}
         <Directory zone={zone} choose={choose} navigate={setDestination} />
       </div>
-      {destination && <Destination info={destination} close={() => setDestination(null)} />}
+      {destination && (
+        <Destination info={destination} close={() => setDestination(null)} />
+      )}
       {selected !== null && (
         <Product id={selected} close={() => choose(null)} />
       )}

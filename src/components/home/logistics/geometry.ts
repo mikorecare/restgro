@@ -24,7 +24,17 @@ export function buildMap(scene: THREE.Scene) {
   scene.add(sea);
 
   const sides = new THREE.MeshStandardMaterial({ color: 0x5c9db0, roughness: 0.9 });
-  const border = new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.85 });
+  const activeBorder = new THREE.LineBasicMaterial({
+    color: 0xffffff,
+    transparent: true,
+    opacity: 1,
+  });
+
+  const inactiveBorder = new THREE.LineBasicMaterial({
+    color: 0x789ca6,
+    transparent: true,
+    opacity: 0.9,
+  });
 
   for (const state of boundaries) {
     const region = regions.find((item) => item.fips === state.id);
@@ -45,7 +55,7 @@ export function buildMap(scene: THREE.Scene) {
         new THREE.BufferGeometry().setFromPoints(polygon[0].map(p => {
           const v = project(p); v.y = LAND_TOP + 0.013; return v;
         })),
-        border,
+        region ? activeBorder : inactiveBorder,
       );
       scene.add(line);
     }

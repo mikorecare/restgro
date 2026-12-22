@@ -39,7 +39,10 @@ export function productSEO(p: Product): Metadata {
     title,
     description,
     alternates: { canonical: url },
-    robots: { index: production, follow: production },
+    robots: {
+      index: production && p.visibility !== "hidden",
+      follow: production,
+    },
     openGraph: {
       title,
       description,

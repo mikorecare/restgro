@@ -1,0 +1,42 @@
+{
+  "src/lib/product-seo.ts": {
+    "supplied_sha256": "4f069db33eacaaada70043fe1ec92b5d36e4feff42997f5db93b75754b4a0efc",
+    "patched_sha256": "8e2b546bd2f2207814dfe8d3ee6658788f94d01f445552c1078e6a850ff46faf"
+  },
+  "src/config/product-public-select.json": {
+    "supplied_sha256": "c53d3217173d5050ceb2cef95a8d76b4d20ad1b11db035cd92664aaf5f1746b6",
+    "patched_sha256": "cdc9016b8031bea4d8f855afff8a8a9be888722a0711cedff0c21d152b29468a"
+  },
+  "src/app/sitemap.ts": {
+    "supplied_sha256": "ad92b68b599402e7d2fb2248cf84e5b2513191afd7affe45b574f31b049a96a7",
+    "patched_sha256": "68aa5f7ef04d3488b0933805dd5ceb963817ad5278697031e804a9aa2e37fd51"
+  },
+  "src/lib/supabase/catalog.ts": {
+    "supplied_sha256": "e32d02d5f8af700e3cf6c787be55a9260df07ca5b82966a8b2ecf0708a7810c5",
+    "patched_sha256": "17c4ac58a459e6e6e6a3d543d21320be995389478efb08d649e7818804df3e05"
+  },
+  "src/components/products/ProductDetail.tsx": {
+    "supplied_sha256": "1b98a2f132cb01434ec888e58fec6a49467582db8d1923cee261dc3b718df79e",
+    "patched_sha256": "df49a14ee39b8d88f874fcf294bd3ac65a69355547d069b6fa38f5459c26db47"
+  },
+  "src/components/products/ProductCard.tsx": {
+    "supplied_sha256": "47e301b443d04f2ba6f89961c3cd254eb2a6ce2e0dac64834b4cd4d8117f3f8c",
+    "patched_sha256": "4b60210095d3ba0587206399c521c1e64a311b1b2796d75cef44c06d528b5310"
+  },
+  "src/components/products/UsedFurniturePage.tsx": {
+    "supplied_sha256": "45fd800c6cd3b9def7d5e620215a28f6a6ecfc53b6fb5dafb6d11727e702395b",
+    "patched_sha256": "b7308d668421444dd9a660abe36f65d9ddc54d9a0f1cfff16862ff7c95ea17fd"
+  },
+  "src/components/products/ShopPage.tsx": {
+    "supplied_sha256": "63e3953147a0d6b0dc2960715fe335d07e1508fe2fa172ca080ac5eb46415dcd",
+    "patched_sha256": "b767bdaabde51928e390bea7ffeba8fa3994eaf1eecfe380129e29ca6e020440"
+  },
+  "src/app/product/product.css": {
+    "supplied_sha256": "ea92363f61b0e979aae2b2dda8b6de5c3e382355d2d9c76c1b880fa0fd08908e",
+    "patched_sha256": "7e97df24f21bbd0d20acb6736e166ddef72ab714259f034b8c5582fe3a5e3efb"
+  },
+  "src/app/shop/shop.css": {
+    "supplied_sha256": "49bc9e07367a4f058de2b3f3fb8983b241baf87ce6fe5a6997c992bef751ed46",
+    "patched_sha256": "0576dc32ffe31761da774fbe2da02a39ad15f736adb3680e28901a815ae4dd6b"
+  }
+}

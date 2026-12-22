@@ -9,6 +9,7 @@ import { LiveFAQs } from "@/components/data/LiveFAQs";
 import { Reveal } from "./Reveal";
 import { MarketingSections } from "@/components/layout/Marketing";
 import { heading, cards } from "./service.utils";
+import { LogisticsCoverage } from "@/components/home/LogisticsCoverage";
 import { ServiceHero } from "./ServiceHero";
 import { ServiceIntroduction } from "./ServiceIntroduction";
 import { ServiceBenefits } from "./ServiceBenefits";
@@ -35,8 +36,8 @@ function ServiceBody({service}:{service:Service}){
  return <><ServiceHero hero={hero} pageId={pageId} image={service.image_src}/>
  {!parsed.success&&<p role="status" className={styles.wrap}>Service details are temporarily unavailable.</p>}
  {intro&&<ServiceIntroduction intro={intro}/>}
- {feature&&<ServiceBenefits feature={feature} phonePage={service.key==="phone-consultation"}/>}
- {remaining.map(s=><ServiceIntroduction key={s.id} intro={s}/>)}
+ {feature&&<ServiceBenefits feature={feature} surveySteps={service.key==="on-site-survey-services"} phonePage={service.key==="phone-consultation"}/>}
+ {remaining.map(s=>service.key==="on-site-survey-services" && s.id==="services_on-site-survey-services-f907de3" ? <LogisticsCoverage key={s.id}/> : <ServiceIntroduction key={s.id} intro={s}/>)}
  <ServiceConsultation consultation={consultation} pageId={pageId}/>
  <section className={`${styles.faq} ${styles.wrap}`}><Reveal direction="fade"><h2><Accent text="Frequently Asked Questions"/></h2></Reveal><LiveFAQs pageKey={"services/"+service.key} service openFirst/></section>
  </>;

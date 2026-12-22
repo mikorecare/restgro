@@ -1757,3 +1757,113 @@ html {
 .rg-hero .rg-hero-copy p{margin-top:14px}
 .rg-hero-copy .rg-actions{margin-top:18px}
 }
+
+/* Homepage service cards — RestGro swoosh design */
+.rg-site .rg-services .rg-cards > article {
+  position: relative;
+  overflow: visible;
+  border: 2px solid var(--foreground);
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: none;
+}
+
+/* Tapered corner swooshes */
+.rg-site .rg-services .rg-cards > article::before,
+.rg-site .rg-services .rg-cards > article::after {
+  content: "";
+  position: absolute;
+  width: 88px;
+  height: 88px;
+  pointer-events: none;
+  background: var(--blue);
+
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Cpath d='M0 88V22Q0 0 22 0H88C40 3 12 19 0 88Z'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+
+/* Top-left swoosh */
+.rg-site .rg-services .rg-cards > article::before {
+  top: -2px;
+  left: -2px;
+}
+
+/* Bottom-right swoosh */
+.rg-site .rg-services .rg-cards > article::after {
+  bottom: -2px;
+  right: -2px;
+  transform: rotate(180deg);
+}
+
+/* Smaller service icons */
+.rg-site .rg-services .rg-cards > article img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+/* Dark mode */
+.dark .rg-site .rg-services .rg-cards > article {
+  background: var(--soft);
+}
+
+/* =========================================
+   RESTGRO — SERVICE CARD ENTRANCE
+   ========================================= */
+
+.rg-site .rg-services .rg-cards > article {
+  opacity: 0;
+  translate: 0 24px;
+
+  transition:
+    opacity 500ms ease,
+    translate 600ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  transition-delay: 0ms;
+}
+
+/* Individual card entrance */
+.rg-site .rg-services .rg-cards > article.rg-card-visible {
+  opacity: 1;
+  translate: 0 0;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+/* Keep swooshes hidden initially */
+.rg-site .rg-services .rg-cards > article::before,
+.rg-site .rg-services .rg-cards > article::after {
+  opacity: 0;
+  transition: opacity 450ms ease;
+  transition-delay: 0ms;
+}
+
+/* Reveal swooshes after the card entrance */
+.rg-site .rg-services .rg-cards > article.rg-card-visible::before,
+.rg-site .rg-services .rg-cards > article.rg-card-visible::after {
+  opacity: 1;
+  transition-delay: calc(var(--reveal-delay, 0ms) + 600ms);
+}
+
+/* Mobile: individual scroll-based entrance */
+@media (max-width: 600px) {
+  .rg-site .rg-services .rg-cards > article {
+    --reveal-delay: 0ms !important;
+    translate: 0 16px;
+  }
+
+  .rg-site .rg-services .rg-cards > article.rg-card-visible {
+    translate: 0 0;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .rg-site .rg-services .rg-cards > article,
+  .rg-site .rg-services .rg-cards > article::before,
+  .rg-site .rg-services .rg-cards > article::after {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+}

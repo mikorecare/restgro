@@ -20,8 +20,8 @@
   /* The exact WP hero was not included. Use the original RestGro hospitality photo until supplied. */
   background:
     linear-gradient(#111820b8, #111820b8),
-    url("https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/0236fe5a067b4060c092f1b3a6c7d519fe2c1de24d41414be56eed96b33ed6c2.webp") center 48% / cover
-      no-repeat;
+    url("https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/0236fe5a067b4060c092f1b3a6c7d519fe2c1de24d41414be56eed96b33ed6c2.webp")
+      center 48% / cover no-repeat;
   color: white;
 }
 .rg-about-hero h1 {
@@ -443,4 +443,55 @@
 }
 .rg-site .rg-who-photo img {
   border-radius: 43% 0 43% 0;
+}
+
+.rg-team-scroll {
+  display: flex;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  scroll-behavior: auto;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
+  cursor: grab;
+  user-select: none;
+}
+
+.rg-team-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.rg-team-scroll.is-dragging {
+  cursor: grabbing;
+}
+
+.rg-team-scroll-group {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 24px;
+  width: max-content;
+  padding-right: 24px;
+}
+
+.rg-team-scroll-group .rg-team-card {
+  flex: 0 0 auto;
+  width: clamp(280px, 22vw, 360px);
+  height: auto;
+}
+
+.rg-team-scroll-group img {
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+@media (max-width: 768px) {
+  .rg-team-scroll-group {
+    gap: 16px;
+    padding-right: 16px;
+  }
+
+  .rg-team-scroll-group .rg-team-card {
+    width: min(82vw, 340px);
+  }
 }
