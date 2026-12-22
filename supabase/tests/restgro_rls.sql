@@ -26,7 +26,7 @@ insert into public.faqs(page_key,question,answer,sort_order,is_active) values
 ('__rls_test','Active FAQ','Answer',0,true),('__rls_test','Inactive FAQ','Answer',1,false);
 insert into public.brands(id,key,name,publication_status) values
 ('ee000000-0000-4000-8000-000000000021','__rls_test_brand','Draft brand','draft');
-insert into public.brand_logos(brand_id,src) values ('ee000000-0000-4000-8000-000000000021','/assets/test-brand.webp');
+insert into public.brand_logos(brand_id,src) values ('ee000000-0000-4000-8000-000000000021','https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/brands/first.webp');
 -- Test anonymous role including denied privilege vs filtered rows.
 set local role anon;
 select set_config('request.jwt.claim.sub','',true),set_config('request.jwt.claims','{"role":"anon"}',true);

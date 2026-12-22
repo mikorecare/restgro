@@ -6,7 +6,7 @@
   "seo": {
     "title": "The Benefits of Buying Used & Reconditioned Restaurant Equipment - RestGro",
     "description": "",
-    "image": "/assets/085b6b4574a31a-The-Benefits-of-Buying-Used-Reconditioned-Restaurant-Eq.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/085b6b4574a31a1cfa37e6b94b5bc8e707d910f798f6c56168ec60ee30e9d079.webp",
     "canonical": "https://restgro.com/uncategorized/the-benefits-of-buying-used-reconditioned-restaurant-equipment/"
   },
   "sections": [
@@ -23,7 +23,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/085b6b4574a31a-The-Benefits-of-Buying-Used-Reconditioned-Restaurant-Eq.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/085b6b4574a31a1cfa37e6b94b5bc8e707d910f798f6c56168ec60ee30e9d079.webp",
             "alt": ""
           }
         },
@@ -211,7 +211,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4f8b085d8b30b8-MSS-floor-plan-design.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/4f8b085d8b30b8b0fd445fdb00bb04066af58b65fdda257c9f57b975afaa6684.webp",
             "alt": "MSS Floor Plan"
           }
         }

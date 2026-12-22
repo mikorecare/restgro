@@ -1,8 +1,11 @@
+import {live} from "@/lib/supabase/sections";
+import {LiveReviews} from "./LiveReviews";
 import { asset } from "@/components/layout/shared";
 import Image from "next/image";
 import reviews from "@/content/data/testimonials.json";
 
 export function Testimonials() {
+  if(live("testimonials"))return <LiveReviews/>;
   return <section className="rg-reviews" aria-label="Testimonials">
     <h2>Testimonial</h2>
     <div className="rg-slides">

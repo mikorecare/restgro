@@ -305,7 +305,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4f8b085d8b30b8-MSS-floor-plan-design.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/4f8b085d8b30b8b0fd445fdb00bb04066af58b65fdda257c9f57b975afaa6684.webp",
             "alt": "MSS Floor Plan"
           }
         },

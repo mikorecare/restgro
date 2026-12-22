@@ -6,7 +6,7 @@
   "seo": {
     "title": "Grocery Equipment Essentials: Smart Tools for Faster, More Profitable Store Operations",
     "description": "Discover the essential grocery equipment that boosts store efficiency and enhances customer experience — from display shelves and refrigerated cases to modern POS systems.",
-    "image": "/assets/fd2637968f5e6b-Beyond-the-Blueprint-Why-an-On-Site-Survey-is-Non-Negot.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/fd2637968f5e6bb74bffd6d2c5650dd0853f1fe002ecf921ba27f6ca58e04431.webp",
     "canonical": "https://restgro.com/uncategorized/beyond-the-blueprint-why-an-on-site-survey-is-non-negotiable-for-your-food-service-plan/"
   },
   "sections": [
@@ -23,7 +23,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/fd2637968f5e6b-Beyond-the-Blueprint-Why-an-On-Site-Survey-is-Non-Negot.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/fd2637968f5e6bb74bffd6d2c5650dd0853f1fe002ecf921ba27f6ca58e04431.webp",
             "alt": ""
           }
         },
@@ -137,7 +137,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4f8b085d8b30b8-MSS-floor-plan-design.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/4f8b085d8b30b8b0fd445fdb00bb04066af58b65fdda257c9f57b975afaa6684.webp",
             "alt": "MSS Floor Plan"
           }
         }

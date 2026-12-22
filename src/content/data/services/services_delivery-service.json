@@ -6,7 +6,7 @@
   "seo": {
     "title": "Commercial Restaurant Equipment Delivery Service | RestGro",
     "description": "Professional delivery services for commercial kitchen equipment in Moultrie, GA. Specialized transport for refrigeration, ranges, and prep tables. Reliable, safe, and job-site ready.",
-    "image": "/assets/46de8f568dab19-Delivery-Service-1.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/46de8f568dab1900daf7a476d6fab7ac9b8a8eaecf6e34351364b642cabe4446.webp",
     "canonical": "https://restgro.com/services/delivery-service/"
   },
   "sections": [
@@ -43,7 +43,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/46de8f568dab19-Delivery-Service-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/46de8f568dab1900daf7a476d6fab7ac9b8a8eaecf6e34351364b642cabe4446.webp",
             "alt": "Delivery Service"
           }
         }
@@ -70,7 +70,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/a28f080ba38d55-18.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/a28f080ba38d55cde0a672305bb2e32f85cf2688b328c67167d0932ab2aa2590.webp",
             "alt": "Expert Guidance"
           }
         },
@@ -85,7 +85,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/cb8bf1ada222eb-27.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/cb8bf1ada222eb15f417dd12618284655ac3f60dd7d42328d86b7770001ea10b.webp",
             "alt": "Reliable Delivery"
           }
         },
@@ -124,7 +124,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/c96fdb68475ed17524ce4e1d4cd3c3d83fc1f6b91ee25c1714bbafebc20c71f4.webp",
             "alt": ""
           }
         }

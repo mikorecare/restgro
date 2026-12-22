@@ -111,3 +111,9 @@ body {
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
+.rg-site .rg-rich {overflow:auto;overflow-wrap:anywhere;text-align:start;margin:1rem 0;line-height:1.65}
+.rg-site .rg-rich :is(ol,ul){list-style:revert;padding-inline-start:1.6em}
+.rg-site .rg-rich :is(th,td){border:1px solid currentColor;padding:.5em}
+.rg-site .rg-rich blockquote{border-inline-start:4px solid var(--brand-orange);padding-inline-start:1em}
+.rg-site .rg-rich :is(h1,h2,h3,h4,h5,h6){font-weight:700;font-size:revert;margin:.6em 0}
+.rg-site .rg-rich a{text-decoration:underline}

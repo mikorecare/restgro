@@ -6,7 +6,7 @@
   "seo": {
     "title": "Convenience Store Equipment Essentials: How to Boost Speed, Sales, and Customer Satisfaction",
     "description": "Discover the must-have convenience store equipment that keeps your business fast and efficient. From hot food counters to beverage dispensers and display coolers — learn how to create a layout that drives sales and convenience.",
-    "image": "/assets/c157fe858c7599-Convenience-Store-Equipment-Efficiency-Meets-Accessibil.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/c157fe858c75992081471ce7e0e771681c270a563a8e32544b09b1dc8c640bc0.webp",
     "canonical": "https://restgro.com/uncategorized/convenience-store-equipment-efficiency-meets-accessibility/"
   },
   "sections": [
@@ -23,7 +23,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c157fe858c7599-Convenience-Store-Equipment-Efficiency-Meets-Accessibil.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/c157fe858c75992081471ce7e0e771681c270a563a8e32544b09b1dc8c640bc0.webp",
             "alt": ""
           }
         },
@@ -163,7 +163,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4f8b085d8b30b8-MSS-floor-plan-design.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/4f8b085d8b30b8b0fd445fdb00bb04066af58b65fdda257c9f57b975afaa6684.webp",
             "alt": "MSS Floor Plan"
           }
         }

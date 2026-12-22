@@ -44,3 +44,15 @@ test("error is not mistaken for an empty list; reject a secret key",async()=>{
  process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY="sb_secret_never";
  assert.throws(publicConfig,/configuration/);
 });
+test("detail reads only published records by exact key, preserves gallery/specifications",async()=>{
+ process.env.NEXT_PUBLIC_SUPABASE_URL=origin;process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY="sb_publishable_test";
+ const old=globalThis.fetch;
+ globalThis.fetch=async(input)=>{
+  const u=new URL(input);
+  assert.equal(u.searchParams.get("key"),"eq.product-key");
+  assert.equal(u.searchParams.get("publication_status"),"eq.published");
+  assert.match(u.searchParams.get("select"),/product_specifications/);
+  return new Response(JSON.stringify(u.searchParams.get("offset")==="0"?[{...row,product_specifications:[{name:"Condition",value:"Refurbished",sort_order:0}]}]:[]));
+ };
+ try{const p=await catalog.loadProductDetail("product-key");assert.equal(p.gallery.length,1);assert.equal(p.specifications[0].name,"Condition");assert.equal(p.statusKey,"sold");assert.equal(await catalog.loadProductDetail("../bad"),null);}finally{globalThis.fetch=old}
+});

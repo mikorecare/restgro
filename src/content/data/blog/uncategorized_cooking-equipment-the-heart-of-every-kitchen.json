@@ -6,7 +6,7 @@
   "seo": {
     "title": "Cooking Equipment: The Heart of Every Professional Kitchen | RestGro",
     "description": "Upgrade your commercial kitchen with durable, energy-efficient cooking equipment. Discover the must-have ranges, fryers, ovens, and steamers every restaurant needs — plus expert tips from RestGro.",
-    "image": "/assets/f691cb1ee6ba1f-Cooking-Equipment-The-Heart-of-Every-Kitchen.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/f691cb1ee6ba1f265ca72cef79b825bba63b0e06494abc815f99c4c590289450.webp",
     "canonical": "https://restgro.com/uncategorized/cooking-equipment-the-heart-of-every-kitchen/"
   },
   "sections": [
@@ -23,7 +23,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/f691cb1ee6ba1f-Cooking-Equipment-The-Heart-of-Every-Kitchen.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/f691cb1ee6ba1f265ca72cef79b825bba63b0e06494abc815f99c4c590289450.webp",
             "alt": ""
           }
         },
@@ -111,7 +111,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4f8b085d8b30b8-MSS-floor-plan-design.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/4f8b085d8b30b8b0fd445fdb00bb04066af58b65fdda257c9f57b975afaa6684.webp",
             "alt": "MSS Floor Plan"
           }
         }

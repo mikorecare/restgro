@@ -6,7 +6,7 @@
   "seo": {
     "title": "Restaurant Design, 3D Planning & Construction Docs | RestGro",
     "description": "Professional restaurant design and planning in Moultrie, GA. Our all-in-one service includes 3D conceptual drawings, food service plans, and interior construction documents.",
-    "image": "/assets/e44d0b3293194a-e590ef7238de29c27f29cda24247b879.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/e44d0b3293194ad84c7fa08a80e3f0285e7bc1314e3e0ff66b3e8bd9ad12c503.webp",
     "canonical": "https://restgro.com/services/service-plans-autocad-drawings/"
   },
   "sections": [
@@ -47,14 +47,14 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/e44d0b3293194a-e590ef7238de29c27f29cda24247b879.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/e44d0b3293194ad84c7fa08a80e3f0285e7bc1314e3e0ff66b3e8bd9ad12c503.webp",
             "alt": ""
           }
         },
         {
           "type": "image",
           "image": {
-            "src": "/assets/d66e510a1df358-MSS-kitchen-design-blue-print.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/d66e510a1df3581681ae9cb7748a77f336bb961b28ba15c4d1ade0cdf4c807f5.webp",
             "alt": "MSS kitchen-design-blue-print"
           }
         }
@@ -73,14 +73,14 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/9f9f50ebf0732e-Coolio-with-Shadow.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/9f9f50ebf0732e99ad30e1f28d13e0e7c57a104e1ce67b277159aec699ed1285.webp",
             "alt": "RestGro Coolio showcasing premium top selling restaurant equipment in Moultrie GA"
           }
         },
         {
           "type": "image",
           "image": {
-            "src": "/assets/75b0d1328bdd12-4.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/75b0d1328bdd127d0ea0701846bb30a3c75b8202ac136b9ae1e010e67c761818.webp",
             "alt": "Comprehensive Planning"
           }
         },
@@ -95,7 +95,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/84658345d7c370-8.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/84658345d7c370c1ac6f420cd120ca4d408cc98b9de707e91c0b212b795086a6.webp",
             "alt": "Competitive Pricing"
           }
         },
@@ -198,7 +198,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/c96fdb68475ed17524ce4e1d4cd3c3d83fc1f6b91ee25c1714bbafebc20c71f4.webp",
             "alt": ""
           }
         }

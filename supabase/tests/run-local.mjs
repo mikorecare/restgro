@@ -26,9 +26,29 @@ try{
  create function auth.uid() returns uuid language sql stable as $$select nullif(current_setting('request.jwt.claim.sub',true),'')::uuid$$;
  grant usage on schema auth to anon,authenticated;`)
  const files=readdirSync(join(root,'migrations')).filter(name=>name.endsWith('.sql')).sort().map(name=>'migrations/'+name)
- for(const file of [...files,'tests/restgro_rls.sql','tests/staff_lifecycle.sql']){
- await client.query(readFileSync(join(root,file),'utf8'))
- console.log('Passed',file)
+ const brandsOnly=process.argv.includes('--brands')
+ const tests=brandsOnly?['tests/brand_logo.sql']:['tests/restgro_rls.sql','tests/staff_lifecycle.sql','tests/content_management.sql','tests/brand_logo.sql']
+ for(const file of [...files,...tests]){
+   const sql=readFileSync(join(root,file),'utf8')
+   if(file==='migrations/20261222000500_brand_logo.sql'){
+     await client.query(readFileSync(join(root,'tests/brand_storage_fixture.sql'),'utf8'))
+     if(brandsOnly){
+       await client.query("delete from storage.objects where name='brands/first.webp'")
+       try{
+         await client.query(sql)
+         throw Error('Migration accepted a missing primary object')
+       }catch(error){
+         await client.query('rollback')
+         if(!error.message.includes('Resolve invalid or missing brand logo objects'))throw error
+       }
+       const before=await client.query("select count(*) from public.brand_placements where fallback_src is not null")
+       if(before.rows[0].count!=='3')throw Error('Preflight changed existing data')
+       await client.query("insert into storage.objects values ('catalog-media','brands/first.webp')")
+       console.log('Passed brand preflight rollback')
+     }
+   }
+   await client.query(sql)
+   console.log('Passed',file)
  }
- await race(client,()=>db.getPgClient())
+ if(!brandsOnly)await race(client,()=>db.getPgClient())
 }finally{await client.end();await db.stop()}

@@ -6,7 +6,7 @@
   "seo": {
     "title": "Expert Food Service Consultation | Free Project Guidance | RestGro",
     "description": "Start your project with expert guidance. RestGro offers professional phone consultations for restaurant, grocery, and catering kitchen plans. Get the expertise you need to succeed.",
-    "image": "/assets/01267459f92401-a-woman-in-glasses-is-talking-on-the-phone-free-photo-1.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/01267459f924012d64605267af1d1bbf75e31600a12705d3232d84a2614515fb.webp",
     "canonical": "https://restgro.com/services/phone-consultation/"
   },
   "sections": [
@@ -43,7 +43,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/01267459f92401-a-woman-in-glasses-is-talking-on-the-phone-free-photo-1.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/01267459f924012d64605267af1d1bbf75e31600a12705d3232d84a2614515fb.webp",
             "alt": ""
           }
         }
@@ -66,7 +66,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/9f9f50ebf0732e-Coolio-with-Shadow.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/9f9f50ebf0732e99ad30e1f28d13e0e7c57a104e1ce67b277159aec699ed1285.webp",
             "alt": "RestGro Coolio showcasing premium top selling restaurant equipment in Moultrie GA"
           }
         },
@@ -185,7 +185,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/c96fdb68475ed17524ce4e1d4cd3c3d83fc1f6b91ee25c1714bbafebc20c71f4.webp",
             "alt": ""
           }
         },

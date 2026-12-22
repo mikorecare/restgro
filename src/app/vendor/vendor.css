@@ -1,5 +1,5 @@
 .rg-vendor-page { --vendor-blue:#00addb; }
-.rg-vendor-page .rg-vendor-hero { min-height: 335px; padding: 70px 24px 85px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:white; background:linear-gradient(rgba(20,25,29,.55),rgba(20,25,29,.55)),url('/assets/085b6b4574a31a-The-Benefits-of-Buying-Used-Reconditioned-Restaurant-Eq.webp') center 48%/cover no-repeat; }
+.rg-vendor-page .rg-vendor-hero { min-height: 335px; padding: 70px 24px 85px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:white; background:linear-gradient(rgba(20,25,29,.55),rgba(20,25,29,.55)),url('https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/085b6b4574a31a1cfa37e6b94b5bc8e707d910f798f6c56168ec60ee30e9d079.webp') center 48%/cover no-repeat; }
 .rg-vendor-page h1,.rg-vendor-page h2 { font-family:var(--font-comfortaa),sans-serif; font-weight:500; line-height:1.25; }
 .rg-vendor-page .rg-vendor-hero h1 { font-size:clamp(36px,4vw,56px); margin:0 0 34px; animation:rg-vendor-rise .6s ease both; }
 .rg-vendor-page .rg-vendor-hero p,.rg-vendor-page .rg-vendor-partners>p { font-family:var(--font-open-sans),sans-serif; font-size:17px; line-height:1.65; max-width:620px; margin:0 auto; }

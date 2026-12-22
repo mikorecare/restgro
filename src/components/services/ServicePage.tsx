@@ -32,7 +32,7 @@ function ServiceBody({service}:{service:Service}){
  const feature=body.find(s=>cards(s).length>=3);
  const consultation=body.find(s=>s.id.endsWith("-708a0c9"));
  const remaining=body.filter(s=>s!==feature&&s!==consultation&&!/newsletter|dream kitchen/i.test(heading(s)));
- return <><ServiceHero hero={hero} pageId={pageId}/>
+ return <><ServiceHero hero={hero} pageId={pageId} image={service.image_src}/>
  {!parsed.success&&<p role="status" className={styles.wrap}>Service details are temporarily unavailable.</p>}
  {intro&&<ServiceIntroduction intro={intro}/>}
  {feature&&<ServiceBenefits feature={feature} phonePage={service.key==="phone-consultation"}/>}
@@ -43,7 +43,8 @@ function ServiceBody({service}:{service:Service}){
 }
 export function ServicePage({slug}:{slug:string}){
  const {state,retry}=usePublicData(loadServices);
- const service=state.status==="ready"?state.data.find(s=>s.key===slug):undefined;
+ const key=slug|| (typeof window==="undefined"?"":new URLSearchParams(window.location.search).get("service"))
+ const service=state.status==="ready"?state.data.find(s=>s.key===key):undefined;
  return <main className={styles.page}>
  {state.status!=="ready"?<DataStatus variant="page" status={state.status} retry={retry} label="service"/>:service?<ServiceBody service={service}/>:<DataStatus status="empty" retry={retry} label="service"/>}
  <MarketingSections wrapNewsletter={content=><Reveal direction="up">{content}</Reveal>} wrapCTA={content=><Reveal direction="fade">{content}</Reveal>}/>

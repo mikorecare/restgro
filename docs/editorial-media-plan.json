@@ -1,0 +1,368 @@
+{
+  "bucket": "catalog-media",
+  "origin": null,
+  "files": [
+    {
+      "local": "/assets/01267459f92401-a-woman-in-glasses-is-talking-on-the-phone-free-photo-1.webp",
+      "object": "services/01267459f924012d64605267af1d1bbf75e31600a12705d3232d84a2614515fb.webp",
+      "sha256": "01267459f924012d64605267af1d1bbf75e31600a12705d3232d84a2614515fb",
+      "bytes": 77602,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/0236fe5a067b40-engroupcafe0020.webp",
+      "object": "services/0236fe5a067b4060c092f1b3a6c7d519fe2c1de24d41414be56eed96b33ed6c2.webp",
+      "sha256": "0236fe5a067b4060c092f1b3a6c7d519fe2c1de24d41414be56eed96b33ed6c2",
+      "bytes": 31838,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/085b6b4574a31a-The-Benefits-of-Buying-Used-Reconditioned-Restaurant-Eq.webp",
+      "object": "blogs/085b6b4574a31a1cfa37e6b94b5bc8e707d910f798f6c56168ec60ee30e9d079.webp",
+      "sha256": "085b6b4574a31a1cfa37e6b94b5bc8e707d910f798f6c56168ec60ee30e9d079",
+      "bytes": 14026,
+      "mime": "image/webp",
+      "kinds": [
+        "blogs"
+      ]
+    },
+    {
+      "local": "/assets/1060bc44db2b58-How-RestGro-Helps-You-Design-Equip-Your-Restaurant-from.webp",
+      "object": "blogs/1060bc44db2b587205fdef78300ce7c660860e9f222333b29dd2a608c7489428.webp",
+      "sha256": "1060bc44db2b587205fdef78300ce7c660860e9f222333b29dd2a608c7489428",
+      "bytes": 25184,
+      "mime": "image/webp",
+      "kinds": [
+        "blogs"
+      ]
+    },
+    {
+      "local": "/assets/124e1710a1f238-MAP-1024x576.webp",
+      "object": "services/124e1710a1f238233993f87593af9c0e8c909b282afb8605f2780a92f43cc785.webp",
+      "sha256": "124e1710a1f238233993f87593af9c0e8c909b282afb8605f2780a92f43cc785",
+      "bytes": 65730,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/144bb7f129e11b-Charlie-Caldosa-1-1024x1024.webp",
+      "object": "team/144bb7f129e11b28511ca44453ffb7a1cdb5bb7f38288329ae5372efddd6c0be.webp",
+      "sha256": "144bb7f129e11b28511ca44453ffb7a1cdb5bb7f38288329ae5372efddd6c0be",
+      "bytes": 17032,
+      "mime": "image/webp",
+      "kinds": [
+        "team"
+      ]
+    },
+    {
+      "local": "/assets/284942b3d3671a-Paddy-Faustino-1024x1024.webp",
+      "object": "team/284942b3d3671a29f816c468f7146468d6a5f1d31f3eda1110384cf44b68e99b.webp",
+      "sha256": "284942b3d3671a29f816c468f7146468d6a5f1d31f3eda1110384cf44b68e99b",
+      "bytes": 23966,
+      "mime": "image/webp",
+      "kinds": [
+        "team"
+      ]
+    },
+    {
+      "local": "/assets/2b98378abdff3d-Unlock-Clarity-and-Convenience-The-Power-of-a-Phone-Con.webp",
+      "object": "blogs/2b98378abdff3dc6db3a1b5b3fc085822e7df3493a749c0cee4e18e135f2702f.webp",
+      "sha256": "2b98378abdff3dc6db3a1b5b3fc085822e7df3493a749c0cee4e18e135f2702f",
+      "bytes": 57904,
+      "mime": "image/webp",
+      "kinds": [
+        "blogs"
+      ]
+    },
+    {
+      "local": "/assets/2d168c091668dc-Roniefil-Porquiado-1024x1024.webp",
+      "object": "team/2d168c091668dc60155a10eacb66dc4ed8858ac67ebd38d776ddc5e17d99632a.webp",
+      "sha256": "2d168c091668dc60155a10eacb66dc4ed8858ac67ebd38d776ddc5e17d99632a",
+      "bytes": 18984,
+      "mime": "image/webp",
+      "kinds": [
+        "team"
+      ]
+    },
+    {
+      "local": "/assets/329a29011374f5-Test2.webp",
+      "object": "testimonials/329a29011374f5cd9df357995bdf9a78a33f52f0fdd94e8a99ba78b8987ccf80.webp",
+      "sha256": "329a29011374f5cd9df357995bdf9a78a33f52f0fdd94e8a99ba78b8987ccf80",
+      "bytes": 13606,
+      "mime": "image/webp",
+      "kinds": [
+        "testimonials"
+      ]
+    },
+    {
+      "local": "/assets/383c925087435e-What-Is-a-Food-Service-Plan-and-Why-Does-Your-Business-.webp",
+      "object": "blogs/383c925087435e8679f4d9222604d64effd68e85ff2bd4d08cfcded9ab9f9474.webp",
+      "sha256": "383c925087435e8679f4d9222604d64effd68e85ff2bd4d08cfcded9ab9f9474",
+      "bytes": 22780,
+      "mime": "image/webp",
+      "kinds": [
+        "blogs"
+      ]
+    },
+    {
+      "local": "/assets/42f4ad288b0c7c-grocery-pos.webp",
+      "object": "blogs/42f4ad288b0c7c5650cbb7dd3040c9d6475473c7f22fa8e4e5eb275e7cce2050.webp",
+      "sha256": "42f4ad288b0c7c5650cbb7dd3040c9d6475473c7f22fa8e4e5eb275e7cce2050",
+      "bytes": 75998,
+      "mime": "image/webp",
+      "kinds": [
+        "blogs"
+      ]
+    },
+    {
+      "local": "/assets/46de8f568dab19-Delivery-Service-1.webp",
+      "object": "services/46de8f568dab1900daf7a476d6fab7ac9b8a8eaecf6e34351364b642cabe4446.webp",
+      "sha256": "46de8f568dab1900daf7a476d6fab7ac9b8a8eaecf6e34351364b642cabe4446",
+      "bytes": 46094,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/4ce860318b0d37-Jonathan-1024x1024.webp",
+      "object": "team/4ce860318b0d37c96851bf68bf0bd811a057bf1cb788bc332c0497e49a644cd8.webp",
+      "sha256": "4ce860318b0d37c96851bf68bf0bd811a057bf1cb788bc332c0497e49a644cd8",
+      "bytes": 21498,
+      "mime": "image/webp",
+      "kinds": [
+        "team"
+      ]
+    },
+    {
+      "local": "/assets/4f8b085d8b30b8-MSS-floor-plan-design.webp",
+      "object": "blogs/4f8b085d8b30b8b0fd445fdb00bb04066af58b65fdda257c9f57b975afaa6684.webp",
+      "sha256": "4f8b085d8b30b8b0fd445fdb00bb04066af58b65fdda257c9f57b975afaa6684",
+      "bytes": 56908,
+      "mime": "image/webp",
+      "kinds": [
+        "blogs"
+      ]
+    },
+    {
+      "local": "/assets/5d03d31f248537-Test1.webp",
+      "object": "testimonials/5d03d31f24853707ed83b1a11fef6b2bf424fc2ad7eee6c1544e0ffa9d472ab7.webp",
+      "sha256": "5d03d31f24853707ed83b1a11fef6b2bf424fc2ad7eee6c1544e0ffa9d472ab7",
+      "bytes": 19146,
+      "mime": "image/webp",
+      "kinds": [
+        "testimonials"
+      ]
+    },
+    {
+      "local": "/assets/67c7566bffd27c-Onsite-Survey-Services.webp",
+      "object": "services/67c7566bffd27cae8e874bd1c073a032749b3c6b06185f91b30a4a54bce2a318.webp",
+      "sha256": "67c7566bffd27cae8e874bd1c073a032749b3c6b06185f91b30a4a54bce2a318",
+      "bytes": 57418,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/6ae2e6a8a1a9e5-Test3.webp",
+      "object": "testimonials/6ae2e6a8a1a9e54af2bba6a99e3c57158b0f5df0edfcb75ab2042e33e14ed8cf.webp",
+      "sha256": "6ae2e6a8a1a9e54af2bba6a99e3c57158b0f5df0edfcb75ab2042e33e14ed8cf",
+      "bytes": 13052,
+      "mime": "image/webp",
+      "kinds": [
+        "testimonials"
+      ]
+    },
+    {
+      "local": "/assets/6fe82853f94b80-Joyce-Cuenco-1024x1024.webp",
+      "object": "team/6fe82853f94b80525fd1fdfe268109fd86968685f65b91affd4e7be24fd68a1b.webp",
+      "sha256": "6fe82853f94b80525fd1fdfe268109fd86968685f65b91affd4e7be24fd68a1b",
+      "bytes": 21726,
+      "mime": "image/webp",
+      "kinds": [
+        "team"
+      ]
+    },
+    {
+      "local": "/assets/75b0d1328bdd12-4.webp",
+      "object": "services/75b0d1328bdd127d0ea0701846bb30a3c75b8202ac136b9ae1e010e67c761818.webp",
+      "sha256": "75b0d1328bdd127d0ea0701846bb30a3c75b8202ac136b9ae1e010e67c761818",
+      "bytes": 1550,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/84658345d7c370-8.webp",
+      "object": "services/84658345d7c370c1ac6f420cd120ca4d408cc98b9de707e91c0b212b795086a6.webp",
+      "sha256": "84658345d7c370c1ac6f420cd120ca4d408cc98b9de707e91c0b212b795086a6",
+      "bytes": 2174,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/8932adfb790be8-How-to-Choose-the-Right-Restaurant-Equipment-for-Your-B.webp",
+      "object": "blogs/8932adfb790be8fd71164421c8fd62907ba7effa3a0685d37338e1621191f195.webp",
+      "sha256": "8932adfb790be8fd71164421c8fd62907ba7effa3a0685d37338e1621191f195",
+      "bytes": 22380,
+      "mime": "image/webp",
+      "kinds": [
+        "blogs"
+      ]
+    },
+    {
+      "local": "/assets/90241722facd2e-Top-5-Mistakes-to-Avoid-When-Setting-Up-a-Commercial-Ki.webp",
+      "object": "blogs/90241722facd2ebe1336828a475f83d861e80b1c2e9ef955f91377f3ad884dde.webp",
+      "sha256": "90241722facd2ebe1336828a475f83d861e80b1c2e9ef955f91377f3ad884dde",
+      "bytes": 23636,
+      "mime": "image/webp",
+      "kinds": [
+        "blogs"
+      ]
+    },
+    {
+      "local": "/assets/9f9f50ebf0732e-Coolio-with-Shadow.webp",
+      "object": "services/9f9f50ebf0732e99ad30e1f28d13e0e7c57a104e1ce67b277159aec699ed1285.webp",
+      "sha256": "9f9f50ebf0732e99ad30e1f28d13e0e7c57a104e1ce67b277159aec699ed1285",
+      "bytes": 43370,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/a28f080ba38d55-18.webp",
+      "object": "services/a28f080ba38d55cde0a672305bb2e32f85cf2688b328c67167d0932ab2aa2590.webp",
+      "sha256": "a28f080ba38d55cde0a672305bb2e32f85cf2688b328c67167d0932ab2aa2590",
+      "bytes": 2164,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/a8f7e59cb04b9b-We-Are-Hiring-Post-1-1.webp",
+      "object": "jobs/a8f7e59cb04b9b556dd9ba88ff3bd9df19de8401ae38e26828013cd53722cf15.webp",
+      "sha256": "a8f7e59cb04b9b556dd9ba88ff3bd9df19de8401ae38e26828013cd53722cf15",
+      "bytes": 144256,
+      "mime": "image/webp",
+      "kinds": [
+        "jobs"
+      ]
+    },
+    {
+      "local": "/assets/c157fe858c7599-Convenience-Store-Equipment-Efficiency-Meets-Accessibil.webp",
+      "object": "blogs/c157fe858c75992081471ce7e0e771681c270a563a8e32544b09b1dc8c640bc0.webp",
+      "sha256": "c157fe858c75992081471ce7e0e771681c270a563a8e32544b09b1dc8c640bc0",
+      "bytes": 72776,
+      "mime": "image/webp",
+      "kinds": [
+        "blogs"
+      ]
+    },
+    {
+      "local": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+      "object": "services/c96fdb68475ed17524ce4e1d4cd3c3d83fc1f6b91ee25c1714bbafebc20c71f4.webp",
+      "sha256": "c96fdb68475ed17524ce4e1d4cd3c3d83fc1f6b91ee25c1714bbafebc20c71f4",
+      "bytes": 305356,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/cb8bf1ada222eb-27.webp",
+      "object": "services/cb8bf1ada222eb15f417dd12618284655ac3f60dd7d42328d86b7770001ea10b.webp",
+      "sha256": "cb8bf1ada222eb15f417dd12618284655ac3f60dd7d42328d86b7770001ea10b",
+      "bytes": 2642,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/d66e510a1df358-MSS-kitchen-design-blue-print.webp",
+      "object": "services/d66e510a1df3581681ae9cb7748a77f336bb961b28ba15c4d1ade0cdf4c807f5.webp",
+      "sha256": "d66e510a1df3581681ae9cb7748a77f336bb961b28ba15c4d1ade0cdf4c807f5",
+      "bytes": 60166,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/e0f07025f08a8c-Matt-Nemeth.webp",
+      "object": "team/e0f07025f08a8c016b5bad96a08711a121b1ac2bf2bf91c06ad238b53748b3c2.webp",
+      "sha256": "e0f07025f08a8c016b5bad96a08711a121b1ac2bf2bf91c06ad238b53748b3c2",
+      "bytes": 22772,
+      "mime": "image/webp",
+      "kinds": [
+        "team"
+      ]
+    },
+    {
+      "local": "/assets/e44d0b3293194a-e590ef7238de29c27f29cda24247b879.webp",
+      "object": "services/e44d0b3293194ad84c7fa08a80e3f0285e7bc1314e3e0ff66b3e8bd9ad12c503.webp",
+      "sha256": "e44d0b3293194ad84c7fa08a80e3f0285e7bc1314e3e0ff66b3e8bd9ad12c503",
+      "bytes": 46404,
+      "mime": "image/webp",
+      "kinds": [
+        "services"
+      ]
+    },
+    {
+      "local": "/assets/ea273905151b05-Richelyne-Modelo-1024x1024.webp",
+      "object": "team/ea273905151b05f11108c6cd72a7ba333332d295fbe0d3cdbabe949784967c7c.webp",
+      "sha256": "ea273905151b05f11108c6cd72a7ba333332d295fbe0d3cdbabe949784967c7c",
+      "bytes": 30414,
+      "mime": "image/webp",
+      "kinds": [
+        "team"
+      ]
+    },
+    {
+      "local": "/assets/f691cb1ee6ba1f-Cooking-Equipment-The-Heart-of-Every-Kitchen.webp",
+      "object": "blogs/f691cb1ee6ba1f265ca72cef79b825bba63b0e06494abc815f99c4c590289450.webp",
+      "sha256": "f691cb1ee6ba1f265ca72cef79b825bba63b0e06494abc815f99c4c590289450",
+      "bytes": 104686,
+      "mime": "image/webp",
+      "kinds": [
+        "blogs"
+      ]
+    },
+    {
+      "local": "/assets/fd2637968f5e6b-Beyond-the-Blueprint-Why-an-On-Site-Survey-is-Non-Negot.webp",
+      "object": "blogs/fd2637968f5e6bb74bffd6d2c5650dd0853f1fe002ecf921ba27f6ca58e04431.webp",
+      "sha256": "fd2637968f5e6bb74bffd6d2c5650dd0853f1fe002ecf921ba27f6ca58e04431",
+      "bytes": 85702,
+      "mime": "image/webp",
+      "kinds": [
+        "blogs"
+      ]
+    },
+    {
+      "local": "/restgro/rick.webp",
+      "object": "testimonials/dc4dde043862a4bc6437e57bbf4d1e6643e458a90ebf03ee29eb2c14fc06b3b7.webp",
+      "sha256": "dc4dde043862a4bc6437e57bbf4d1e6643e458a90ebf03ee29eb2c14fc06b3b7",
+      "bytes": 7756,
+      "mime": "image/webp",
+      "kinds": [
+        "testimonials"
+      ]
+    }
+  ],
+  "objects": 36,
+  "total_bytes": 1658696
+}

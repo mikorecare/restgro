@@ -6,7 +6,7 @@
   "seo": {
     "title": "How to Choose the Right Restaurant Equipment for Your Business - RestGro",
     "description": "",
-    "image": "/assets/8932adfb790be8-How-to-Choose-the-Right-Restaurant-Equipment-for-Your-B.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/8932adfb790be8fd71164421c8fd62907ba7effa3a0685d37338e1621191f195.webp",
     "canonical": "https://restgro.com/uncategorized/how-to-choose-the-right-restaurant-equipment-for-your-business/"
   },
   "sections": [
@@ -23,7 +23,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/8932adfb790be8-How-to-Choose-the-Right-Restaurant-Equipment-for-Your-B.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/8932adfb790be8fd71164421c8fd62907ba7effa3a0685d37338e1621191f195.webp",
             "alt": ""
           }
         },
@@ -211,7 +211,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/4f8b085d8b30b8-MSS-floor-plan-design.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/blogs/4f8b085d8b30b8b0fd445fdb00bb04066af58b65fdda257c9f57b975afaa6684.webp",
             "alt": "MSS Floor Plan"
           }
         }

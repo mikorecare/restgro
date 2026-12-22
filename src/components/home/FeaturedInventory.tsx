@@ -1,4 +1,5 @@
 "use client";
+import { RichContent } from "@/components/data/RichContent";
 import { usePublicData } from "@/lib/supabase/use-public-data";
 import { loadProducts, placedProducts, type Product } from "@/lib/supabase/catalog";
 import { DataStatus } from "@/components/data/DataStatus";
@@ -33,7 +34,7 @@ function ProductRow({products,furniture=false}:{products:Product[];furniture?:bo
         </div>
         <dialog aria-label={x.name}><form method="dialog"><button aria-label="Close preview">×</button></form>
           {src && <Image src={src} width={460} height={380} alt={x.name}/>}
-          <h3>{x.name}</h3><p>{x.price}</p><a className="rg-btn orange" href={link}>Check pricing and availability</a>
+          <h3>{x.name}</h3><RichContent html={x.richHTML} paragraphs={x.paragraphs}/><p>{x.price}</p><a className="rg-btn orange" href={link}>Check pricing and availability</a>
         </dialog>
       </article>;
     })}</div>

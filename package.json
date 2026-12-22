@@ -8,7 +8,9 @@
     "start": "serve out -l 4173",
     "lint": "eslint src tests playwright.config.ts",
     "typecheck": "tsc --noEmit",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "catalog:seo": "node scripts/restgro-build-product-seo.mjs",
+    "prebuild": "npm run catalog:seo"
   },
   "dependencies": {
     "@fontsource-variable/comfortaa": "^5.3.1",

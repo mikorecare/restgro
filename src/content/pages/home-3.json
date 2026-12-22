@@ -673,7 +673,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/a28f080ba38d55-18.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/a28f080ba38d55cde0a672305bb2e32f85cf2688b328c67167d0932ab2aa2590.webp",
             "alt": "Expert Guidance"
           }
         },
@@ -688,7 +688,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/75b0d1328bdd12-4.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/75b0d1328bdd127d0ea0701846bb30a3c75b8202ac136b9ae1e010e67c761818.webp",
             "alt": "Comprehensive Planning"
           }
         },
@@ -703,7 +703,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/84658345d7c370-8.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/84658345d7c370c1ac6f420cd120ca4d408cc98b9de707e91c0b212b795086a6.webp",
             "alt": "Competitive Pricing"
           }
         },
@@ -733,7 +733,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/cb8bf1ada222eb-27.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/cb8bf1ada222eb15f417dd12618284655ac3f60dd7d42328d86b7770001ea10b.webp",
             "alt": "Reliable Delivery"
           }
         },

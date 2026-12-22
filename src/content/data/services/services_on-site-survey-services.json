@@ -6,7 +6,7 @@
   "seo": {
     "title": "On-site Survey Services | RestGro",
     "description": "Ensure precision from the start. RestGro provides professional on-site surveys and field measurements for restaurants and grocery stores to guarantee your AutoCAD plans fit your physical space perfectly.",
-    "image": "/assets/67c7566bffd27c-Onsite-Survey-Services.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/67c7566bffd27cae8e874bd1c073a032749b3c6b06185f91b30a4a54bce2a318.webp",
     "canonical": "https://restgro.com/services/on-site-survey-services/"
   },
   "sections": [
@@ -51,7 +51,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/67c7566bffd27c-Onsite-Survey-Services.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/67c7566bffd27cae8e874bd1c073a032749b3c6b06185f91b30a4a54bce2a318.webp",
             "alt": "Onsite-Survey Services"
           }
         }
@@ -74,7 +74,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/124e1710a1f238-MAP-1024x576.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/124e1710a1f238233993f87593af9c0e8c909b282afb8605f2780a92f43cc785.webp",
             "alt": ""
           }
         }
@@ -153,7 +153,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/c96fdb68475ed17524ce4e1d4cd3c3d83fc1f6b91ee25c1714bbafebc20c71f4.webp",
             "alt": ""
           }
         }

@@ -1,4 +1,5 @@
 "use client";
+import {picture} from "@/components/data/RichContent";
 import { servicePath } from "@/components/showroom/plan";
 import { Icon } from "@/components/layout/icons";
 import { loadServices } from "@/lib/supabase/editorial";
@@ -16,15 +17,15 @@ const services = [
 
 export function Services() {
   const {state,retry}=usePublicData(loadServices);
-  const entries=state.status==="ready"?state.data.flatMap(row=>{const index=services.findIndex(s=>s.slug===row.key);return index<0?[]:[{...row,...services[index],index}];}):[];
+  const entries=state.status==="ready"?state.data.flatMap(row=>{const index=services.findIndex(s=>s.slug===row.key);return index<0?[{...row,slug:row.key,icon:"",action:"Learn More",index}]:[{...row,...services[index],index}];}):[];
   return <section id="services" tabIndex={-1} className="rg-services rg-divider">
     <h2>Our <span>Services</span></h2>
     <p className="rg-intro">From initial consultation to final delivery, RestGro provides end-to-end solutions for all your commercial layout and inventory needs. We specialize in sourcing, reconditioning, and deploying <strong>top selling restaurant equipment in Moultrie, GA</strong>, ensuring your food service business operates at peak efficiency.</p>
     <div className="rg-cards rg-wrap">
       {state.status!=="ready"?<DataStatus status={state.status} retry={retry} label="services"/>:!entries.length?<DataStatus status="empty" retry={retry} label="services"/>:entries.map(s=><article key={s.slug}>
-        <Image width={116} height={116} alt="" src={`/assets/${s.icon}.webp`}/>
+        {(s.icon||picture(s.image_src))&&<Image width={116} height={116} alt="" src={s.icon?`/assets/${s.icon}.webp`:picture(s.image_src)}/>}
         <h3>{s.name}</h3><p>{s.description}</p>
-        <a className="rg-btn blue" href={`/services/${s.slug}/`}>{s.action}</a>
+        <a className="rg-btn blue" href={s.index<0?"/service-detail/?service="+encodeURIComponent(s.slug):`/services/${s.slug}/`}>{s.action}</a>
       </article>)}
       <div className="rg-engineer"><Image width={400} height={500} alt="Coolio with a wrench and toolbox" src="/assets/5c8b64635c600c-Reverse-Engineer-Coolio-with-Shadown-819x1024.webp"/></div>
     </div>

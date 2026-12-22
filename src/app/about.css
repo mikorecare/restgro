@@ -20,7 +20,7 @@
   /* The exact WP hero was not included. Use the original RestGro hospitality photo until supplied. */
   background:
     linear-gradient(#111820b8, #111820b8),
-    url("/assets/0236fe5a067b40-engroupcafe0020.webp") center 48% / cover
+    url("https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/0236fe5a067b4060c092f1b3a6c7d519fe2c1de24d41414be56eed96b33ed6c2.webp") center 48% / cover
       no-repeat;
   color: white;
 }

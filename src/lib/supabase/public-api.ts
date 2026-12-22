@@ -19,6 +19,10 @@ export async function publicRows<T>(table: string, query: Record<string, string>
       credentials: "omit", cache: "no-store",
       signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(20000)]) : AbortSignal.timeout(20000),
     });
+    if (response.status===400 && (query.select?.includes("rich_html,")||query.select?.includes("answer_list,"))) {
+      const info=await response.clone().json().catch(()=>null)
+      if(info?.code==="42703")return publicRows<T>(table,{...query,select:query.select.replace(/(rich_html|answer_list),/,"")},signal)
+    }
     if (!response.ok) throw new Error(`Catalog request failed (${response.status}).`);
     const page: unknown = await response.json();
     if (!Array.isArray(page)) throw new Error("Unexpected catalog response.");

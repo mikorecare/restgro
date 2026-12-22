@@ -6,7 +6,7 @@
   "seo": {
     "title": "Equipment Estimate & Quotation | RestGro",
     "description": "Get a precise commercial kitchen equipment estimate for your project. RestGro provides detailed quotations for restaurants, grocery stores, and catering facilities to ensure your budget stays on track.",
-    "image": "/assets/0236fe5a067b40-engroupcafe0020.webp",
+    "image": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/0236fe5a067b4060c092f1b3a6c7d519fe2c1de24d41414be56eed96b33ed6c2.webp",
     "canonical": "https://restgro.com/services/equipment-estimate-quotation/"
   },
   "sections": [
@@ -43,7 +43,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/0236fe5a067b40-engroupcafe0020.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/0236fe5a067b4060c092f1b3a6c7d519fe2c1de24d41414be56eed96b33ed6c2.webp",
             "alt": ""
           }
         }
@@ -142,7 +142,7 @@
         {
           "type": "image",
           "image": {
-            "src": "/assets/c96fdb68475ed1-why-book-consultation.webp",
+            "src": "https://iisnwaemlyoqlamayrid.supabase.co/storage/v1/object/public/catalog-media/services/c96fdb68475ed17524ce4e1d4cd3c3d83fc1f6b91ee25c1714bbafebc20c71f4.webp",
             "alt": ""
           }
         }
