@@ -350,7 +350,7 @@
   .rg-team-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .rg-team-card:nth-child(n + 3) {
+  .rg-team-grid > .rg-team-card:nth-child(n + 3) {
     display: none;
   }
   .rg-team-card img {
@@ -402,7 +402,7 @@
   .rg-team-grid {
     grid-template-columns: 1fr;
   }
-  .rg-team-card:nth-child(n + 2) {
+  .rg-team-grid > .rg-team-card:nth-child(n + 2) {
     display: none;
   }
   .rg-team-card {
@@ -493,5 +493,38 @@
 
   .rg-team-scroll-group .rg-team-card {
     width: min(82vw, 340px);
+  }
+}
+
+/* Team carousel — consistent card alignment */
+.rg-team-scroll {
+  align-items: stretch;
+}
+
+.rg-team-scroll-group {
+  align-items: stretch;
+}
+
+.rg-team-scroll-group .rg-team-card {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  box-sizing: border-box;
+  margin: 0;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .rg-team-scroll-group .rg-team-card {
+    width: min(82vw, 340px);
+    max-width: none;
+    margin: 0;
+  }
+
+  .rg-site .rg-team-scroll-group .rg-team-card img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    margin: 0;
   }
 }

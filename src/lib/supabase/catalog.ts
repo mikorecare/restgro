@@ -97,7 +97,7 @@ export type ProductRow = {
   currency: string;
   product_types: Taxonomy | null;
   product_statuses: Taxonomy | null;
-  brands: Taxonomy | null;
+  brands: (Taxonomy & { brand_logos?: (Photo & { id: string })[] }) | null;
   product_images: Photo[];
   product_placements: ProductPlacement[];
   product_category_assignments: { product_categories: Taxonomy | null }[];
@@ -135,6 +135,7 @@ export type Product = {
   gallery: Photo[];
   specifications: Specification[];
   brandName: string | null;
+  brandLogo?: string | null;
   statusKey: string | null;
   sku: string | null;
   richHTML?: string | null;
@@ -281,6 +282,10 @@ export function toProduct(row: ProductRow): Product {
     currency: row.currency,
     specifications: sorted(row.product_specifications ?? []),
     brandName: row.brands?.name ?? null,
+    brandLogo: [...(row.brands?.brand_logos ?? [])]
+      .sort((a, b) => a.sort_order - b.sort_order || a.id.localeCompare(b.id))
+      .map((logo) => media(logo.src))
+      .find(Boolean) ?? null,
     sku: row.sku ?? null,
     statusKey: row.product_statuses?.key ?? null,
     richHTML: row.rich_html,

@@ -186,3 +186,21 @@
 .rg-product-grouped{margin:30px 0}
 .rg-product-description .rg-rich{overflow-x:auto}
 .rg-product-description .rg-rich td,.rg-product-description .rg-rich th{border:1px solid var(--border);padding:8px}
+
+.rg-product-brand {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.rg-product-brand-logo {
+  width: 120px;
+  height: 48px;
+  object-fit: contain;
+  background: #fff;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}

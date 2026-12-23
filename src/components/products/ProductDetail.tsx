@@ -195,7 +195,20 @@ function Detail({ product }: { product: Product }) {
           {product.kind === "variable" && !product.variants?.length && (
             <p>Contact us for available configurations.</p>
           )}
-          {product.brandName && <p>Brand: {product.brandName}</p>}
+          {product.brandName && (
+            <div className="rg-product-brand">
+              {product.brandLogo && (
+                <Image
+                  src={product.brandLogo}
+                  alt=""
+                  width={120}
+                  height={48}
+                  className="rg-product-brand-logo"
+                />
+              )}
+              <span>Brand: {product.brandName}</span>
+            </div>
+          )}
           {product.sku && <p>SKU: {product.sku}</p>}
           <p className="rg-product-availability" aria-live="polite">
             {product.kind === "grouped"
